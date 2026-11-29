@@ -1646,6 +1646,198 @@
       }
     }
 
+    @keyframes drawLine { to { stroke-dashoffset: 0; } }
+
+    /* === TACTILE PARCHMENT + BRITISH RACING PINE + 3D MOLTEN GOLD REFERENCE THEME === */
+    :root {
+      --ref-bg: #E8E2D5;
+      --ref-surface: #F3EEE4;
+      --ref-surface-hi: #FAF7F0;
+      --ref-pine-1: #293F37;
+      --ref-pine-2: #1B2B25;
+      --ref-ink: #1F2421;
+      --ref-muted: #66635B;
+      --ref-copper: #C87447;
+      --ref-gold: #F59E0B;
+      --ref-cyan: #5EEAD4;
+      --ref-crimson: #A83834;
+    }
+
+    body {
+      background: linear-gradient(180deg, #ECE6DA 0%, #E2DACB 100%) !important;
+      background-image: none !important;
+      color: var(--ref-ink) !important;
+    }
+
+    /* Warm Tactile Header Bar */
+    header.sticky {
+      background: rgba(244, 239, 230, 0.94) !important;
+      border-bottom: 1px solid rgba(45, 38, 28, 0.10) !important;
+      box-shadow: 0 4px 16px -4px rgba(45, 38, 28, 0.10) !important;
+    }
+
+    /* Top 4 Tactile 3D Beveled Pills (Matching Reference Exactly) */
+    header.sticky .bg-amber-50 {
+      background: linear-gradient(180deg, #E4A279 0%, #C46F43 100%) !important;
+      border: 1px solid rgba(160, 82, 42, 0.5) !important;
+      box-shadow: 0 4px 10px -2px rgba(196, 111, 67, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+      border-radius: 999px !important;
+    }
+    #headerStreakCount { color: #FFFFFF !important; text-shadow: 0 1px 2px rgba(0,0,0,0.2); }
+
+    #headerTimerToggleBtn {
+      background: linear-gradient(180deg, #43494D 0%, #24292C 100%) !important;
+      border: 1px solid rgba(255,255,255,0.16) !important;
+      border-radius: 999px !important;
+      box-shadow: 0 4px 10px -2px rgba(20, 24, 28, 0.42), inset 0 1px 0 rgba(255,255,255,0.22) !important;
+    }
+
+    #headerLaunchNtaBtn {
+      background: linear-gradient(180deg, #529468 0%, #316443 100%) !important;
+      border: 1px solid rgba(35, 78, 50, 0.55) !important;
+      border-radius: 999px !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 4px 12px -2px rgba(49, 100, 67, 0.45), inset 0 1px 0 rgba(255,255,255,0.35) !important;
+    }
+
+    #headerForceUpdateBtn, #headerBeatsBtn {
+      background: linear-gradient(180deg, #91A4B7 0%, #6B8094 100%) !important;
+      border: 1px solid rgba(75, 95, 115, 0.45) !important;
+      border-radius: 999px !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 4px 10px -2px rgba(90, 110, 130, 0.38), inset 0 1px 0 rgba(255,255,255,0.35) !important;
+    }
+
+    /* Sculpted Warm Parchment Bento Cards */
+    .bento-card {
+      background: linear-gradient(180deg, #F6F2EA 0%, #EFE9DC 100%) !important;
+      border: 1px solid rgba(60, 52, 40, 0.11) !important;
+      border-radius: 22px !important;
+      box-shadow:
+        0 10px 26px -10px rgba(45, 38, 28, 0.16),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.85),
+        inset 0 -1px 0 rgba(45, 38, 28, 0.06) !important;
+    }
+
+    /* Countdown Reactor Card: Deep British Racing Pine + 3D Gyroscope */
+    #ascendIgnitionReactor {
+      background: linear-gradient(145deg, #2B4239 0%, #1C2D27 100%) !important;
+      border: 1px solid rgba(255, 255, 255, 0.14) !important;
+      border-radius: 22px !important;
+      min-height: 132px !important;
+      box-shadow:
+        0 16px 34px -10px rgba(20, 36, 30, 0.48),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.18) !important;
+    }
+    #reactorPctPill { display: none !important; } /* Percentage now glows live inside the 3D Gyroscope Orb! */
+    #ascendIgnitionReactor .text-cyan-200\/75 { display: none !important; }
+
+    /* Tactile 3D Day Selector Strip with Glowing Emerald LED under Active Day */
+    .day-pill-chip {
+      background: linear-gradient(180deg, #F7F3EC 0%, #EAE3D5 100%) !important;
+      border: 1px solid rgba(60, 52, 40, 0.14) !important;
+      color: #46423A !important;
+      border-radius: 12px !important;
+      box-shadow: 0 3px 8px -2px rgba(45, 38, 28, 0.12), inset 0 1px 0 rgba(255,255,255,0.9) !important;
+      position: relative;
+      overflow: visible !important;
+    }
+    .day-pill-chip.done {
+      background: linear-gradient(180deg, #E8DFCE 0%, #D9CEB8 100%) !important;
+      border-color: rgba(140, 118, 86, 0.35) !important;
+      color: #2D2A24 !important;
+    }
+    .day-pill-chip.active {
+      background: linear-gradient(180deg, #2D453C 0%, #1A2B24 100%) !important;
+      border-color: rgba(94, 234, 212, 0.35) !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 8px 18px -4px rgba(26, 43, 36, 0.55), 0 4px 12px rgba(52, 211, 153, 0.35) !important;
+    }
+    .day-pill-chip.active::after {
+      content: "";
+      position: absolute;
+      left: 22%;
+      right: 22%;
+      bottom: -5px;
+      height: 3.5px;
+      border-radius: 999px;
+      background: #4ADE80;
+      box-shadow: 0 0 10px 2px rgba(74, 222, 128, 0.85);
+    }
+
+    /* Daily Mastery Hero Card: Deep Racing Pine + Neon Rim Glass Buttons + 3 Earthy 3D Subject Tiles */
+    #edtechHeroGraphic {
+      background: linear-gradient(155deg, #293F37 0%, #1A2A24 100%) !important;
+      border: 1px solid rgba(255, 255, 255, 0.13) !important;
+      border-radius: 22px !important;
+      box-shadow:
+        0 18px 36px -12px rgba(18, 32, 27, 0.52),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.16) !important;
+    }
+    #heroXpRankBadge {
+      background: linear-gradient(180deg, #EFE9DD 0%, #DDD4C3 100%) !important;
+      color: #1F2421 !important;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.8);
+    }
+    #heroRingCircle {
+      stroke: #5EEAD4 !important;
+      filter: drop-shadow(0 0 6px rgba(94, 234, 212, 0.85));
+    }
+    #funChallengeBtn {
+      background: linear-gradient(180deg, rgba(45, 92, 92, 0.85), rgba(26, 58, 60, 0.92)) !important;
+      border: 1.5px solid #5EEAD4 !important;
+      color: #F0FDFA !important;
+      box-shadow: 0 0 18px -2px rgba(94, 234, 212, 0.48), inset 0 1px 0 rgba(255,255,255,0.28) !important;
+      border-radius: 14px !important;
+    }
+    #heroQuickVaultBtn {
+      background: linear-gradient(180deg, rgba(92, 64, 34, 0.82), rgba(56, 38, 18, 0.92)) !important;
+      border: 1.5px solid #FBBF24 !important;
+      color: #FEF3C7 !important;
+      box-shadow: 0 0 18px -2px rgba(251, 191, 36, 0.45), inset 0 1px 0 rgba(255,255,255,0.28) !important;
+      border-radius: 14px !important;
+    }
+    #funVibeBar {
+      background: linear-gradient(90deg, #9B2F2B 0%, #B83F3A 50%, #9B2F2B 100%) !important;
+      border: 1px solid rgba(255, 180, 160, 0.25) !important;
+      color: #FFF5F2 !important;
+      box-shadow: 0 6px 14px -4px rgba(155, 47, 43, 0.45) !important;
+      border-radius: 10px !important;
+    }
+    /* 3 Earthy 3D Subject Tiles (Steel-Slate Phy, Moss-Sage Chem, Clay-Terracotta Maths) */
+    #edtechHeroGraphic [data-quick-add="Physics"] {
+      background: linear-gradient(160deg, #6A8096 0%, #4C6075 100%) !important;
+      border: 1px solid rgba(255,255,255,0.22) !important;
+      box-shadow: 0 8px 18px -6px rgba(10, 18, 26, 0.45), inset 0 1px 0 rgba(255,255,255,0.32) !important;
+      border-radius: 14px !important;
+    }
+    #edtechHeroGraphic [data-quick-add="Chemistry"] {
+      background: linear-gradient(160deg, #7A9A7A 0%, #587559 100%) !important;
+      border: 1px solid rgba(255,255,255,0.22) !important;
+      box-shadow: 0 8px 18px -6px rgba(10, 24, 14, 0.45), inset 0 1px 0 rgba(255,255,255,0.32) !important;
+      border-radius: 14px !important;
+    }
+    #edtechHeroGraphic [data-quick-add="Maths"] {
+      background: linear-gradient(160deg, #C77A57 0%, #9E5637 100%) !important;
+      border: 1px solid rgba(255,255,255,0.22) !important;
+      box-shadow: 0 8px 18px -6px rgba(32, 14, 8, 0.45), inset 0 1px 0 rgba(255,255,255,0.32) !important;
+      border-radius: 14px !important;
+    }
+
+    /* Warm Parchment Bottom Navigation Dock */
+    .mobile-bottom-nav {
+      background: rgba(240, 234, 223, 0.94) !important;
+      border-top: 1px solid rgba(60, 52, 40, 0.12) !important;
+      box-shadow: 0 -6px 22px -6px rgba(45, 38, 28, 0.14) !important;
+    }
+    .mob-nav-btn { color: #5C584F !important; }
+    .mob-nav-btn.mob-active {
+      color: #C85A2B !important;
+      background: linear-gradient(180deg, rgba(226, 134, 88, 0.22), rgba(200, 90, 43, 0.12)) !important;
+      border: 1px solid rgba(200, 90, 43, 0.22) !important;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.7) !important;
+    }
+
   </style>
 </head>
 <body>
@@ -1757,6 +1949,9 @@
           <button id="headerForceUpdateBtn" type="button" class="spring-btn px-2.5 py-1 rounded-xl bg-white hover:bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-bold flex items-center gap-1 shadow-2xs" title="Fetch latest schedule.json & refresh app">
             <span>&#128260;</span>
             <span>Sync</span>
+          </button>
+          <button id="headerBeatsBtn" type="button" class="spring-btn px-2 py-1 rounded-xl bg-white hover:bg-orange-50 border border-orange-200 text-orange-700 text-xs font-bold flex items-center gap-1" title="Focus Audio & Trending Indian Lo-Fi">
+            <span>&#127911;</span>
           </button>
 
           <!-- Raycast-Style ⌘K Command Palette Trigger -->
@@ -2161,6 +2356,7 @@
               <button type="button" class="ladder-pill-btn" data-lflt="s2" id="ladderSlot2Btn">Slot 2 Only</button>
             </div>
 
+            <div id="ladderSkillDiagBox" class="hidden my-3 p-3.5 rounded-xl bg-[#F6F4EF] border border-slate-300"></div>
             <div id="daily25LadderBody" class="mt-2"></div>
           </div>
         </section>
@@ -2660,6 +2856,30 @@
             <div class="text-[10px] font-mono-num uppercase text-slate-400">PCM Split</div>
             <div id="tpPcmSplit" class="font-mono-num font-bold text-xs text-slate-200 mt-1">P:0 • C:0 • M:0</div>
           </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div id="mockTrajectoryCard" class="bento-card p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <div class="text-[10px] font-mono-num font-bold uppercase text-emerald-700">SCORE TRAJECTORY</div>
+              <h3 class="font-display font-bold text-sm text-slate-900">Weekly &amp; Full Mock Progress</h3>
+            </div>
+            <button type="button" id="addMockScoreBtn" class="px-2.5 py-1 rounded-lg bg-[#141413] text-white text-[10px] font-bold">+ Log Mock</button>
+          </div>
+          <div id="mockSparklineWrap" class="w-full h-28 bg-[#FAF9F6] rounded-xl border border-slate-200 p-2 flex items-center justify-center"></div>
+        </div>
+
+        <div id="omrMistakesCard" class="bento-card p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <div class="text-[10px] font-mono-num font-bold uppercase text-orange-600">HIGH-ROI REVISION</div>
+              <h3 class="font-display font-bold text-sm text-slate-900">OMR Mistake Shortlist (<span id="omrMistakeCount">0</span>)</h3>
+            </div>
+            <button type="button" id="clearMistakesBtn" class="text-[10px] font-bold text-slate-500 hover:text-rose-600">Clear</button>
+          </div>
+          <div id="omrMistakesList" class="space-y-1.5 max-h-28 overflow-y-auto text-xs text-slate-600"></div>
         </div>
       </div>
 
@@ -6761,6 +6981,7 @@
           <button type="button" id="omrResetSheetBtn" class="spring-btn px-2.5 py-1 rounded-lg bg-white border border-slate-300 hover:bg-rose-50 text-slate-700 font-semibold text-xs">Reset</button>
         </div>
       </div>
+      <div id="omrSkillDiagBox" class="hidden mx-3 mt-2.5 p-3 rounded-xl bg-[#F6F4EF] border border-slate-300 shrink-0"></div>
       <div id="omrQuestionsBody" class="p-3 sm:p-4 overflow-y-auto space-y-2.5 flex-1 bg-slate-50/40"></div>
     </div>
   </div>
@@ -7091,7 +7312,7 @@
     })();
   </script>
   <script>
-    // === 4K PAID-GRADE LIQUID PLASMA & ORBITAL LIGHT REACTOR ===
+    // === 4K PAID-GRADE 3D MOLTEN-GOLD GYROSCOPE REACTOR (REFERENCE EDITION) ===
     (function init4kReactor() {
       const c = document.getElementById('reactor4kCanvas');
       if (!c) return;
@@ -7100,7 +7321,7 @@
       function resize() {
         const rect = c.parentElement.getBoundingClientRect();
         w = rect.width || 360;
-        h = rect.height || 142;
+        h = rect.height || 132;
         c.width = Math.round(w * dpr);
         c.height = Math.round(h * dpr);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -7108,13 +7329,13 @@
       resize();
       window.addEventListener('resize', resize, { passive: true });
 
-      const particles = Array.from({ length: 34 }, () => ({
-        x: Math.random(),
-        y: Math.random(),
-        r: 1 + Math.random() * 2.2,
-        vy: 0.002 + Math.random() * 0.005,
-        vx: (Math.random() - 0.5) * 0.0015,
-        hue: [195, 225, 45, 290][Math.floor(Math.random() * 4)]
+      const embers = Array.from({ length: 42 }, (_, i) => ({
+        ang: Math.random() * Math.PI * 2,
+        rad: 26 + Math.random() * 44,
+        spd: (0.015 + Math.random() * 0.025) * (i % 2 ? 1 : -1),
+        tilt: (Math.random() - 0.5) * 1.1,
+        sz: 1.0 + Math.random() * 2.2,
+        bright: Math.random()
       }));
 
       let t = 0;
@@ -7122,106 +7343,113 @@
         const now = new Date();
         const start = new Date(2026, 10, 21, 0, 0, 0);
         const exam = new Date(2027, 0, 21, 9, 0, 0);
-        const totalMs = exam.getTime() - start.getTime();
-        const elapsedMs = Math.max(0, Math.min(totalMs, now.getTime() - start.getTime()));
         const daysLeft = Math.max(0, Math.ceil((exam.getTime() - now.getTime()) / 86400000));
-        const curDay = (typeof appState !== 'undefined' && appState.activeDay) ? appState.activeDay : Math.max(1, Math.min(60, Math.round((now - start)/86400000)+1));
-        const frac = Math.max(0.12, Math.min(1, curDay / 60));
+        const curDay = (typeof appState !== 'undefined' && appState.activeDay)
+          ? appState.activeDay
+          : Math.max(1, Math.min(60, Math.round((now - start) / 86400000) + 1));
+        const frac = Math.max(0.05, Math.min(1, curDay / 60));
 
         const numEl = document.getElementById('reactorDaysLeftNum');
         const badgeEl = document.getElementById('reactorDayBadge');
-        const pctEl = document.getElementById('reactorPctPill');
         const subEl = document.getElementById('reactorSubText');
         const pct = Math.round(frac * 100);
         if (numEl) numEl.textContent = String(daysLeft);
         if (badgeEl) badgeEl.textContent = `DAY ${String(curDay).padStart(2,'0')} / 60`;
-        if (pctEl) pctEl.textContent = `${pct}%`;
         if (subEl) subEl.textContent = `${pct}% Charged • ${60 - curDay} Roadmap Days Left`;
-        return frac;
+        return { frac, pct };
       }
 
       function draw() {
         if (document.hidden) { requestAnimationFrame(draw); return; }
-        t += 0.025;
-        const frac = getProgressFrac();
-        const fillW = w * frac;
+        t += 0.022;
+        const { frac, pct } = getProgressFrac();
 
         ctx.clearRect(0, 0, w, h);
 
-        // Dark cosmic gradient base
+        // Deep British Racing Pine metallic base
         const bg = ctx.createLinearGradient(0, 0, w, h);
-        bg.addColorStop(0, '#0b0d11');
-        bg.addColorStop(0.55, '#151921');
-        bg.addColorStop(1, '#111c1a');
+        bg.addColorStop(0, '#2B4239');
+        bg.addColorStop(0.55, '#1F322B');
+        bg.addColorStop(1, '#16241F');
         ctx.fillStyle = bg;
         ctx.fillRect(0, 0, w, h);
 
-        // Animated Liquid Plasma Energy Fill (fills dynamically up to `fillW`)
-        ctx.save();
+        // Subtle warm progress fill bar along bottom edge
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.08)';
+        ctx.fillRect(0, h - 4, w, 4);
+        const progG = ctx.createLinearGradient(0, 0, w * frac, 0);
+        progG.addColorStop(0, '#F59E0B');
+        progG.addColorStop(1, '#FDE047');
+        ctx.fillStyle = progG;
+        ctx.fillRect(0, h - 4, w * frac, 4);
+
+        // Center of 3D Molten-Gold Gyroscope Orb on right side
+        const gx = w - 74, gy = h * 0.50;
+
+        // Warm fiery radial halo behind gyroscope
+        const halo = ctx.createRadialGradient(gx, gy, 8, gx, gy, 76);
+        halo.addColorStop(0, 'rgba(251, 146, 60, 0.52)');
+        halo.addColorStop(0.45, 'rgba(245, 158, 11, 0.22)');
+        halo.addColorStop(1, 'rgba(251, 146, 60, 0)');
+        ctx.fillStyle = halo;
         ctx.beginPath();
-        ctx.moveTo(0, h);
-        ctx.lineTo(0, 0);
-        for (let y = 0; y <= h; y += 6) {
-          const wave = Math.sin(y * 0.055 + t * 2.2) * 10 + Math.cos(y * 0.03 - t * 1.6) * 6;
-          ctx.lineTo(Math.min(w, Math.max(24, fillW + wave)), y);
-        }
-        ctx.lineTo(0, h);
-        ctx.closePath();
-        const plasma = ctx.createLinearGradient(0, 0, fillW + 30, h);
-        plasma.addColorStop(0, 'rgba(234, 88, 12, 0.56)');
-        plasma.addColorStop(0.55, 'rgba(245, 158, 11, 0.46)');
-        plasma.addColorStop(0.88, 'rgba(16, 185, 129, 0.52)');
-        plasma.addColorStop(1, 'rgba(251, 191, 36, 0.65)');
-        ctx.fillStyle = plasma;
+        ctx.arc(gx, gy, 76, 0, Math.PI * 2);
         ctx.fill();
 
-        // Glowing leading energy edge line
-        ctx.beginPath();
-        for (let y = 0; y <= h; y += 6) {
-          const wave = Math.sin(y * 0.055 + t * 2.2) * 10 + Math.cos(y * 0.03 - t * 1.6) * 6;
-          const px = Math.min(w, Math.max(24, fillW + wave));
-          if (y === 0) ctx.moveTo(px, y); else ctx.lineTo(px, y);
-        }
-        ctx.strokeStyle = 'rgba(251, 146, 60, 0.90)';
-        ctx.lineWidth = 2.5;
-        ctx.shadowColor = '#f97316';
-        ctx.shadowBlur = 14;
-        ctx.stroke();
-        ctx.restore();
-
-        // Orbiting Neon Light Rings on right side
-        const ox = w * 0.84, oy = h * 0.50;
-        for (let r = 0; r < 2; r++) {
+        // 3 Tilted 3D Rotating Brass & Molten-Fire Gyroscopic Rings
+        const rings = [
+          { rx: 52, ry: 22, rot: t * 0.85, col: '#F59E0B', w: 3.0 },
+          { rx: 48, ry: 20, rot: -t * 1.15 + 1.1, col: '#FDE68A', w: 2.2 },
+          { rx: 42, ry: 34, rot: t * 0.6 + 2.2, col: '#EA580C', w: 2.6 }
+        ];
+        for (const rg of rings) {
           ctx.save();
-          ctx.translate(ox, oy);
-          ctx.rotate(t * (r === 0 ? 0.8 : -1.1));
-          ctx.strokeStyle = r === 0 ? 'rgba(56, 189, 248, 0.35)' : 'rgba(251, 191, 36, 0.32)';
-          ctx.lineWidth = 1.6;
+          ctx.translate(gx, gy);
+          ctx.rotate(rg.rot);
+          ctx.strokeStyle = rg.col;
+          ctx.lineWidth = rg.w;
+          ctx.shadowColor = '#F97316';
+          ctx.shadowBlur = 12;
           ctx.beginPath();
-          ctx.ellipse(0, 0, 42 + r * 14, 18 + r * 8, 0.4, 0, Math.PI * 1.65);
+          ctx.ellipse(0, 0, rg.rx, rg.ry, 0, 0, Math.PI * 2);
           ctx.stroke();
           ctx.restore();
         }
 
-        // Rising luminous spark particles
-        for (const p of particles) {
-          p.y -= p.vy;
-          p.x += p.vx;
-          if (p.y < -0.05) { p.y = 1.05; p.x = Math.random(); }
-          ctx.fillStyle = `hsla(${p.hue}, 95%, 72%, 0.72)`;
+        // Orbiting glowing golden sparks / embers
+        for (const e of embers) {
+          e.ang += e.spd;
+          const ex = gx + Math.cos(e.ang) * e.rad;
+          const ey = gy + Math.sin(e.ang) * (e.rad * 0.62) + Math.sin(e.ang * 2 + t) * 4;
+          const al = 0.45 + 0.55 * Math.abs(Math.sin(t * 2 + e.bright * 6));
+          ctx.fillStyle = `rgba(254, 215, 130, ${al.toFixed(2)})`;
           ctx.beginPath();
-          ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2);
+          ctx.arc(ex, ey, e.sz, 0, Math.PI * 2);
           ctx.fill();
         }
 
-        // Subtle sweeping laser shimmer bar
-        const sx = ((t * 95) % (w + 180)) - 90;
-        const sh = ctx.createLinearGradient(sx - 60, 0, sx + 60, 0);
-        sh.addColorStop(0, 'rgba(255,255,255,0)');
-        sh.addColorStop(0.5, 'rgba(255,255,255,0.09)');
-        sh.addColorStop(1, 'rgba(255,255,255,0)');
-        ctx.fillStyle = sh;
-        ctx.fillRect(0, 0, w, h);
+        // Central Glowing Molten Core Sphere with live % text
+        const coreG = ctx.createRadialGradient(gx - 5, gy - 5, 2, gx, gy, 24);
+        coreG.addColorStop(0, '#FEF08A');
+        coreG.addColorStop(0.5, '#F59E0B');
+        coreG.addColorStop(1, '#9A3412');
+        ctx.save();
+        ctx.shadowColor = '#F59E0B';
+        ctx.shadowBlur = 18;
+        ctx.fillStyle = coreG;
+        ctx.beginPath();
+        ctx.arc(gx, gy, 22, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(255, 247, 214, 0.85)';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+        ctx.restore();
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '800 13px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(pct + '%', gx, gy + 0.5);
 
         requestAnimationFrame(draw);
       }
@@ -7500,7 +7728,7 @@
       const genBtn = document.getElementById('generateTargetPlanBtn');
       const inp = document.getElementById('targetMarksInput');
       const modeSel = document.getElementById('targetStrategySelect');
-      if (genBtn) genBtn.onclick = () => { renderTargetPlanner(); if (typeof popXpToast === 'function') popXpToast('🎯 Optimal Chapter Plan Ready!'); };
+      if (genBtn) genBtn.onclick = () => { renderTargetPlanner(); if (typeof renderTrajectoryAndMistakes === "function") renderTrajectoryAndMistakes(); if (typeof popXpToast === 'function') popXpToast('🎯 Optimal Chapter Plan Ready!'); };
       if (inp) inp.onchange = renderTargetPlanner;
       if (modeSel) modeSel.onchange = renderTargetPlanner;
       document.querySelectorAll('.target-preset-btn').forEach(b => {
@@ -7509,6 +7737,328 @@
           renderTargetPlanner();
         };
       });
+    })();
+  </script>
+  <!-- FOCUS BEATS & TRENDING INDIAN LO-FI MODAL -->
+  <div id="beatsModal" class="fixed inset-0 z-[99999] hidden items-center justify-center bg-black/55 p-4">
+    <div class="w-full max-w-sm rounded-2xl bg-[#F6F4EF] border border-slate-300 shadow-2xl overflow-hidden">
+      <div class="px-4 py-3 bg-[#141413] text-white flex items-center justify-between">
+        <span class="font-display font-bold text-sm">&#127911; Focus Audio &amp; Indian Lo-Fi</span>
+        <button type="button" id="closeBeatsBtn" class="px-2 py-0.5 rounded bg-white/15 text-xs font-bold">&times;</button>
+      </div>
+      <div class="p-4 space-y-3">
+        <div class="p-3 rounded-xl bg-white border border-slate-200 space-y-2">
+          <div class="text-[10px] font-mono-num font-bold uppercase text-orange-600">Offline Built-In (0 MB)</div>
+          <div class="flex gap-2">
+            <button type="button" id="playRainNoiseBtn" class="flex-1 py-2 px-3 rounded-xl bg-[#141413] text-white text-xs font-bold">&#127783; Soft Rain</button>
+            <button type="button" id="playRaagDroneBtn" class="flex-1 py-2 px-3 rounded-xl bg-emerald-700 text-white text-xs font-bold">&#127925; Calm Tanpura</button>
+          </div>
+          <button type="button" id="stopOfflineAudioBtn" class="w-full py-1.5 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold">Stop Offline Sound</button>
+        </div>
+        <div class="p-3 rounded-xl bg-white border border-slate-200 space-y-2">
+          <div class="text-[10px] font-mono-num font-bold uppercase text-emerald-700">Trending Indian Study Mixes (YouTube Music)</div>
+          <a href="https://music.youtube.com/search?q=trending+indian+lofi+study+beats" target="_blank" rel="noopener" class="block w-full py-2 px-3 rounded-xl bg-orange-50 border border-orange-200 text-orange-900 text-xs font-bold text-center">&#127926; Trending Bollywood Lo-Fi Study Mix &rarr;</a>
+          <a href="https://music.youtube.com/search?q=indian+classical+instrumental+focus+study" target="_blank" rel="noopener" class="block w-full py-2 px-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold text-center">&#127928; Indian Instrumental Focus Beats &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    // === 1. OFFLINE FOCUS AUDIO (RAIN & CALM TANPURA) + BEATS MODAL ===
+    (function initFocusBeats() {
+      let actx = null, activeNode = null;
+      const modal = document.getElementById('beatsModal');
+      const openBtn = document.getElementById('headerBeatsBtn');
+      const closeBtn = document.getElementById('closeBeatsBtn');
+
+      function stopAudio() {
+        try {
+          if (activeNode) { activeNode.stop ? activeNode.stop() : activeNode.disconnect(); activeNode = null; }
+        } catch(e) {}
+      }
+      function ensureCtx() {
+        if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+        if (actx.state === 'suspended') actx.resume();
+        return actx;
+      }
+
+      const rainBtn = document.getElementById('playRainNoiseBtn');
+      if (rainBtn) rainBtn.onclick = () => {
+        stopAudio();
+        const c = ensureCtx();
+        const buf = c.createBuffer(1, c.sampleRate * 2, c.sampleRate);
+        const data = buf.getChannelData(0);
+        let last = 0;
+        for (let i = 0; i < data.length; i++) {
+          const w = Math.random() * 2 - 1;
+          data[i] = (last + 0.02 * w) / 1.02;
+          last = data[i];
+          data[i] *= 1.8;
+        }
+        const src = c.createBufferSource();
+        src.buffer = buf; src.loop = true;
+        const g = c.createGain(); g.gain.value = 0.25;
+        src.connect(g); g.connect(c.destination);
+        src.start();
+        activeNode = src;
+        if (typeof popXpToast === 'function') popXpToast('🌧️ Soft Rain Playing');
+      };
+
+      const droneBtn = document.getElementById('playRaagDroneBtn');
+      if (droneBtn) droneBtn.onclick = () => {
+        stopAudio();
+        const c = ensureCtx();
+        const master = c.createGain(); master.gain.value = 0.06;
+        master.connect(c.destination);
+        const oscs = [130.81, 196.0, 261.63].map(freq => {
+          const o = c.createOscillator();
+          o.type = 'sine'; o.frequency.value = freq;
+          o.connect(master); o.start();
+          return o;
+        });
+        activeNode = { stop: () => oscs.forEach(o => { try { o.stop(); } catch(e) {} }) };
+        if (typeof popXpToast === 'function') popXpToast('🎵 Calm Tanpura Drone Playing');
+      };
+
+      const stopBtn = document.getElementById('stopOfflineAudioBtn');
+      if (stopBtn) stopBtn.onclick = () => { stopAudio(); if (typeof popXpToast === 'function') popXpToast('🔇 Audio Stopped'); };
+
+      if (openBtn && modal) openBtn.onclick = () => { modal.classList.remove('hidden'); modal.classList.add('flex'); };
+      if (closeBtn && modal) closeBtn.onclick = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+      if (modal) modal.addEventListener('click', e => { if (e.target === modal) { modal.classList.add('hidden'); modal.classList.remove('flex'); } });
+    })();
+
+    // === 2. MOCK SCORE TRAJECTORY SPARKLINE & OMR MISTAKE SHORTLIST ===
+    function renderTrajectoryAndMistakes() {
+      if (typeof appState === 'undefined') return;
+      if (!Array.isArray(appState.mockHistory)) appState.mockHistory = [{ label: 'Baseline', score: 112 }];
+      if (!Array.isArray(appState.omrMistakes)) appState.omrMistakes = [];
+
+      const wrap = document.getElementById('mockSparklineWrap');
+      if (wrap) {
+        const pts = appState.mockHistory;
+        const W = 280, H = 90, pad = 12;
+        const maxS = 300;
+        const coords = pts.map((p, i) => {
+          const x = pts.length === 1 ? W / 2 : pad + (i / (pts.length - 1)) * (W - pad * 2);
+          const y = H - pad - (Math.min(maxS, Math.max(0, p.score)) / maxS) * (H - pad * 2);
+          return { x, y, ...p };
+        });
+        const targetY = H - pad - (190 / maxS) * (H - pad * 2);
+        const poly = coords.map(c => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
+        wrap.innerHTML = `
+          <svg viewBox="0 0 ${W} ${H}" class="w-full h-full overflow-visible">
+            <line x1="${pad}" y1="${targetY.toFixed(1)}" x2="${W-pad}" y2="${targetY.toFixed(1)}" stroke="#136F63" stroke-dasharray="4 3" stroke-width="1.2"/>
+            <text x="${W-pad}" y="${(targetY-3).toFixed(1)}" text-anchor="end" font-size="8" fill="#136F63" font-family="JetBrains Mono">190 Target</text>
+            ${coords.length > 1 ? `<polyline fill="none" stroke="#E85D2A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${poly}" style="stroke-dasharray:600;stroke-dashoffset:600;animation:drawLine 1.1s ease forwards;"/>` : ''}
+            ${coords.map(c => `<circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="4" fill="#141413" stroke="#fff" stroke-width="1.5"/><text x="${c.x.toFixed(1)}" y="${(c.y-7).toFixed(1)}" text-anchor="middle" font-size="8" font-weight="700" fill="#141413" font-family="JetBrains Mono">${c.score}</text>`).join('')}
+          </svg>
+        `;
+      }
+
+      const cntEl = document.getElementById('omrMistakeCount');
+      const listEl = document.getElementById('omrMistakesList');
+      if (cntEl) cntEl.textContent = String(appState.omrMistakes.length);
+      if (listEl) {
+        listEl.innerHTML = appState.omrMistakes.length
+          ? appState.omrMistakes.slice().reverse().map(m => `
+              <div class="p-2 rounded-lg bg-[#FAF9F6] border border-slate-200 flex items-center justify-between gap-2">
+                <span class="truncate"><strong>#${m.sheet} Q${m.q}</strong> • ${m.topic || m.subj}</span>
+                <span class="px-1.5 py-0.5 rounded text-[9px] font-mono-num font-bold ${m.tag==='Silly'?'bg-amber-100 text-amber-900':'bg-rose-100 text-rose-800'}">${m.tag}</span>
+              </div>
+            `).join('')
+          : '<div class="text-[11px] text-slate-400 py-4 text-center">Grade an OMR sheet &amp; tag wrong Qs as Silly / Concept to build your revision list.</div>';
+      }
+    }
+
+    (function wireTrajectoryAndMistakes() {
+      const addMock = document.getElementById('addMockScoreBtn');
+      if (addMock) addMock.onclick = () => {
+        const val = prompt('Enter your Mock Test Net Score (out of 300):', '165');
+        if (val === null) return;
+        const num = Number(val);
+        if (Number.isNaN(num) || num < -75 || num > 300) return;
+        if (!Array.isArray(appState.mockHistory)) appState.mockHistory = [];
+        appState.mockHistory.push({ label: 'M' + appState.mockHistory.length, score: num });
+        if (typeof saveStateToStorage === 'function') saveStateToStorage(`Logged Mock Score: ${num}/300`);
+        renderTrajectoryAndMistakes();
+      };
+      const clrM = document.getElementById('clearMistakesBtn');
+      if (clrM) clrM.onclick = () => {
+        appState.omrMistakes = [];
+        if (typeof saveStateToStorage === 'function') saveStateToStorage('Cleared mistake list');
+        renderTrajectoryAndMistakes();
+      };
+
+      // Inject 1-Tap Silly/Concept pills into OMR wrong rows dynamically
+      const omrBody = document.getElementById('omrQuestionsBody');
+      if (omrBody) {
+        new MutationObserver(() => {
+          omrBody.querySelectorAll('.border-rose-400').forEach(row => {
+            if (row.dataset.mistakeWired) return;
+            row.dataset.mistakeWired = '1';
+            const qBadge = row.querySelector('span');
+            const qNum = qBadge ? Number(qBadge.textContent.replace(/[^0-9]/g, '')) : 0;
+            const topTxt = (row.querySelector('.text-slate-800') || {}).textContent || '';
+            const bar = document.createElement('div');
+            bar.className = 'w-full flex items-center gap-1.5 mt-1.5 pt-1.5 border-t border-rose-200/70';
+            bar.innerHTML = `<span class="text-[9px] font-mono-num uppercase text-rose-700 font-bold">Tag Mistake:</span>
+              <button type="button" data-mtag="Silly" class="px-2 py-0.5 rounded bg-amber-100 hover:bg-amber-200 text-amber-900 text-[10px] font-bold">Silly</button>
+              <button type="button" data-mtag="Concept" class="px-2 py-0.5 rounded bg-rose-100 hover:bg-rose-200 text-rose-900 text-[10px] font-bold">Concept</button>`;
+            bar.querySelectorAll('[data-mtag]').forEach(b => b.onclick = () => {
+              if (!Array.isArray(appState.omrMistakes)) appState.omrMistakes = [];
+              appState.omrMistakes.push({ sheet: activeOmrSheetIdx || 1, q: qNum, topic: topTxt, tag: b.dataset.mtag, subj: '' });
+              if (typeof saveStateToStorage === 'function') saveStateToStorage(`Tagged Q${qNum} (${b.dataset.mtag})`);
+              b.textContent = '✓ ' + b.dataset.mtag;
+              renderTrajectoryAndMistakes();
+            });
+            row.appendChild(bar);
+          });
+        }).observe(omrBody, { childList: true });
+      }
+    })();
+  </script>
+  <script>
+    // === 3-SKILL JEE MAIN AUTO-DIAGNOSTIC ENGINE ===
+    function render3SkillDiagnostic(targetElId, stats) {
+      const box = document.getElementById(targetElId);
+      if (!box) return;
+      if (!stats || !stats.show) { box.classList.add('hidden'); return; }
+      box.classList.remove('hidden');
+
+      const skills = [
+        {
+          name: '1. Concept Foundation (Easy Q1–7)',
+          pct: stats.easyAcc,
+          detail: `${stats.easyOk}/${stats.easyAtt} right`,
+          fix: stats.easyAcc < 80 ? 'Revise Trigger → Formula notes; you missed fundamental marks.' : 'Solid base—keep locking Q1–7 fast.'
+        },
+        {
+          name: '2. Execution & Numerical Precision',
+          pct: stats.execAcc,
+          detail: `${stats.execOk}/${stats.execAtt} right`,
+          fix: stats.execAcc < 75 ? 'Watch unit conversions, sign traps & integer rounding in Numericals/Medium Qs.' : 'Clean calculation accuracy.'
+        },
+        {
+          name: '3. Negative-Marking Control',
+          pct: stats.negCtrl,
+          detail: `${stats.wrongTotal} wrong (-${stats.wrongTotal}M)`,
+          fix: stats.negCtrl < 75 ? `Cut guesswork on Hard Qs—skipping ${stats.hardWrong} tough traps saves +${stats.hardWrong}M.` : 'Strong question selection & skip discipline.'
+        }
+      ];
+
+      const weakest = [...skills].sort((a, b) => a.pct - b.pct)[0];
+      const weakTopicsText = stats.weakTopics && stats.weakTopics.length
+        ? `Weak topics spotted: ${stats.weakTopics.slice(0, 3).join(', ')}`
+        : '';
+
+      box.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="text-[10px] font-mono-num font-extrabold uppercase tracking-wider text-orange-700">AI 3-SKILL DIAGNOSIS</span>
+          <span class="px-2 py-0.5 rounded-full bg-[#141413] text-white text-[10px] font-mono-num font-bold">Priority Fix: ${weakest.name.split('.')[1].trim()}</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+          ${skills.map(sk => {
+            const barCol = sk.pct >= 80 ? '#136F63' : (sk.pct >= 60 ? '#D97706' : '#E85D2A');
+            const isWeak = sk.name === weakest.name && sk.pct < 85;
+            return `
+              <div class="p-2.5 rounded-xl bg-white border ${isWeak ? 'border-orange-400 ring-1 ring-orange-200' : 'border-slate-200'}">
+                <div class="flex items-center justify-between text-[11px] font-bold text-slate-900">
+                  <span class="truncate pr-1">${sk.name}</span>
+                  <span class="font-mono-num" style="color:${barCol}">${sk.pct}%</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden my-1.5">
+                  <div class="h-full rounded-full" style="width:${sk.pct}%;background:${barCol};transition:width 0.5s ease;"></div>
+                </div>
+                <div class="text-[10px] font-mono-num text-slate-500">${sk.detail}</div>
+                <div class="text-[10px] text-slate-700 mt-1 leading-snug">${sk.fix}</div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+        ${weakTopicsText ? `<div class="mt-2 text-[10px] font-mono-num text-rose-700 font-semibold">${weakTopicsText}</div>` : ''}
+      `;
+    }
+
+    (function hook3SkillDiagnostics() {
+      // 1. Hook into OMR modal grading
+      const omrBody = document.getElementById('omrQuestionsBody');
+      if (omrBody) {
+        new MutationObserver(() => {
+          if (typeof activeOmrSheetIdx === 'undefined' || !activeOmrSheetIdx || typeof DAILY_PYQ_VAULT === 'undefined') return;
+          const sheet = DAILY_PYQ_VAULT.find(s => s.idx === activeOmrSheetIdx);
+          const store = (typeof getVaultOmrStore === 'function') ? getVaultOmrStore()[activeOmrSheetIdx] : null;
+          if (!sheet || !store || !store.graded) {
+            render3SkillDiagnostic('omrSkillDiagBox', { show: false });
+            return;
+          }
+          let eAtt = 0, eOk = 0, exAtt = 0, exOk = 0, totAtt = 0, wrongTot = 0, hardWrong = 0;
+          const weakTops = [];
+          sheet.questions.forEach(q => {
+            const v = store.ans[q.n];
+            if (v === undefined || String(v).trim() === '') return;
+            totAtt++;
+            const ok = isVaultAnsCorrect(q, v);
+            if (!ok) {
+              wrongTot++;
+              if (q.top && !weakTops.includes(q.top)) weakTops.push(q.top);
+              if (q.d === 'H') hardWrong++;
+            }
+            if (q.d === 'E') { eAtt++; if (ok) eOk++; }
+            if (q.d === 'M' || q.t === 'Num') { exAtt++; if (ok) exOk++; }
+          });
+          if (!totAtt) { render3SkillDiagnostic('omrSkillDiagBox', { show: false }); return; }
+          render3SkillDiagnostic('omrSkillDiagBox', {
+            show: true,
+            easyAcc: eAtt ? Math.round((eOk / eAtt) * 100) : 100,
+            easyOk: eOk, easyAtt: eAtt,
+            execAcc: exAtt ? Math.round((exOk / exAtt) * 100) : 100,
+            execOk: exOk, execAtt: exAtt,
+            negCtrl: Math.max(0, Math.round(((totAtt - wrongTot) / totAtt) * 100)),
+            wrongTotal: wrongTot,
+            hardWrong,
+            weakTopics: weakTops
+          });
+        }).observe(omrBody, { childList: true });
+      }
+
+      // 2. Hook into Daily 25 PYQ Ladder
+      const ladBody = document.getElementById('daily25LadderBody');
+      if (ladBody) {
+        new MutationObserver(() => {
+          if (typeof appState === 'undefined' || typeof buildDaily25UniqueLadder !== 'function') return;
+          const curDayObj = appState.days.find(d => d.day === appState.activeDay) || appState.days[0];
+          const list = buildDaily25UniqueLadder(curDayObj);
+          const ansMap = (typeof getLadderAns === 'function') ? getLadderAns() : {};
+          let eAtt = 0, eOk = 0, exAtt = 0, exOk = 0, totAtt = 0, wrongTot = 0, hardWrong = 0;
+          const weakTops = [];
+          list.forEach((q, idx) => {
+            const chosen = ansMap[`${curDayObj.day}_${idx}`];
+            if (chosen === undefined) return;
+            totAtt++;
+            const ok = chosen === q.ans;
+            if (!ok) {
+              wrongTot++;
+              if (q.tag && !weakTops.includes(q.tag)) weakTops.push(q.tag);
+              if (idx >= 17) hardWrong++;
+            }
+            if (idx < 7) { eAtt++; if (ok) eOk++; }
+            else if (idx < 17) { exAtt++; if (ok) exOk++; }
+          });
+          if (totAtt < 3) { render3SkillDiagnostic('ladderSkillDiagBox', { show: false }); return; }
+          render3SkillDiagnostic('ladderSkillDiagBox', {
+            show: true,
+            easyAcc: eAtt ? Math.round((eOk / eAtt) * 100) : 100,
+            easyOk: eOk, easyAtt: eAtt,
+            execAcc: exAtt ? Math.round((exOk / exAtt) * 100) : 100,
+            execOk: exOk, execAtt: exAtt,
+            negCtrl: Math.max(0, Math.round(((totAtt - wrongTot) / totAtt) * 100)),
+            wrongTotal: wrongTot,
+            hardWrong,
+            weakTopics: weakTops
+          });
+        }).observe(ladBody, { childList: true });
+      }
     })();
   </script>
 </body>
