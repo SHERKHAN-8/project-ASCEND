@@ -1251,7 +1251,8 @@
     body.cbt-open #mobileBottomNav,
     body.cbt-open header.sticky,
     body.cbt-open #ascendIgnitionReactor,
-    body.cbt-open #motion4kCanvas {
+    body.cbt-open #motion4kCanvas,
+    body.cbt-open #ascendAutoSavePill {
       display: none !important;
     }
 
@@ -1270,7 +1271,7 @@
       box-shadow: none !important;
     }
 
-    /* Optional manual CSS rotate ONLY when user taps Rotate button in portrait */
+    /* Optional manual rotate ONLY when user taps Rotate in portrait */
     #ntaCbtModal.cbt-landscape-rot > div {
       position: fixed !important;
       top: 50% !important;
@@ -1280,17 +1281,40 @@
       transform: translate(-50%, -50%) rotate(90deg) !important;
     }
 
-    /* TRUE PC-STYLE 2-COLUMN INTERFACE IN LANDSCAPE (physical phone landscape OR manual rotate) */
-    #ntaCbtModal.cbt-landscape-rot #ntaActiveExamBody,
-    @media (orientation: landscape) and (max-width: 1024px) {
+    /* Valid standalone CSS for PC-style 2-column landscape CBT */
+    @media (orientation: landscape) and (max-width: 1100px) {
+      /* Ultra-slim 1-row CBT header: Title + Clock + Exit only (hide clutter!) */
       #ntaCbtModal > div > div:first-child {
-        padding: 6px 12px !important;
+        padding: 5px 12px !important;
+        flex-wrap: nowrap !important;
         gap: 8px !important;
       }
-      #ntaTestTitleHeader { font-size: 13px !important; }
+      #ntaCbtModal > div > div:first-child > div:first-child {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      #ntaCbtModal .bg-amber-500,
+      .nta-marking-mini,
+      #ntaTopicFilterSelect,
+      #ntaVariationSelect,
+      #ntaNewVariationBtn,
+      #openImportQuestionsBtn,
+      #ntaCbtModal > div > div:first-child > div:nth-child(2) > div:nth-child(1),
+      #ntaCbtModal > div > div:first-child > div:nth-child(2) > div:nth-child(2),
+      #ntaCbtModal > div > div:first-child > div:nth-child(2) > div:nth-child(3) {
+        display: none !important;
+      }
+      #ntaTestTitleHeader {
+        font-size: 12px !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      /* Left 68% Question & Options | Right 32% Question Numbering & Status Palette */
       #ntaActiveExamBody {
         display: grid !important;
-        grid-template-columns: 7fr 3fr !important;
+        grid-template-columns: 68fr 32fr !important;
         flex: 1 1 auto !important;
         overflow: hidden !important;
       }
@@ -1299,11 +1323,34 @@
         flex-direction: column !important;
         justify-content: space-between !important;
         overflow-y: auto !important;
-        padding: 12px 16px !important;
+        padding: 10px 14px !important;
         border-right: 1px solid #cbd5e1 !important;
         border-bottom: none !important;
         height: 100% !important;
       }
+      /* Hide extra Topic/Concept Builder pills inside question pane */
+      #ntaCurrentQTag,
+      #ntaActiveExamBody > div:first-child .bg-amber-50 {
+        display: none !important;
+      }
+      #ntaQuestionStem {
+        font-size: 13px !important;
+        line-height: 1.4 !important;
+        margin-bottom: 8px !important;
+      }
+      #ntaOptionsContainer > * {
+        padding: 6px 10px !important;
+        margin-bottom: 5px !important;
+        font-size: 12.5px !important;
+        min-height: 34px !important;
+      }
+      #ntaSaveNextBtn, #ntaSaveMarkReviewBtn {
+        padding: 6px 10px !important;
+        font-size: 11px !important;
+        min-height: 32px !important;
+      }
+
+      /* Right Column: Full PC-style Answered / Not Answered / Marked / Numbering Grid */
       #ntaActiveExamBody > div:nth-child(2) {
         display: flex !important;
         flex-direction: column !important;
@@ -1311,17 +1358,19 @@
         height: 100% !important;
         max-height: none !important;
         overflow-y: auto !important;
-        padding: 10px 12px !important;
+        padding: 8px 10px !important;
         background: #f8fafc !important;
         border-top: none !important;
       }
+      /* Hide Candidate badge in right pane so status counts + number grid fit cleanly */
+      #ntaActiveExamBody > div:nth-child(2) > div:first-child > div:first-child {
+        display: none !important;
+      }
       #ntaPaletteGrid {
         grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-        gap: 6px !important;
-        padding: 8px !important;
+        gap: 5px !important;
+        padding: 6px !important;
       }
-      #ntaQuestionStem { font-size: 13.5px !important; line-height: 1.45 !important; margin-bottom: 10px !important; }
-      #ntaOptionsContainer > * { padding: 8px 12px !important; margin-bottom: 6px !important; font-size: 13px !important; }
     }
 
     @media (max-width: 768px) and (orientation: portrait) {
@@ -1891,6 +1940,9 @@
                   </div>
 
                   <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" id="funChallengeBtn" class="spring-btn px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-extrabold flex items-center gap-1" title="60-Second Rapid Fire Bonus XP">
+                      <span>&#127922;</span><span>60s Quiz</span>
+                    </button>
                     <button type="button" id="heroQuickVaultBtn" class="spring-btn px-3.5 py-2 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 text-white hover:from-orange-600 hover:to-amber-600 text-xs font-extrabold shadow-md flex items-center gap-1.5">
                       <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
                       <span>Today's OMR</span>
@@ -1898,6 +1950,10 @@
                   </div>
                 </div>
 
+                <div id="funVibeBar" class="relative z-10 mt-2.5 px-2.5 py-1.5 rounded-xl bg-white/10 border border-white/10 text-[11px] font-medium text-amber-200 flex items-center justify-between gap-2">
+                  <span id="funVibeQuote" class="truncate">&#128293; Aaj toh paper ki watt laga denge — locked in!</span>
+                  <span id="funComboBadge" class="font-mono-num text-[10px] font-extrabold text-emerald-300 shrink-0">1x COMBO</span>
+                </div>
                 <!-- 3-Subject Apple-Fitness Style Mini Counters -->
                 <div class="relative z-10 grid grid-cols-3 gap-2 mt-3.5 pt-3 border-t border-white/15">
                   <button type="button" data-quick-add="Physics" class="spring-btn flex flex-col items-start justify-between p-2 rounded-xl bg-white/12 hover:bg-white/20 border border-white/15 text-left">
@@ -3062,16 +3118,16 @@
         { d: 40, tag: 'W3 • Sectionals', isMockDay: true, s1: ['Physics', 'phy_modern', 'PHYSICS SECTIONAL TEST (09:00–10:15)', '25 Questions (Timed 60m) + Error Autopsy. Target: 75+.', 'Sectional • 3.0h', 25, true], s2: ['Chemistry', 'chem_coord', 'CHEMISTRY SECTIONAL TEST (10:45–12:00)', '25 Questions (Timed 45m) + Error Autopsy. Target: 75+.', 'Sectional • 3.0h', 25, true] },
         { d: 41, tag: 'W3 • Sectionals', isMockDay: true, s1: ['Maths', 'math_vec3d', 'MATHS SECTIONAL TEST (09:00–10:30)', '25 Questions (Timed 75m) + 2.5h triage analysis. Target: 45+.', 'Sectional • 4.0h', 25, true], s2: ['Chemistry', 'chem_pblock_salt', 'Inorganic & Organic Rapid NCERT Audit', 'Color tables, named reagents, Coordination & p/d-block exceptions.', 'Zombie • 4.0h', 35, true] },
         { d: 42, tag: 'W3 • HL4 Lock', s1: ['Maths', 'math_pnc_trig', 'Application of Derivatives — AOD (Slot 2/2)', 'Monotonicity, local maxima/minima, tangents/normals, Rolle/LMVT • 30 PYQs.', 'Prime 1 + Ghiso • 5.0h', 30], s2: ['Physics', 'phy_rot', 'Rotational Motion — Standard MI & Axes (Slot 1/1)', 'Parallel/perpendicular axes, pure rolling incline speed, angular momentum • 25 PYQs.', 'Prime 2 + Zombie • 5.0h', 25] },
-        { d: 43, tag: 'W3 • Consolidation', s1: ['Physics', 'phy_emw', 'Electromagnetic Waves (Slot 1/1) + Graph Drill', 'E/B field amplitude, displacement current, EM spectrum + top graph PYQs • 30 PYQs.', 'Prime + Ghiso • 5.0h', 30], s2: ['Physics', 'phy_mech1', 'Fix Weaknesses Queue Elimination', 'Clear every flagged mistake from Nov 21 – Jan 02 before Benchmark.', 'Ghiso + Zombie • 4.5h', 30, true] },
-        { d: 44, tag: 'Syllabus Lock', isMockDay: true, s1: ['Physics', 'phy_modern', 'SYLLABUS LOCK BENCHMARK (09:00–12:00)', 'All 42 Chapters Complete! 75-Q Benchmark. Audit ≥56 attempts.', 'Benchmark • 3.0h', 40, true], s2: ['Chemistry', 'chem_coord', 'Benchmark Error Autopsy & Formula Lock (3.0h)', 'Zero fresh theory after Jan 3 — enter Winter Break Mock Phase.', 'Autopsy • 3.0h', 35, true] },
+        { d: 43, tag: 'W3 • Catch-Up Lock', s1: ['Chemistry', 'chem_atomic', 'Atomic Structure — Slot 2/2 (Catch-Up from Nov 22)', 'Quantum numbers, radial/angular nodes, photoelectric & de Broglie • Sheet #03 (25 PYQs).', 'Catch-Up • 3.5h', 25], s2: ['Chemistry', 'chem_bonding', 'Chemical Bonding & MOT — Slot 2/2 (Catch-Up from Nov 24)', 'VSEPR, MOT bond order, dipole moment, Fajan rules • Sheet #08 (25 PYQs).', 'Catch-Up • 3.5h', 25] },
+        { d: 44, tag: 'W3 • Catch-Up + EMW', s1: ['Physics', 'phy_emw', 'Electromagnetic Waves (Slot 1/1) + Graph Drill', 'E/B field amplitude, displacement current, EM spectrum order • Sheet #71 (25 PYQs).', '2-3h Rev • 3.0h', 25], s2: ['Maths', 'math_func_lim', 'Functions — Domain, Range & Inverse (Catch-Up from Nov 24)', 'Domain/range, one-one/onto, composite & inverse functions • Sheet #07 (25 PYQs).', 'Catch-Up • 4.0h', 25] },
 
         // WINDOW 3 (MOCK PHASE A): WINTER BREAK FULL MOCKS 1–4 (JAN 04 – JAN 09 • 6 SCHOOL-FREE DAYS • 9:00–12:00 AM SHIFT)
-        { d: 45, tag: 'Full Mock 1 (Break)', isMockDay: true, s1: ['Physics', 'phy_modern', 'FULL MOCK 1 (09:00–12:00 NTA Shift)', 'Complete 75Q CBT Simulation in actual morning exam timing.', 'Mock • 3.0h', 40, true], s2: ['Chemistry', 'chem_coord', 'Mock 1 — 3h Question Autopsy', 'Classify every miss: Reasoning vs Time Triage vs Precision.', 'Autopsy • 3.0h', 35, true] },
-        { d: 46, tag: 'Mock 1 Repair', s1: ['Physics', 'phy_electro', 'MOCK 1 TARGETED REPAIR (4.0h)', '30 PYQs strictly on top 3 weak chapters from Mock 1.', 'Prime + Ghiso • 4.5h', 30, true], s2: ['Chemistry', 'chem_biomol', 'NCERT Active Recall & Named Reactions', 'Inorganic color tables, Biomolecules, Organic reagents.', 'Zombie • 4.0h', 30, true] },
-        { d: 47, tag: 'Full Mock 2 (Break)', isMockDay: true, s1: ['Chemistry', 'chem_bonding', 'FULL MOCK 2 (09:00–12:00 NTA Shift)', 'Enforce Chem (40m) → Phy (50m) → Maths (70m) → Buffer (20m).', 'Mock • 3.0h', 40, true], s2: ['Maths', 'math_vec3d', 'Mock 2 — 3h Post-Mortem Audit', 'Pacing & 45-second skip discipline audit.', 'Autopsy • 3.0h', 35, true] },
-        { d: 48, tag: 'Full Mock 3 (Break)', isMockDay: true, s1: ['Physics', 'phy_optics', 'FULL MOCK 3 (15:00–18:00 Shift 2 Sim)', 'Evening Shift Simulation: Stamina test during afternoon dip.', 'Mock • 3.0h', 40, true], s2: ['Chemistry', 'chem_carbonyl', 'Mock 3 — 3h Stamina & Accuracy Audit', 'Eliminate silly sign/unit slips under fatigue.', 'Autopsy • 3.0h', 35, true] },
-        { d: 49, tag: 'Mock 2–3 Repair', s1: ['Physics', 'phy_current', 'PHYSICS PRECISION & GRAPH DRILL (4.0h)', 'Units, decimal conversions & slope/area graph PYQ lock.', 'Prime + Ghiso • 4.5h', 30, true], s2: ['Maths', 'math_conics', 'MATHS SELECTION & FORMULA LOCK (4.0h)', 'Conics tangents, King\'s property, Skew lines, Matrices.', 'Ghiso + Zombie • 4.0h', 30, true] },
-        { d: 50, tag: 'Full Mock 4 (Break)', isMockDay: true, s1: ['Physics', 'phy_mech1', 'FULL MOCK 4 (09:00–12:00 NTA Shift)', 'High-Stakes Simulation: Enforce ≥85.7% accuracy (≥56 attempts).', 'Mock • 3.0h', 40, true], s2: ['Maths', 'math_def_int', 'Mock 4 — 3h Trajectory Audit', 'Verify ≥192/300 (99%ile) readiness before school reopens Jan 10.', 'Autopsy • 3.0h', 35, true] },
+        { d: 45, tag: 'Jan 4 • FINAL SELECTED SLOT', s1: ['Physics', 'phy_rot', 'FINAL SELECTED CHAPTER LOCK (Weakest Selected Slot)', 'Finish any remaining selected-chapter PYQs (Rotational / Weakest HL1–4) — Strictly Last Selected Slot!', 'Final Lock • 4.5h', 25], s2: ['Physics', 'phy_modern', 'SYLLABUS LOCK BENCHMARK (75Q Diagnostic)', 'All selected chapters closed today! 75Q timed benchmark + error triage.', 'Benchmark • 3.5h', 25, true] },
+        { d: 46, tag: 'Jan 5 • FORMULA-ONLY BONUS', s1: ['Physics', 'phy_grav_fluid', 'Bonus Easy Formula Topics — Physics (Unselected Chapters)', 'Surface tension, excess pressure, terminal velocity, calorimetry, thermal expansion, Doppler/beats formulas.', 'Formula-Only • 4.0h', 25], s2: ['Maths', 'math_pnc_trig', 'Bonus Easy Formula Topics — Chem & Maths (Unselected)', 'Trig equations/identities, basic heights/properties, Chem practical/qualitative formula traps.', 'Formula-Only • 4.0h', 25] },
+        { d: 47, tag: 'Full Mock 1 (Jan 6)', isMockDay: true, s1: ['Physics', 'phy_modern', 'FULL MOCK 1 (09:00–12:00 NTA Shift)', 'Complete 75Q CBT Simulation • Target 185+ Net.', 'Mock 1 • 3.0h', 25, true], s2: ['Chemistry', 'chem_coord', 'Mock 1 — 3h Post-Mortem & Error Log', 'Classify every error into Silly vs Formula vs Concept.', 'Autopsy • 3.0h', 25, true] },
+        { d: 48, tag: 'Full Mock 2 (Jan 7)', isMockDay: true, s1: ['Chemistry', 'chem_bonding', 'FULL MOCK 2 (09:00–12:00 NTA Shift)', 'Enforce Chem (40m) -> Phy (55m) -> Math (75m).', 'Mock 2 • 3.0h', 25, true], s2: ['Maths', 'math_vec3d', 'Mock 2 — 3h Targeted Repair', 'Solve 20 PYQs strictly from Mock 2 weak chapters.', 'Repair • 3.0h', 25, true] },
+        { d: 49, tag: 'Full Mock 3 (Jan 8)', isMockDay: true, s1: ['Physics', 'phy_optics', 'FULL MOCK 3 (15:00–18:00 Shift 2 Sim)', 'Evening shift stamina + accuracy lock.', 'Mock 3 • 3.0h', 25, true], s2: ['Chemistry', 'chem_carbonyl', 'Mock 3 — 3h Post-Mortem & Graph Drill', 'Slope/area graphs & NCERT named reaction sweep.', 'Autopsy • 3.0h', 25, true] },
+        { d: 50, tag: 'Full Mock 4 (Jan 9)', isMockDay: true, s1: ['Physics', 'phy_mech1', 'FULL MOCK 4 (09:00–12:00 NTA Shift)', 'High-stakes simulation: strict 85%+ accuracy gate.', 'Mock 4 • 3.0h', 25, true], s2: ['Maths', 'math_matrices', 'Mock 4 — 3h Precision Audit', 'Eliminate negative-marking traps & speed bottlenecks.', 'Audit • 3.0h', 25, true] },
 
         // WINDOW 4: FINAL LOCK & TAPER (JAN 10 – JAN 19 • 10 DAYS • SCHOOL 1–5:30 PM • 7.5h/DAY • ZERO NEW CHAPTERS)
         { d: 51, tag: 'Full Mock 5 (Sun)', isMockDay: true, s1: ['Physics', 'phy_modern', 'FULL MOCK 5 (09:00–12:00 Confidence Lock)', 'Final full-length paper on Sunday before final school week.', 'Mock • 3.0h', 40, true], s2: ['Chemistry', 'chem_pblock_salt', 'Mock 5 Light Review & Rhythm Lock', 'Review errors calmly; lock exam-day pacing.', 'Autopsy • 2.5h', 35, true] },
@@ -6292,6 +6348,8 @@
         if (curDayObj.day === 13) return s.idx === 12 || (s.day === 13 && s.subject !== 'Physics');
         if (curDayObj.day === 16) return s.idx === 9;
         if (curDayObj.day === 23) return s.idx === 11;
+        if (curDayObj.day === 43) return s.idx === 3 || s.idx === 8;
+        if (curDayObj.day === 44) return s.idx === 7 || s.day === 43;
         return s.day === curDayObj.day;
       });
       if (!todaySheets.length) {
@@ -7070,6 +7128,107 @@
       }, { threshold: 0.08 });
       document.querySelectorAll('.bento-card, .ascend-card').forEach(card => observer.observe(card));
     });
+  </script>
+  <!-- 60s FUN RAPID-FIRE CHALLENGE MODAL -->
+  <div id="funQuizModal" class="fixed inset-0 z-[99999] hidden items-center justify-center bg-black/60 p-4">
+    <div class="w-full max-w-md rounded-2xl bg-white border border-slate-200 shadow-2xl overflow-hidden">
+      <div class="px-4 py-3 bg-[#141413] text-white flex items-center justify-between">
+        <span class="font-display font-bold text-sm">&#127922; 60s Rapid-Fire Bonus (+25 XP)</span>
+        <button type="button" id="closeFunQuizBtn" class="px-2 py-0.5 rounded bg-white/15 text-xs font-bold">&times;</button>
+      </div>
+      <div class="p-4 space-y-3">
+        <div id="funQuizMeta" class="text-[10px] font-mono-num font-bold uppercase text-orange-600">PHYSICS • QUICK TRIGGER</div>
+        <div id="funQuizQ" class="text-sm font-bold text-slate-900 leading-snug"></div>
+        <div id="funQuizOpts" class="grid grid-cols-1 gap-2"></div>
+        <div id="funQuizResult" class="hidden p-2.5 rounded-xl text-xs font-semibold"></div>
+        <button type="button" id="nextFunQuizBtn" class="w-full py-2 rounded-xl bg-[#141413] text-white text-xs font-bold">Next Random Question &rarr;</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function initFunDelight() {
+      const VIBES = [
+        "🔥 Aaj toh paper ki watt laga denge — locked in!",
+        "🧱 Grout bhar denge aaj weak chapters ka 💪",
+        "⚡ Negative marking se door, +4 ki baarish hogi 🎯",
+        "🧪 NCERT ki ek-ek line chaat jaao — free +16 marks!",
+        "🚀 Slow days aate hain, comeback usse bada hota hai!",
+        "😎 99%ile loading... bas ek slot aur lock karo!"
+      ];
+      let combo = 1;
+      const vibeEl = document.getElementById('funVibeQuote');
+      const comboEl = document.getElementById('funComboBadge');
+      if (vibeEl) {
+        vibeEl.textContent = VIBES[Math.floor(Math.random() * VIBES.length)];
+        vibeEl.style.cursor = 'pointer';
+        vibeEl.onclick = () => {
+          vibeEl.textContent = VIBES[Math.floor(Math.random() * VIBES.length)];
+        };
+      }
+
+      // Bump combo whenever user quick-logs PYQs
+      document.addEventListener('click', (e) => {
+        if (e.target.closest('[data-quick-add], .today-slot-checkbox')) {
+          combo = Math.min(5, combo + 1);
+          if (comboEl) comboEl.textContent = combo >= 3 ? `🚀 ${combo}x FIRE` : `⚡ ${combo}x COMBO`;
+        }
+      });
+
+      const modal = document.getElementById('funQuizModal');
+      const openBtn = document.getElementById('funChallengeBtn');
+      const closeBtn = document.getElementById('closeFunQuizBtn');
+      const nextBtn = document.getElementById('nextFunQuizBtn');
+
+      function loadRandomFunQ() {
+        if (typeof BUILTIN_PYQ_BANK === 'undefined') return;
+        const keys = Object.keys(BUILTIN_PYQ_BANK).filter(k => BUILTIN_PYQ_BANK[k] && BUILTIN_PYQ_BANK[k].length);
+        const rk = keys[Math.floor(Math.random() * keys.length)];
+        const arr = BUILTIN_PYQ_BANK[rk];
+        const q = arr[Math.floor(Math.random() * arr.length)];
+        const metaEl = document.getElementById('funQuizMeta');
+        const qEl = document.getElementById('funQuizQ');
+        const optsEl = document.getElementById('funQuizOpts');
+        const resEl = document.getElementById('funQuizResult');
+        if (metaEl) metaEl.textContent = `${rk.toUpperCase()} • ${q.year || 'PYQ'}`;
+        if (qEl) qEl.textContent = q.q;
+        if (resEl) { resEl.classList.add('hidden'); resEl.textContent = ''; }
+        if (optsEl) {
+          const letters = ['A','B','C','D'];
+          optsEl.innerHTML = (q.options || []).map((o, i) =>
+            `<button type="button" data-fq="${i}" class="p-2.5 text-left rounded-xl border border-slate-200 hover:border-orange-400 text-xs font-semibold bg-slate-50">(${letters[i]}) ${o}</button>`
+          ).join('');
+          optsEl.querySelectorAll('[data-fq]').forEach(b => {
+            b.onclick = () => {
+              const pick = Number(b.dataset.fq);
+              const ok = pick === q.ans;
+              optsEl.querySelectorAll('[data-fq]').forEach((x, idx) => {
+                if (idx === q.ans) x.style.cssText = 'background:#059669;color:#fff;border-color:#059669;';
+                else if (idx === pick && !ok) x.style.cssText = 'background:#dc2626;color:#fff;border-color:#dc2626;';
+              });
+              if (resEl) {
+                resEl.classList.remove('hidden');
+                resEl.className = 'p-2.5 rounded-xl text-xs font-semibold ' + (ok ? 'bg-emerald-50 text-emerald-800' : 'bg-rose-50 text-rose-800');
+                resEl.textContent = ok ? '🔥 Sahi Pakde! +25 Bonus XP!' : `❌ Correct: (${letters[q.ans]}) — ${q.sol ? q.sol.slice(0, 120) : ''}`;
+              }
+              if (ok && typeof burstConfetti === 'function') burstConfetti();
+              if (ok && typeof popXpToast === 'function') popXpToast('+25 BONUS XP 🔥');
+            };
+          });
+        }
+      }
+
+      if (openBtn && modal) {
+        openBtn.onclick = () => {
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          loadRandomFunQ();
+        };
+      }
+      if (closeBtn && modal) {
+        closeBtn.onclick = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+      }
+      if (nextBtn) nextBtn.onclick = loadRandomFunQ;
+    })();
   </script>
 </body>
 </html>
