@@ -17,6 +17,152 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
+/* === CUSTOMIZABLE 3D PROGRESS BARS: GLOW, SPEED & SPARK TIP === */
+:root {
+  --top-bar-glow: rgba(245, 158, 11, 0.65);
+  --top-bar-sweep: 2.0s;
+  --top-bar-pulse: 2.4s;
+
+  --pyq-bar-glow: rgba(16, 185, 129, 0.65);
+  --pyq-bar-sweep: 1.8s;
+  --pyq-bar-pulse: 2.2s;
+
+  --thermo-bar-glow: rgba(2, 132, 199, 0.65);
+  --thermo-bar-sweep: 2.2s;
+  --thermo-bar-pulse: 2.6s;
+
+  --phy-bar-glow: rgba(2, 132, 199, 0.58);
+  --chem-bar-glow: rgba(5, 150, 105, 0.58);
+  --math-bar-glow: rgba(225, 29, 72, 0.58);
+  --xp-bar-glow: rgba(245, 158, 11, 0.72);
+  --timer-bar-glow: rgba(37, 99, 235, 0.60);
+}
+
+.progress-fill,
+#topBarProgressFill,
+#todayPyqProgressBar,
+#thermometerFill,
+#phyThermometerBar,
+#chemThermometerBar,
+#mathThermometerBar,
+#timerProgressBar,
+#heroXpBarFill {
+  position: relative;
+  border-radius: 999px !important;
+  transform: translate3d(0, 0, 0);
+  transform-style: preserve-3d;
+  overflow: hidden !important;
+  transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, filter 0.3s ease !important;
+}
+
+.progress-fill::before,
+#topBarProgressFill::before,
+#todayPyqProgressBar::before,
+#thermometerFill::before,
+#phyThermometerBar::before,
+#chemThermometerBar::before,
+#mathThermometerBar::before,
+#timerProgressBar::before,
+#heroXpBarFill::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.58) 0%,
+    rgba(255, 255, 255, 0.14) 48%,
+    rgba(15, 23, 42, 0.22) 100%
+  );
+  box-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.85), inset 0 -1.5px 2px rgba(0, 0, 0, 0.22);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.progress-fill::after,
+#topBarProgressFill::after,
+#todayPyqProgressBar::after,
+#thermometerFill::after,
+#phyThermometerBar::after,
+#chemThermometerBar::after,
+#mathThermometerBar::after,
+#timerProgressBar::after,
+#heroXpBarFill::after {
+  content: "";
+  position: absolute;
+  top: -35%;
+  left: -45%;
+  width: 40%;
+  height: 170%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.20) 30%,
+    rgba(255, 255, 255, 0.88) 50%,
+    rgba(255, 255, 255, 0.20) 70%,
+    transparent 100%
+  );
+  transform: skewX(-24deg) translate3d(0, 0, 0);
+  animation: progSweep var(--prog-sweep-speed, 2.2s) cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
+  z-index: 3;
+}
+
+@keyframes progSweep {
+  0%   { left: -45%; opacity: 0.2; }
+  20%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { left: 135%; opacity: 0.2; }
+}
+
+@keyframes progPulse {
+  0%   { filter: brightness(1) saturate(1.04); }
+  100% { filter: brightness(1.16) saturate(1.24); }
+}
+
+#topBarProgressFill {
+  --prog-sweep-speed: var(--top-bar-sweep);
+  box-shadow: 0 0 14px var(--top-bar-glow), 0 3px 10px rgba(15, 23, 42, 0.18) !important;
+  animation: progPulse var(--top-bar-pulse) ease-in-out infinite alternate;
+}
+
+#todayPyqProgressBar {
+  --prog-sweep-speed: var(--pyq-bar-sweep);
+  box-shadow: 0 0 14px var(--pyq-bar-glow), 0 3px 10px rgba(15, 23, 42, 0.18) !important;
+  animation: progPulse var(--pyq-bar-pulse) ease-in-out infinite alternate;
+}
+
+#thermometerFill {
+  --prog-sweep-speed: var(--thermo-bar-sweep);
+  box-shadow: 0 0 15px var(--thermo-bar-glow), 0 3px 10px rgba(15, 23, 42, 0.18) !important;
+  animation: progPulse var(--thermo-bar-pulse) ease-in-out infinite alternate;
+}
+
+#phyThermometerBar { box-shadow: 0 0 12px var(--phy-bar-glow) !important; }
+#chemThermometerBar { box-shadow: 0 0 12px var(--chem-bar-glow) !important; }
+#mathThermometerBar { box-shadow: 0 0 12px var(--math-bar-glow) !important; }
+#heroXpBarFill { box-shadow: 0 0 14px var(--xp-bar-glow) !important; }
+#timerProgressBar { box-shadow: 0 0 12px var(--timer-bar-glow) !important; }
+
+.prog-3d-tip {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: #ffffff;
+  transform: translate3d(35%, -50%, 6px);
+  box-shadow: 0 0 8px #ffffff, 0 0 16px var(--tip-glow, #f59e0b);
+  pointer-events: none;
+  z-index: 4;
+  animation: progTipBeat var(--tip-speed, 1.4s) ease-in-out infinite;
+}
+
+@keyframes progTipBeat {
+  0%, 100% { transform: translate3d(35%, -50%, 6px) scale(0.92); }
+  50%      { transform: translate3d(35%, -50%, 9px) scale(1.25); }
+}
     :root {
       --bg-canvas: #F6F7FB;
       --bg-surface: rgba(255, 255, 255, 0.80);
@@ -8060,6 +8206,133 @@
         }).observe(ladBody, { childList: true });
       }
     })();
+<script>
+  (function initFinal3DProgressEngine() {
+    const BAR_CONFIG = {
+      '#topBarProgressFill': {
+        glow: 'rgba(245, 158, 11, 0.72)',
+        tipGlow: '#f59e0b',
+        sweepSec: '1.9s',
+        pulseSec: '2.2s',
+        tipSec: '1.3s'
+      },
+      '#todayPyqProgressBar': {
+        glow: 'rgba(16, 185, 129, 0.72)',
+        tipGlow: '#10b981',
+        sweepSec: '1.7s',
+        pulseSec: '2.0s',
+        tipSec: '1.2s'
+      },
+      '#thermometerFill': {
+        glow: 'rgba(2, 132, 199, 0.72)',
+        tipGlow: '#38bdf8',
+        sweepSec: '2.1s',
+        pulseSec: '2.5s',
+        tipSec: '1.4s'
+      },
+      '#phyThermometerBar': {
+        glow: 'rgba(2, 132, 199, 0.62)',
+        tipGlow: '#0284c7',
+        sweepSec: '2.2s',
+        pulseSec: '2.6s',
+        tipSec: '1.5s'
+      },
+      '#chemThermometerBar': {
+        glow: 'rgba(5, 150, 105, 0.62)',
+        tipGlow: '#059669',
+        sweepSec: '2.2s',
+        pulseSec: '2.6s',
+        tipSec: '1.5s'
+      },
+      '#mathThermometerBar': {
+        glow: 'rgba(225, 29, 72, 0.62)',
+        tipGlow: '#e11d48',
+        sweepSec: '2.2s',
+        pulseSec: '2.6s',
+        tipSec: '1.5s'
+      },
+      '#timerProgressBar': {
+        glow: 'rgba(37, 99, 235, 0.65)',
+        tipGlow: '#2563eb',
+        sweepSec: '2.0s',
+        pulseSec: '2.4s',
+        tipSec: '1.3s'
+      },
+      '#heroXpBarFill': {
+        glow: 'rgba(245, 158, 11, 0.75)',
+        tipGlow: '#fbbf24',
+        sweepSec: '1.8s',
+        pulseSec: '2.1s',
+        tipSec: '1.2s'
+      }
+    };
+
+    const ALL_SELECTORS = ['.progress-fill', ...Object.keys(BAR_CONFIG)];
+
+    function applyConfigToBar(bar) {
+      let matched = null;
+      for (const [sel, cfg] of Object.entries(BAR_CONFIG)) {
+        if (bar.matches(sel)) {
+          matched = cfg;
+          break;
+        }
+      }
+
+      const cfg = matched || {
+        glow: 'rgba(245, 158, 11, 0.58)',
+        tipGlow: '#f59e0b',
+        sweepSec: '2.2s',
+        pulseSec: '2.6s',
+        tipSec: '1.4s'
+      };
+
+      bar.style.setProperty('--prog-sweep-speed', cfg.sweepSec);
+      bar.style.animation = `progPulse ${cfg.pulseSec} ease-in-out infinite alternate`;
+      bar.style.boxShadow = `0 0 14px ${cfg.glow}, 0 3px 10px rgba(15, 23, 42, 0.16)`;
+
+      let tip = bar.querySelector('.prog-3d-tip');
+      if (!tip) {
+        tip = document.createElement('span');
+        tip.className = 'prog-3d-tip';
+        tip.setAttribute('aria-hidden', 'true');
+        bar.appendChild(tip);
+      }
+
+      tip.style.setProperty('--tip-glow', cfg.tipGlow);
+      tip.style.setProperty('--tip-speed', cfg.tipSec);
+
+      const pct = parseFloat(bar.style.width) || 0;
+      tip.style.opacity = pct > 2 ? '1' : '0';
+    }
+
+    function syncAllProgressBars() {
+      document.querySelectorAll(ALL_SELECTORS.join(',')).forEach(applyConfigToBar);
+    }
+
+    window.AscendProgressFX = {
+      config: BAR_CONFIG,
+      setBarStyle(selector, overrides = {}) {
+        BAR_CONFIG[selector] = { ...(BAR_CONFIG[selector] || {}), ...overrides };
+        syncAllProgressBars();
+      },
+      refresh: syncAllProgressBars
+    };
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', syncAllProgressBars);
+    } else {
+      syncAllProgressBars();
+    }
+
+    const observer = new MutationObserver(syncAllProgressBars);
+    observer.observe(document.body, {
+      attributes: true,
+      childList: true,
+      subtree: true,
+      attributeFilter: ['style', 'class']
+    });
+  })();
+</script>
   </script>
 </body>
 </html>
