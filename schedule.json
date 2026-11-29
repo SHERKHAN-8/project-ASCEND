@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-27.1",
+  "version": "2026-11-29.1",
   "days": [
     {
       "d": 1,
@@ -858,181 +858,174 @@
     },
     {
       "d": 43,
-      "tag": "W3 • Consolidation",
+      "tag": "W3 • Catch-Up Lock",
       "s1": [
-        "Physics",
-        "phy_emw",
-        "Electromagnetic Waves (Slot 1/1) + Graph Drill",
-        "E/B field amplitude, displacement current, EM spectrum + top graph PYQs • 30 PYQs.",
-        "Prime + Ghiso • 5.0h",
-        30
+        "Chemistry",
+        "chem_atomic",
+        "Atomic Structure — Slot 2/2 (Catch-Up from Nov 22)",
+        "Quantum numbers, radial/angular nodes, photoelectric & de Broglie • Sheet #03 (25 PYQs).",
+        "Catch-Up • 3.5h",
+        25
       ],
       "s2": [
-        "Physics",
-        "phy_mech1",
-        "Fix Weaknesses Queue Elimination",
-        "Clear every flagged mistake from Nov 21 – Jan 02 before Benchmark.",
-        "Ghiso + Zombie • 4.5h",
-        30,
-        true
+        "Chemistry",
+        "chem_bonding",
+        "Chemical Bonding & MOT — Slot 2/2 (Catch-Up from Nov 24)",
+        "VSEPR, MOT bond order, dipole moment, Fajan rules • Sheet #08 (25 PYQs).",
+        "Catch-Up • 3.5h",
+        25
       ]
     },
     {
       "d": 44,
-      "tag": "Syllabus Lock",
-      "isMockDay": true,
+      "tag": "W3 • Catch-Up + EMW",
       "s1": [
         "Physics",
-        "phy_modern",
-        "SYLLABUS LOCK BENCHMARK (09:00–12:00)",
-        "All 42 Chapters Complete! 75-Q Benchmark. Audit ≥56 attempts.",
-        "Benchmark • 3.0h",
-        40,
-        true
+        "phy_emw",
+        "Electromagnetic Waves (Slot 1/1) + Graph Drill",
+        "E/B field amplitude, displacement current, EM spectrum order • Sheet #71 (25 PYQs).",
+        "2-3h Rev • 3.0h",
+        25
       ],
       "s2": [
-        "Chemistry",
-        "chem_coord",
-        "Benchmark Error Autopsy & Formula Lock (3.0h)",
-        "Zero fresh theory after Jan 3 — enter Winter Break Mock Phase.",
-        "Autopsy • 3.0h",
-        35,
-        true
+        "Maths",
+        "math_func_lim",
+        "Functions — Domain, Range & Inverse (Catch-Up from Nov 24)",
+        "Domain/range, one-one/onto, composite & inverse functions • Sheet #07 (25 PYQs).",
+        "Catch-Up • 4.0h",
+        25
       ]
     },
     {
       "d": 45,
-      "tag": "Full Mock 1 (Break)",
-      "isMockDay": true,
+      "tag": "Jan 4 • FINAL SELECTED SLOT",
       "s1": [
         "Physics",
-        "phy_modern",
-        "FULL MOCK 1 (09:00–12:00 NTA Shift)",
-        "Complete 75Q CBT Simulation in actual morning exam timing.",
-        "Mock • 3.0h",
-        40,
-        true
+        "phy_rot",
+        "FINAL SELECTED CHAPTER LOCK (Weakest Selected Slot)",
+        "Finish any remaining selected-chapter PYQs (Rotational / Weakest HL1–4) — Strictly Last Selected Slot!",
+        "Final Lock • 4.5h",
+        25
       ],
       "s2": [
-        "Chemistry",
-        "chem_coord",
-        "Mock 1 — 3h Question Autopsy",
-        "Classify every miss: Reasoning vs Time Triage vs Precision.",
-        "Autopsy • 3.0h",
-        35,
+        "Physics",
+        "phy_modern",
+        "SYLLABUS LOCK BENCHMARK (75Q Diagnostic)",
+        "All selected chapters closed today! 75Q timed benchmark + error triage.",
+        "Benchmark • 3.5h",
+        25,
         true
       ]
     },
     {
       "d": 46,
-      "tag": "Mock 1 Repair",
+      "tag": "Jan 5 • FORMULA-ONLY BONUS",
       "s1": [
         "Physics",
-        "phy_electro",
-        "MOCK 1 TARGETED REPAIR (4.0h)",
-        "30 PYQs strictly on top 3 weak chapters from Mock 1.",
-        "Prime + Ghiso • 4.5h",
-        30,
-        true
+        "phy_grav_fluid",
+        "Bonus Easy Formula Topics — Physics (Unselected Chapters)",
+        "Surface tension, excess pressure, terminal velocity, calorimetry, thermal expansion, Doppler/beats formulas.",
+        "Formula-Only • 4.0h",
+        25
       ],
       "s2": [
-        "Chemistry",
-        "chem_biomol",
-        "NCERT Active Recall & Named Reactions",
-        "Inorganic color tables, Biomolecules, Organic reagents.",
-        "Zombie • 4.0h",
-        30,
-        true
+        "Maths",
+        "math_pnc_trig",
+        "Bonus Easy Formula Topics — Chem & Maths (Unselected)",
+        "Trig equations/identities, basic heights/properties, Chem practical/qualitative formula traps.",
+        "Formula-Only • 4.0h",
+        25
       ]
     },
     {
       "d": 47,
-      "tag": "Full Mock 2 (Break)",
+      "tag": "Full Mock 1 (Jan 6)",
       "isMockDay": true,
       "s1": [
-        "Chemistry",
-        "chem_bonding",
-        "FULL MOCK 2 (09:00–12:00 NTA Shift)",
-        "Enforce Chem (40m) → Phy (50m) → Maths (70m) → Buffer (20m).",
-        "Mock • 3.0h",
-        40,
+        "Physics",
+        "phy_modern",
+        "FULL MOCK 1 (09:00–12:00 NTA Shift)",
+        "Complete 75Q CBT Simulation • Target 185+ Net.",
+        "Mock 1 • 3.0h",
+        25,
         true
       ],
       "s2": [
-        "Maths",
-        "math_vec3d",
-        "Mock 2 — 3h Post-Mortem Audit",
-        "Pacing & 45-second skip discipline audit.",
+        "Chemistry",
+        "chem_coord",
+        "Mock 1 — 3h Post-Mortem & Error Log",
+        "Classify every error into Silly vs Formula vs Concept.",
         "Autopsy • 3.0h",
-        35,
+        25,
         true
       ]
     },
     {
       "d": 48,
-      "tag": "Full Mock 3 (Break)",
+      "tag": "Full Mock 2 (Jan 7)",
       "isMockDay": true,
       "s1": [
-        "Physics",
-        "phy_optics",
-        "FULL MOCK 3 (15:00–18:00 Shift 2 Sim)",
-        "Evening Shift Simulation: Stamina test during afternoon dip.",
-        "Mock • 3.0h",
-        40,
+        "Chemistry",
+        "chem_bonding",
+        "FULL MOCK 2 (09:00–12:00 NTA Shift)",
+        "Enforce Chem (40m) -> Phy (55m) -> Math (75m).",
+        "Mock 2 • 3.0h",
+        25,
         true
       ],
       "s2": [
-        "Chemistry",
-        "chem_carbonyl",
-        "Mock 3 — 3h Stamina & Accuracy Audit",
-        "Eliminate silly sign/unit slips under fatigue.",
-        "Autopsy • 3.0h",
-        35,
+        "Maths",
+        "math_vec3d",
+        "Mock 2 — 3h Targeted Repair",
+        "Solve 20 PYQs strictly from Mock 2 weak chapters.",
+        "Repair • 3.0h",
+        25,
         true
       ]
     },
     {
       "d": 49,
-      "tag": "Mock 2–3 Repair",
+      "tag": "Full Mock 3 (Jan 8)",
+      "isMockDay": true,
       "s1": [
         "Physics",
-        "phy_current",
-        "PHYSICS PRECISION & GRAPH DRILL (4.0h)",
-        "Units, decimal conversions & slope/area graph PYQ lock.",
-        "Prime + Ghiso • 4.5h",
-        30,
+        "phy_optics",
+        "FULL MOCK 3 (15:00–18:00 Shift 2 Sim)",
+        "Evening shift stamina + accuracy lock.",
+        "Mock 3 • 3.0h",
+        25,
         true
       ],
       "s2": [
-        "Maths",
-        "math_conics",
-        "MATHS SELECTION & FORMULA LOCK (4.0h)",
-        "Conics tangents, King's property, Skew lines, Matrices.",
-        "Ghiso + Zombie • 4.0h",
-        30,
+        "Chemistry",
+        "chem_carbonyl",
+        "Mock 3 — 3h Post-Mortem & Graph Drill",
+        "Slope/area graphs & NCERT named reaction sweep.",
+        "Autopsy • 3.0h",
+        25,
         true
       ]
     },
     {
       "d": 50,
-      "tag": "Full Mock 4 (Break)",
+      "tag": "Full Mock 4 (Jan 9)",
       "isMockDay": true,
       "s1": [
         "Physics",
         "phy_mech1",
         "FULL MOCK 4 (09:00–12:00 NTA Shift)",
-        "High-Stakes Simulation: Enforce ≥85.7% accuracy (≥56 attempts).",
-        "Mock • 3.0h",
-        40,
+        "High-stakes simulation: strict 85%+ accuracy gate.",
+        "Mock 4 • 3.0h",
+        25,
         true
       ],
       "s2": [
         "Maths",
-        "math_def_int",
-        "Mock 4 — 3h Trajectory Audit",
-        "Verify ≥192/300 (99%ile) readiness before school reopens Jan 10.",
-        "Autopsy • 3.0h",
-        35,
+        "math_matrices",
+        "Mock 4 — 3h Precision Audit",
+        "Eliminate negative-marking traps & speed bottlenecks.",
+        "Audit • 3.0h",
+        25,
         true
       ]
     },
