@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29.1",
+  "version": "2026-11-29.2",
   "days": [
     {
       "d": 1,
@@ -305,23 +305,31 @@
     },
     {
       "d": 16,
-      "tag": "Weekly Test 2",
+      "tag": "Weekly Test 2 • Pre-L&CD",
       "isMockDay": true,
       "s1": [
         "Physics",
         "phy_electro",
         "WEEKLY CUMULATIVE TEST 2 (09:00–12:00)",
-        "60 Questions on HL1 + HL2 (Thermo, Electro, Current, GOC).",
+        "60 Questions on HL1 + HL2.",
         "Test • 3.0h",
-        30,
+        25,
         true
       ],
       "s2": [
         "Maths",
+        "math_func_lim",
+        "Functions — Domain, Range & Inverse (Pre-Continuity)",
+        "Before Day 17 Continuity & Diff: domain/range, one-one/onto, inverse • Sheet #07 (25 PYQs).",
+        "Catch-Up • 3.5h",
+        25
+      ],
+      "s3": [
+        "Maths",
         "math_quad_complex",
-        "Quadratic Equations (Catch-Up) + Test 2 Autopsy",
-        "Common roots, location of roots, Newton sum, parabola sign • Sheet #09 (25 PYQs).",
-        "2-3h Rev • 3.0h",
+        "Quadratic Equations (Catch-Up • Pre-Conics)",
+        "Common roots, location of roots, Newton sum • Sheet #09 (25 PYQs).",
+        "2-3h Rev • 2.5h",
         25
       ]
     },
@@ -447,23 +455,31 @@
     },
     {
       "d": 23,
-      "tag": "Weekly Test 3",
+      "tag": "Weekly Test 3 • Pre-Coord",
       "isMockDay": true,
       "s1": [
         "Physics",
         "phy_grav_fluid",
         "WEEKLY CUMULATIVE TEST 3 (09:00–12:00)",
-        "Focus on HL2 + early HL3 (Electrochem, Kinetics, Gravitation/Fluids, Halo/Alc).",
+        "Focus on HL2 + early HL3.",
         "Test • 3.0h",
-        30,
+        25,
         true
       ],
       "s2": [
+        "Chemistry",
+        "chem_bonding",
+        "Chemical Bonding & MOT (Slot 2/2 — Pre-Coordination)",
+        "Before Day 25 Coordination: VSEPR, MOT bond order, dipole moment, Fajan rules • Sheet #08 (25 PYQs).",
+        "Catch-Up • 3.5h",
+        25
+      ],
+      "s3": [
         "Maths",
         "math_quad_complex",
-        "Complex Numbers (Catch-Up) + Test 3 Autopsy",
+        "Complex Numbers (Slot 2/2 Catch-Up)",
         "Modulus/argument, De Moivre, cube roots of unity, Argand locus • Sheet #11 (25 PYQs).",
-        "2-3h Rev • 3.0h",
+        "2-3h Rev • 2.5h",
         25
       ]
     },
@@ -569,21 +585,29 @@
     },
     {
       "d": 29,
-      "tag": "W2B • HL3 Lock",
+      "tag": "W2B • HL3 Lock + Pre-Modern",
       "s1": [
         "Maths",
         "math_matrices",
         "Determinants & System of Equations (Slot 2/2)",
-        "Cramer rule consistency (unique/infinite/no solution), determinant properties • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Cramer rule consistency, homogeneous/non-homogeneous • 25 PYQs.",
+        "Prime + Ghiso • 4.0h",
         25
       ],
       "s2": [
         "Physics",
         "phy_solids",
         "Mechanical Properties of Solids (Slot 1/1)",
-        "Young's & bulk modulus, stress-strain graph, elastic energy • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "Stress-strain, Young modulus, elastic energy • 20 PYQs.",
+        "2-3h Rev • 2.0h",
+        20
+      ],
+      "s3": [
+        "Chemistry",
+        "chem_atomic",
+        "Atomic Structure (Slot 2/2 — Pre-Modern Physics)",
+        "Before Day 33 Modern Physics: quantum numbers, radial/angular nodes, Bohr/de Broglie • Sheet #03 (25 PYQs).",
+        "Catch-Up • 2.5h",
         25
       ]
     },
@@ -858,41 +882,41 @@
     },
     {
       "d": 43,
-      "tag": "W3 • Catch-Up Lock",
-      "s1": [
-        "Chemistry",
-        "chem_atomic",
-        "Atomic Structure — Slot 2/2 (Catch-Up from Nov 22)",
-        "Quantum numbers, radial/angular nodes, photoelectric & de Broglie • Sheet #03 (25 PYQs).",
-        "Catch-Up • 3.5h",
-        25
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_bonding",
-        "Chemical Bonding & MOT — Slot 2/2 (Catch-Up from Nov 24)",
-        "VSEPR, MOT bond order, dipole moment, Fajan rules • Sheet #08 (25 PYQs).",
-        "Catch-Up • 3.5h",
-        25
-      ]
-    },
-    {
-      "d": 44,
-      "tag": "W3 • Catch-Up + EMW",
+      "tag": "W3 • Consolidation",
       "s1": [
         "Physics",
         "phy_emw",
         "Electromagnetic Waves (Slot 1/1) + Graph Drill",
         "E/B field amplitude, displacement current, EM spectrum order • Sheet #71 (25 PYQs).",
-        "2-3h Rev • 3.0h",
+        "2-3h Rev • 3.5h",
+        25
+      ],
+      "s2": [
+        "Physics",
+        "phy_modern",
+        "Fix Weaknesses Queue Elimination",
+        "Clear top pending error-log items across HL1–HL4 before Jan 4 lock.",
+        "Repair • 4.0h",
+        25
+      ]
+    },
+    {
+      "d": 44,
+      "tag": "W3 • Pre-Lock Sweep",
+      "s1": [
+        "Chemistry",
+        "chem_pblock_salt",
+        "Inorganic & Organic High-Yield NCERT Sweep",
+        "Final NCERT exception & named reaction lock.",
+        "Rev • 4.0h",
         25
       ],
       "s2": [
         "Maths",
-        "math_func_lim",
-        "Functions — Domain, Range & Inverse (Catch-Up from Nov 24)",
-        "Domain/range, one-one/onto, composite & inverse functions • Sheet #07 (25 PYQs).",
-        "Catch-Up • 4.0h",
+        "math_def_int",
+        "Calculus & Algebra Speed Drill",
+        "Timed 25-PYQ mixed set on weak selected topics.",
+        "Drill • 4.0h",
         25
       ]
     },
