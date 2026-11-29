@@ -1562,6 +1562,90 @@
       gap: 2px;
     }
 
+
+    /* === TAGDE FLAGSHIP ANIMATIONS & 6-COL MOBILE NAV === */
+    @media (max-width: 768px) {
+      .mobile-bottom-nav {
+        grid-template-columns: repeat(6, 1fr) !important;
+        padding: 6px 2px calc(6px + env(safe-area-inset-bottom, 0px)) !important;
+      }
+      .mob-nav-btn { font-size: 9px !important; }
+      .mob-svg { width: 18px !important; height: 18px !important; }
+    }
+    .view-panel:not(.view-hidden) {
+      animation: viewSlideIn 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes viewSlideIn {
+      from { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.99); }
+      to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+    .target-chap-item {
+      animation: cardPopCascade 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .target-chap-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px -8px rgba(20, 20, 19, 0.14);
+    }
+    @keyframes cardPopCascade {
+      from { opacity: 0; transform: translateY(10px) scale(0.97); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .progress-fill {
+      position: relative;
+      overflow: hidden;
+    }
+    .progress-fill::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+      transform: translateX(-100%);
+      animation: barShimmer 2.4s infinite;
+    }
+    @keyframes barShimmer {
+      to { transform: translateX(100%); }
+    }
+
+
+    /* === ULTRA-CONCISE, ZERO-BLOAT ENJOYABLE MOBILE HOME === */
+    @media (max-width: 768px) {
+      /* 1. Hide redundant Horizon Strip (Reactor already shows Day XX/60 & Days Left) */
+      #horizonStatusStrip { display: none !important; }
+
+      /* 2. Hide heavy Zone 02 (Syllabus Mastery) & Zone 03 (Error-Log Form) & redundant giant Focus Clock on Today tab */
+      #thermometerCard,
+      #viewMission > div:nth-child(2),
+      #viewMission > div:first-child > div:first-child {
+        display: none !important;
+      }
+
+      /* 3. Tighten spacing & make Reactor sleeker */
+      #ascendIgnitionReactor {
+        min-height: 118px !important;
+        margin-bottom: 10px !important;
+      }
+      #ascendIgnitionReactor > div {
+        padding: 12px 14px !important;
+      }
+      #todaysCommandCard {
+        padding: 14px !important;
+      }
+      #dayHeroTitle {
+        font-size: 15px !important;
+        line-height: 1.25 !important;
+      }
+      /* Hide redundant Protected-16 yellow pill inside Today's slots */
+      #todaySlotsContainer .badge-gold {
+        display: none !important;
+      }
+      /* Clean breathing room above bottom dock */
+      main {
+        padding-top: 10px !important;
+        padding-bottom: 84px !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1627,6 +1711,9 @@
           <button id="navTabTopics" data-view="topics" class="view-tab spring-btn px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-2 text-slate-600 hover:text-slate-900">
             <i data-lucide="flame" class="w-3.5 h-3.5"></i>
             <span>Topic Priority</span>
+          </button>
+          <button id="navTabTarget" data-view="target" class="view-tab spring-btn px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-2 text-slate-600 hover:text-slate-900">
+            <span>&#127919; Score Target</span>
           </button>
           <button id="navTabTimeline" data-view="timeline" class="view-tab spring-btn px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-2 text-slate-600 hover:text-slate-900">
             <span>60-Day Roadmap</span>
@@ -2514,6 +2601,71 @@
     <!-- =================================================================== -->
     <!-- VIEW 3: ANALYTICS & MOCK VAULT                                      -->
     <!-- =================================================================== -->
+        <!-- =================================================================== -->
+    <!-- VIEW 6: AI SCORE TARGET & HIGHEST-EFFICIENCY CHAPTER OPTIMIZER      -->
+    <!-- =================================================================== -->
+    <section id="viewTargetPlanner" class="view-panel view-hidden space-y-4">
+      <div class="bento-card p-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200/80">
+          <div>
+            <span class="px-2 py-0.5 rounded-full bg-orange-100 border border-orange-300 text-orange-800 text-[10px] font-mono-num font-extrabold uppercase">AI EFFICIENCY OPTIMIZER</span>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-slate-900 mt-1">Target Score &rarr; Minimum High-ROI Chapter Plan</h2>
+            <p class="text-xs text-slate-500 mt-0.5">Type your target JEE Main marks (out of 300) to generate the most efficient chapter roadmap.</p>
+          </div>
+        </div>
+
+        <div class="mt-4 grid grid-cols-1 md:grid-cols-12 gap-3 items-end">
+          <div class="md:col-span-4">
+            <label for="targetMarksInput" class="block text-[11px] font-mono-num font-bold uppercase text-slate-600 mb-1">Target Marks (out of 300)</label>
+            <input id="targetMarksInput" type="number" min="60" max="295" step="5" value="190" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-mono-num font-extrabold text-lg text-slate-900 bg-white focus:outline-none focus:ring-2 focus:ring-orange-500" />
+          </div>
+          <div class="md:col-span-5">
+            <label for="targetStrategySelect" class="block text-[11px] font-mono-num font-bold uppercase text-slate-600 mb-1">Optimization Mode</label>
+            <select id="targetStrategySelect" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold text-slate-800 bg-white">
+              <option value="roi">Highest ROI (Minimum Chapters &amp; Effort)</option>
+              <option value="balanced">Balanced PCM (Equal Subject Coverage)</option>
+              <option value="phychem">Physics + Chemistry Heavy (Max Accuracy)</option>
+            </select>
+          </div>
+          <div class="md:col-span-3">
+            <button id="generateTargetPlanBtn" type="button" class="spring-btn w-full py-2.5 px-4 rounded-xl bg-[#141413] hover:bg-orange-600 text-white font-display font-bold text-xs shadow-md">
+              &#9889; Generate Best List
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Target Presets -->
+        <div class="flex flex-wrap items-center gap-1.5 mt-3">
+          <button type="button" class="target-preset-btn ladder-pill-btn text-[11px]" data-tpreset="150">150+ (NIT Safe)</button>
+          <button type="button" class="target-preset-btn ladder-pill-btn text-[11px]" data-tpreset="190">190+ (99%ile Gate)</button>
+          <button type="button" class="target-preset-btn ladder-pill-btn text-[11px]" data-tpreset="225">225+ (99.6%ile)</button>
+          <button type="button" class="target-preset-btn ladder-pill-btn text-[11px]" data-tpreset="260">260+ (Top 0.2%)</button>
+        </div>
+
+        <!-- Live Calculated Summary Banner -->
+        <div id="targetPlanSummary" class="mt-4 p-4 rounded-2xl bg-[#141413] text-white grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div>
+            <div class="text-[10px] font-mono-num uppercase text-slate-400">Chapters Needed</div>
+            <div id="tpChapCount" class="font-mono-num font-extrabold text-xl text-orange-400">0 / 42</div>
+          </div>
+          <div>
+            <div class="text-[10px] font-mono-num uppercase text-slate-400">Projected Net (85% Acc)</div>
+            <div id="tpNetMarks" class="font-mono-num font-extrabold text-xl text-emerald-400">0 M</div>
+          </div>
+          <div>
+            <div class="text-[10px] font-mono-num uppercase text-slate-400">Total PYQ Volume</div>
+            <div id="tpPyqTotal" class="font-mono-num font-extrabold text-xl text-amber-300">0 Qs</div>
+          </div>
+          <div>
+            <div class="text-[10px] font-mono-num uppercase text-slate-400">PCM Split</div>
+            <div id="tpPcmSplit" class="font-mono-num font-bold text-xs text-slate-200 mt-1">P:0 • C:0 • M:0</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="targetPlanResultsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </section>
+
     <section id="viewAnalytics" class="view-panel view-hidden space-y-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <div class="lg:col-span-7 bento-card p-5 sm:p-6">
@@ -4998,7 +5150,8 @@
         chapters: document.getElementById('viewChapters'),
         topics: document.getElementById('viewTopics'),
         timeline: document.getElementById('viewTimeline'),
-        analytics: document.getElementById('viewAnalytics')
+        analytics: document.getElementById('viewAnalytics'),
+        target: document.getElementById('viewTargetPlanner')
       };
       Object.keys(views).forEach(k => {
         if (!views[k]) return;
@@ -6621,6 +6774,10 @@
       <svg class="mob-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
       <span>25 PYQs</span>
     </button>
+    <button type="button" class="mob-nav-btn" data-mob-view="target">
+      <svg class="mob-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+      <span>Target</span>
+    </button>
     <button type="button" class="mob-nav-btn" data-mob-view="timeline">
       <svg class="mob-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
       <span>60-Day</span>
@@ -7229,6 +7386,129 @@
         closeBtn.onclick = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
       }
       if (nextBtn) nextBtn.onclick = loadRandomFunQ;
+    })();
+  </script>
+  <script>
+    function renderTargetPlanner() {
+      if (typeof CHAPTER_REGISTRY === 'undefined') return;
+      const inp = document.getElementById('targetMarksInput');
+      const modeSel = document.getElementById('targetStrategySelect');
+      const grid = document.getElementById('targetPlanResultsGrid');
+      if (!inp || !modeSel || !grid) return;
+
+      const targetMarks = Math.max(60, Math.min(295, Number(inp.value) || 190));
+      const mode = modeSel.value || 'roi';
+
+      // Efficiency score = (Marks weight * accuracy factor) / effort + Protected-16 & Tier-1 boost
+      function effScore(ch) {
+        let base = (ch.marks || 4) / Math.max(15, ch.pyqTarget || 25);
+        if (ch.protected) base *= 1.32;
+        if (ch.tier === 1) base *= 1.22;
+        else if (ch.tier === 3) base *= 0.72;
+        if (mode === 'phychem' && (ch.subject === 'Physics' || ch.subject === 'Chemistry')) base *= 1.38;
+        return base;
+      }
+
+      const pool = [...CHAPTER_REGISTRY].sort((a, b) => effScore(b) - effScore(a));
+      const picked = [];
+      let estNet = 0;
+
+      if (mode === 'balanced') {
+        const bySubj = {
+          Physics: pool.filter(c => c.subject === 'Physics'),
+          Chemistry: pool.filter(c => c.subject === 'Chemistry'),
+          Maths: pool.filter(c => c.subject === 'Maths')
+        };
+        let i = 0;
+        while (estNet < targetMarks && (bySubj.Physics[i] || bySubj.Chemistry[i] || bySubj.Maths[i])) {
+          for (const s of ['Chemistry', 'Physics', 'Maths']) {
+            const ch = bySubj[s][i];
+            if (ch && estNet < targetMarks) {
+              picked.push(ch);
+              estNet += (ch.marks || 4) * 0.85;
+            }
+          }
+          i++;
+        }
+      } else {
+        for (const ch of pool) {
+          if (estNet >= targetMarks) break;
+          picked.push(ch);
+          estNet += (ch.marks || 4) * 0.85;
+        }
+      }
+
+      const totalPyqs = picked.reduce((acc, c) => acc + (c.pyqTarget || 25), 0);
+      const pM = Math.round(picked.filter(c => c.subject === 'Physics').reduce((a, c) => a + c.marks * 0.85, 0));
+      const cM = Math.round(picked.filter(c => c.subject === 'Chemistry').reduce((a, c) => a + c.marks * 0.85, 0));
+      const mM = Math.round(picked.filter(c => c.subject === 'Maths').reduce((a, c) => a + c.marks * 0.85, 0));
+
+      document.getElementById('tpChapCount').textContent = `${picked.length} / ${CHAPTER_REGISTRY.length}`;
+      document.getElementById('tpNetMarks').textContent = `~${Math.round(estNet)} M`;
+      document.getElementById('tpPyqTotal').textContent = `${totalPyqs} Qs`;
+      document.getElementById('tpPcmSplit').textContent = `P:${pM}M • C:${cM}M • M:${mM}M`;
+
+      const subjects = [
+        { name: 'Physics', color: 'border-sky-200 bg-sky-50/50', badge: 'text-sky-800 bg-sky-100' },
+        { name: 'Chemistry', color: 'border-emerald-200 bg-emerald-50/50', badge: 'text-emerald-800 bg-emerald-100' },
+        { name: 'Maths', color: 'border-rose-200 bg-rose-50/50', badge: 'text-rose-800 bg-rose-100' }
+      ];
+
+      grid.innerHTML = subjects.map(sub => {
+        const list = picked.filter(c => c.subject === sub.name);
+        const subNet = Math.round(list.reduce((a, c) => a + c.marks * 0.85, 0));
+        return `
+          <div class="bento-card p-4 space-y-2.5">
+            <div class="flex items-center justify-between border-b border-slate-200 pb-2">
+              <div class="flex items-center gap-2">
+                ${typeof getSubjectMemeImg === 'function' ? getSubjectMemeImg(sub.name, 'w-5 h-5') : ''}
+                <h3 class="font-display font-extrabold text-sm text-slate-900">${sub.name} (${list.length})</h3>
+              </div>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-mono-num font-bold ${sub.badge}">~${subNet}M</span>
+            </div>
+            <div class="space-y-2">
+              ${list.map((ch, idx) => `
+                <div class="target-chap-item p-2.5 rounded-xl border ${sub.color}" style="animation-delay:${Math.min(idx * 35, 350)}ms">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="min-w-0">
+                      <div class="flex flex-wrap items-center gap-1 mb-1">
+                        <span class="font-mono-num text-[9px] font-bold px-1.5 py-0.5 rounded bg-white border border-slate-200">T${ch.tier}</span>
+                        ${ch.protected ? '<span class="font-mono-num text-[9px] font-bold px-1.5 py-0.5 rounded bg-amber-100 text-amber-900">P-16</span>' : ''}
+                        ${typeof getStudyModeBadge === 'function' ? getStudyModeBadge(ch.id) : ''}
+                      </div>
+                      <div class="font-bold text-xs text-slate-900 leading-snug">${ch.name}</div>
+                      <div class="font-mono-num text-[10px] text-slate-500 mt-0.5">+${ch.marks}M Weight &bull; ${ch.pyqTarget} PYQs</div>
+                    </div>
+                    <button type="button" data-tp-cbt="${ch.id}" class="shrink-0 px-2 py-1 rounded-lg bg-[#141413] text-white text-[10px] font-bold">&#9889; CBT</button>
+                  </div>
+                </div>
+              `).join('') || '<div class="text-xs text-slate-400">No chapters needed here for this target.</div>'}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-tp-cbt]').forEach(btn => {
+        btn.onclick = () => {
+          const ch = CHAPTER_REGISTRY.find(c => c.id === btn.dataset.tpCbt);
+          if (ch && typeof openNtaCbtSimulator === 'function') openNtaCbtSimulator(ch.id, ch.name, ch.subject);
+        };
+      });
+    }
+
+    (function initTargetPlannerEvents() {
+      const genBtn = document.getElementById('generateTargetPlanBtn');
+      const inp = document.getElementById('targetMarksInput');
+      const modeSel = document.getElementById('targetStrategySelect');
+      if (genBtn) genBtn.onclick = () => { renderTargetPlanner(); if (typeof popXpToast === 'function') popXpToast('🎯 Optimal Chapter Plan Ready!'); };
+      if (inp) inp.onchange = renderTargetPlanner;
+      if (modeSel) modeSel.onchange = renderTargetPlanner;
+      document.querySelectorAll('.target-preset-btn').forEach(b => {
+        b.onclick = () => {
+          if (inp) inp.value = b.dataset.tpreset;
+          renderTargetPlanner();
+        };
+      });
     })();
   </script>
 </body>
