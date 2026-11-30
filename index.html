@@ -17,152 +17,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
-/* === CUSTOMIZABLE 3D PROGRESS BARS: GLOW, SPEED & SPARK TIP === */
-:root {
-  --top-bar-glow: rgba(245, 158, 11, 0.65);
-  --top-bar-sweep: 2.0s;
-  --top-bar-pulse: 2.4s;
-
-  --pyq-bar-glow: rgba(16, 185, 129, 0.65);
-  --pyq-bar-sweep: 1.8s;
-  --pyq-bar-pulse: 2.2s;
-
-  --thermo-bar-glow: rgba(2, 132, 199, 0.65);
-  --thermo-bar-sweep: 2.2s;
-  --thermo-bar-pulse: 2.6s;
-
-  --phy-bar-glow: rgba(2, 132, 199, 0.58);
-  --chem-bar-glow: rgba(5, 150, 105, 0.58);
-  --math-bar-glow: rgba(225, 29, 72, 0.58);
-  --xp-bar-glow: rgba(245, 158, 11, 0.72);
-  --timer-bar-glow: rgba(37, 99, 235, 0.60);
-}
-
-.progress-fill,
-#topBarProgressFill,
-#todayPyqProgressBar,
-#thermometerFill,
-#phyThermometerBar,
-#chemThermometerBar,
-#mathThermometerBar,
-#timerProgressBar,
-#heroXpBarFill {
-  position: relative;
-  border-radius: 999px !important;
-  transform: translate3d(0, 0, 0);
-  transform-style: preserve-3d;
-  overflow: hidden !important;
-  transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, filter 0.3s ease !important;
-}
-
-.progress-fill::before,
-#topBarProgressFill::before,
-#todayPyqProgressBar::before,
-#thermometerFill::before,
-#phyThermometerBar::before,
-#chemThermometerBar::before,
-#mathThermometerBar::before,
-#timerProgressBar::before,
-#heroXpBarFill::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.58) 0%,
-    rgba(255, 255, 255, 0.14) 48%,
-    rgba(15, 23, 42, 0.22) 100%
-  );
-  box-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.85), inset 0 -1.5px 2px rgba(0, 0, 0, 0.22);
-  pointer-events: none;
-  z-index: 2;
-}
-
-.progress-fill::after,
-#topBarProgressFill::after,
-#todayPyqProgressBar::after,
-#thermometerFill::after,
-#phyThermometerBar::after,
-#chemThermometerBar::after,
-#mathThermometerBar::after,
-#timerProgressBar::after,
-#heroXpBarFill::after {
-  content: "";
-  position: absolute;
-  top: -35%;
-  left: -45%;
-  width: 40%;
-  height: 170%;
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.20) 30%,
-    rgba(255, 255, 255, 0.88) 50%,
-    rgba(255, 255, 255, 0.20) 70%,
-    transparent 100%
-  );
-  transform: skewX(-24deg) translate3d(0, 0, 0);
-  animation: progSweep var(--prog-sweep-speed, 2.2s) cubic-bezier(0.4, 0, 0.2, 1) infinite;
-  pointer-events: none;
-  z-index: 3;
-}
-
-@keyframes progSweep {
-  0%   { left: -45%; opacity: 0.2; }
-  20%  { opacity: 1; }
-  80%  { opacity: 1; }
-  100% { left: 135%; opacity: 0.2; }
-}
-
-@keyframes progPulse {
-  0%   { filter: brightness(1) saturate(1.04); }
-  100% { filter: brightness(1.16) saturate(1.24); }
-}
-
-#topBarProgressFill {
-  --prog-sweep-speed: var(--top-bar-sweep);
-  box-shadow: 0 0 14px var(--top-bar-glow), 0 3px 10px rgba(15, 23, 42, 0.18) !important;
-  animation: progPulse var(--top-bar-pulse) ease-in-out infinite alternate;
-}
-
-#todayPyqProgressBar {
-  --prog-sweep-speed: var(--pyq-bar-sweep);
-  box-shadow: 0 0 14px var(--pyq-bar-glow), 0 3px 10px rgba(15, 23, 42, 0.18) !important;
-  animation: progPulse var(--pyq-bar-pulse) ease-in-out infinite alternate;
-}
-
-#thermometerFill {
-  --prog-sweep-speed: var(--thermo-bar-sweep);
-  box-shadow: 0 0 15px var(--thermo-bar-glow), 0 3px 10px rgba(15, 23, 42, 0.18) !important;
-  animation: progPulse var(--thermo-bar-pulse) ease-in-out infinite alternate;
-}
-
-#phyThermometerBar { box-shadow: 0 0 12px var(--phy-bar-glow) !important; }
-#chemThermometerBar { box-shadow: 0 0 12px var(--chem-bar-glow) !important; }
-#mathThermometerBar { box-shadow: 0 0 12px var(--math-bar-glow) !important; }
-#heroXpBarFill { box-shadow: 0 0 14px var(--xp-bar-glow) !important; }
-#timerProgressBar { box-shadow: 0 0 12px var(--timer-bar-glow) !important; }
-
-.prog-3d-tip {
-  position: absolute;
-  right: 0;
-  top: 50%;
-  width: 9px;
-  height: 9px;
-  border-radius: 999px;
-  background: #ffffff;
-  transform: translate3d(35%, -50%, 6px);
-  box-shadow: 0 0 8px #ffffff, 0 0 16px var(--tip-glow, #f59e0b);
-  pointer-events: none;
-  z-index: 4;
-  animation: progTipBeat var(--tip-speed, 1.4s) ease-in-out infinite;
-}
-
-@keyframes progTipBeat {
-  0%, 100% { transform: translate3d(35%, -50%, 6px) scale(0.92); }
-  50%      { transform: translate3d(35%, -50%, 9px) scale(1.25); }
-}
     :root {
       --bg-canvas: #F6F7FB;
       --bg-surface: rgba(255, 255, 255, 0.80);
@@ -1984,6 +1838,169 @@
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.7) !important;
     }
 
+
+    /* === 5-PACK 3D MOTION GRAPHICS + BUTTON HOVER/CLICK GLOW & SHADOW === */
+    /* A. Tactile Button Hover & Click Slight Glow + Shadow */
+    button, .spring-btn, .day-pill-chip, .ladder-pill-btn, .ladder-opt-btn {
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                  filter 0.2s ease,
+                  border-color 0.2s ease !important;
+    }
+    .spring-btn:hover, .day-pill-chip:hover, .ladder-pill-btn:hover, .ladder-opt-btn:hover {
+      transform: translateY(-1.5px);
+      box-shadow: 0 8px 22px -4px rgba(245, 158, 11, 0.32), 0 4px 12px -2px rgba(20, 28, 24, 0.18) !important;
+      filter: brightness(1.04);
+    }
+    .spring-btn:active, .day-pill-chip:active, .ladder-pill-btn:active, .ladder-opt-btn:active {
+      transform: scale(0.95) translateY(0) !important;
+      box-shadow: 0 0 18px 2px rgba(251, 191, 36, 0.55), inset 0 1px 3px rgba(0, 0, 0, 0.2) !important;
+      filter: brightness(1.09);
+    }
+    #funChallengeBtn:hover, #funChallengeBtn:active {
+      box-shadow: 0 0 26px 2px rgba(94, 234, 212, 0.65) !important;
+    }
+    #heroQuickVaultBtn:hover, #heroQuickVaultBtn:active {
+      box-shadow: 0 0 26px 2px rgba(251, 191, 36, 0.68) !important;
+    }
+
+    /* B. 3D Parallax Tilt Surface & Moving Specular Glare */
+    .tilt-3d-card {
+      transform-style: preserve-3d;
+      will-change: transform;
+      position: relative;
+    }
+    .tilt-3d-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      z-index: 3;
+      background: radial-gradient(280px circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255, 248, 225, 0.18), transparent 65%);
+      opacity: var(--glare-op, 0);
+      transition: opacity 0.3s ease;
+    }
+
+    /* C. Golden Sheen Sweep on Slot Lock & Reactor Impact Pulse */
+    .sheen-sweep-active {
+      position: relative;
+      overflow: hidden;
+    }
+    .sheen-sweep-active::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      pointer-events: none;
+      background: linear-gradient(110deg, transparent 25%, rgba(253, 224, 71, 0.45) 50%, transparent 75%);
+      transform: translateX(-120%);
+      animation: goldSheenRun 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes goldSheenRun {
+      to { transform: translateX(130%); }
+    }
+    #ascendIgnitionReactor.reactor-charge-hit {
+      animation: reactorPulseHit 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes reactorPulseHit {
+      0%   { box-shadow: 0 16px 34px -10px rgba(20,36,30,0.48); }
+      45%  { box-shadow: 0 0 34px 4px rgba(251, 191, 36, 0.65), 0 16px 34px -10px rgba(20,36,30,0.55); transform: scale(1.015); }
+      100% { box-shadow: 0 16px 34px -10px rgba(20,36,30,0.48); transform: scale(1); }
+    }
+
+    /* D. Flying Molten Ember Particle */
+    .flying-ember {
+      position: fixed;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 999999;
+      background: radial-gradient(circle, #FEF08A 0%, #F97316 65%, transparent 100%);
+      box-shadow: 0 0 12px 3px rgba(249, 115, 22, 0.85);
+      will-change: transform, opacity;
+    }
+
+    /* E. Animated Molten-Flame Streak Icon */
+    .streak-flame-svg {
+      filter: drop-shadow(0 0 4px rgba(254, 240, 138, 0.85));
+      transform-origin: center bottom;
+      animation: flameFlicker 1.35s ease-in-out infinite alternate;
+    }
+    @keyframes flameFlicker {
+      0%   { transform: scale(0.94) rotate(-3deg); filter: drop-shadow(0 0 3px rgba(254,240,138,0.75)); }
+      50%  { transform: scale(1.08) rotate(2deg);  filter: drop-shadow(0 0 7px rgba(251,146,60,0.95)); }
+      100% { transform: scale(0.98) rotate(-2deg); filter: drop-shadow(0 0 5px rgba(254,240,138,0.85)); }
+    }
+
+    /* F. Gliding Bottom-Dock Morph Pill */
+    @media (max-width: 768px) {
+      #mobileBottomNav { position: fixed; }
+      #mobDockMorphPill {
+        position: absolute;
+        top: 6px;
+        left: 0;
+        height: calc(100% - 12px - env(safe-area-inset-bottom, 0px));
+        border-radius: 12px;
+        background: linear-gradient(180deg, rgba(226, 134, 88, 0.24), rgba(200, 90, 43, 0.13));
+        border: 1px solid rgba(200, 90, 43, 0.26);
+        box-shadow: 0 4px 12px -2px rgba(200, 90, 43, 0.22), inset 0 1px 0 rgba(255,255,255,0.75);
+        pointer-events: none;
+        z-index: 0;
+        transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), width 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .mob-nav-btn { position: relative; z-index: 1; }
+      .mob-nav-btn.mob-active {
+        background: transparent !important;
+        border-color: transparent !important;
+        box-shadow: none !important;
+      }
+    }
+    @media (min-width: 769px) {
+      #mobDockMorphPill { display: none !important; }
+    }
+
+
+    /* === TACTILE PINE-GOLD LOGIN GATE === */
+    #ascendLoginGate {
+      position: fixed;
+      inset: 0;
+      z-index: 999998;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: radial-gradient(circle at 50% 25%, #293F37 0%, #16231E 62%, #0E1613 100%);
+    }
+    #ascendLoginGate.login-open { display: flex; }
+    .login-card {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 26px;
+      padding: 26px 22px;
+      background: linear-gradient(180deg, #F6F2EA 0%, #EAE3D5 100%);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 28px 70px -12px rgba(0, 0, 0, 0.65), inset 0 1.5px 0 rgba(255, 255, 255, 0.95);
+      animation: cardEntrance 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .login-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 14px;
+      border: 1.5px solid rgba(45, 38, 28, 0.16);
+      background: #FFFFFF;
+      color: #1F2421;
+      font-size: 13px;
+      font-weight: 600;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .login-input:focus {
+      border-color: #C87447;
+      box-shadow: 0 0 0 3px rgba(200, 116, 71, 0.20);
+    }
+
   </style>
 </head>
 <body>
@@ -2069,7 +2086,7 @@
         <div class="flex flex-wrap items-center gap-2">
           <!-- Streak Pill -->
           <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200/80" title="Active Daily Study Streak">
-            <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+            <svg class="streak-flame-svg w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M12 2C12 2 7 7.2 7 12.5C7 15.8 9.2 18.5 12 19.5C14.8 18.5 17 15.8 17 12.5C17 7.2 12 2 12 2Z" fill="#FEF08A"/><path d="M12 7.5C12 7.5 9.5 10.6 9.5 13.3C9.5 15.1 10.6 16.5 12 17C13.4 16.5 14.5 15.1 14.5 13.3C14.5 10.6 12 7.5 12 7.5Z" fill="#F97316"/></svg>
             <span id="headerStreakCount" class="font-mono-num text-[11px] font-bold text-amber-800">4D STREAK</span>
           </div>
 
@@ -7133,6 +7150,7 @@
   </div>
 
   <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Navigation">
+    <div id="mobDockMorphPill" aria-hidden="true"></div>
     <button type="button" class="mob-nav-btn mob-active" data-mob-view="mission">
       <svg class="mob-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
       <span>Today</span>
@@ -7894,6 +7912,24 @@
       </div>
       <div class="p-4 space-y-3">
         <div class="p-3 rounded-xl bg-white border border-slate-200 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono-num font-bold uppercase text-amber-700">&#127925; Custom Focus MP3</span>
+            <span id="mp3TrackLabel" class="text-[10px] font-mono-num text-slate-500 truncate max-w-[140px]">focus_music.mp3</span>
+          </div>
+          <audio id="customFocusAudio" loop preload="none" src="./focus_music.mp3"></audio>
+          <div class="flex gap-2">
+            <button type="button" id="mp3PlayPauseBtn" class="flex-1 py-2 px-3 rounded-xl bg-[#293F37] text-white text-xs font-bold">&#9654; Play MP3</button>
+            <label class="py-2 px-3 rounded-xl bg-amber-100 border border-amber-300 text-amber-950 text-xs font-bold cursor-pointer">
+              &#128194; Pick MP3
+              <input id="mp3FileInput" type="file" accept="audio/*" class="hidden" />
+            </label>
+          </div>
+          <div class="flex items-center gap-2 text-[10px] font-mono-num text-slate-600">
+            <span>Vol</span>
+            <input id="mp3VolSlider" type="range" min="0" max="1" step="0.05" value="0.7" class="flex-1 accent-amber-600" />
+          </div>
+        </div>
+        <div class="p-3 rounded-xl bg-white border border-slate-200 space-y-2">
           <div class="text-[10px] font-mono-num font-bold uppercase text-orange-600">Offline Built-In (0 MB)</div>
           <div class="flex gap-2">
             <button type="button" id="playRainNoiseBtn" class="flex-1 py-2 px-3 rounded-xl bg-[#141413] text-white text-xs font-bold">&#127783; Soft Rain</button>
@@ -8206,133 +8242,274 @@
         }).observe(ladBody, { childList: true });
       }
     })();
-<script>
-  (function initFinal3DProgressEngine() {
-    const BAR_CONFIG = {
-      '#topBarProgressFill': {
-        glow: 'rgba(245, 158, 11, 0.72)',
-        tipGlow: '#f59e0b',
-        sweepSec: '1.9s',
-        pulseSec: '2.2s',
-        tipSec: '1.3s'
-      },
-      '#todayPyqProgressBar': {
-        glow: 'rgba(16, 185, 129, 0.72)',
-        tipGlow: '#10b981',
-        sweepSec: '1.7s',
-        pulseSec: '2.0s',
-        tipSec: '1.2s'
-      },
-      '#thermometerFill': {
-        glow: 'rgba(2, 132, 199, 0.72)',
-        tipGlow: '#38bdf8',
-        sweepSec: '2.1s',
-        pulseSec: '2.5s',
-        tipSec: '1.4s'
-      },
-      '#phyThermometerBar': {
-        glow: 'rgba(2, 132, 199, 0.62)',
-        tipGlow: '#0284c7',
-        sweepSec: '2.2s',
-        pulseSec: '2.6s',
-        tipSec: '1.5s'
-      },
-      '#chemThermometerBar': {
-        glow: 'rgba(5, 150, 105, 0.62)',
-        tipGlow: '#059669',
-        sweepSec: '2.2s',
-        pulseSec: '2.6s',
-        tipSec: '1.5s'
-      },
-      '#mathThermometerBar': {
-        glow: 'rgba(225, 29, 72, 0.62)',
-        tipGlow: '#e11d48',
-        sweepSec: '2.2s',
-        pulseSec: '2.6s',
-        tipSec: '1.5s'
-      },
-      '#timerProgressBar': {
-        glow: 'rgba(37, 99, 235, 0.65)',
-        tipGlow: '#2563eb',
-        sweepSec: '2.0s',
-        pulseSec: '2.4s',
-        tipSec: '1.3s'
-      },
-      '#heroXpBarFill': {
-        glow: 'rgba(245, 158, 11, 0.75)',
-        tipGlow: '#fbbf24',
-        sweepSec: '1.8s',
-        pulseSec: '2.1s',
-        tipSec: '1.2s'
+  </script>
+  <script>
+    (function initFivePack3DMotion() {
+      // 1. 3D TILT PARALLAX + GLARE (Pointer + Phone Gyroscope)
+      const tiltCards = [
+        document.getElementById('ascendIgnitionReactor'),
+        document.getElementById('edtechHeroGraphic')
+      ].filter(Boolean);
+
+      tiltCards.forEach(card => {
+        card.classList.add('tilt-3d-card');
+        card.addEventListener('pointermove', (e) => {
+          const r = card.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width;
+          const py = (e.clientY - r.top) / r.height;
+          const rx = (0.5 - py) * 7;
+          const ry = (px - 0.5) * 9;
+          card.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+          card.style.setProperty('--glare-x', (px * 100).toFixed(1) + '%');
+          card.style.setProperty('--glare-y', (py * 100).toFixed(1) + '%');
+          card.style.setProperty('--glare-op', '1');
+        }, { passive: true });
+        card.addEventListener('pointerleave', () => {
+          card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
+          card.style.setProperty('--glare-op', '0');
+        });
+      });
+
+      // Subtle mobile phone tilt (DeviceOrientation)
+      if (window.DeviceOrientationEvent) {
+        window.addEventListener('deviceorientation', (e) => {
+          if (e.gamma === null || e.beta === null) return;
+          const ry = Math.max(-6, Math.min(6, e.gamma * 0.22));
+          const rx = Math.max(-5, Math.min(5, (e.beta - 45) * 0.14));
+          const gx = 50 + ry * 5;
+          const gy = 50 + rx * 5;
+          tiltCards.forEach(card => {
+            card.style.transform = `perspective(900px) rotateX(${(-rx).toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+            card.style.setProperty('--glare-x', gx.toFixed(1) + '%');
+            card.style.setProperty('--glare-y', gy.toFixed(1) + '%');
+            card.style.setProperty('--glare-op', '0.7');
+          });
+        }, { passive: true });
       }
-    };
 
-    const ALL_SELECTORS = ['.progress-fill', ...Object.keys(BAR_CONFIG)];
+      // 2. EMBER-TO-REACTOR FLIGHT + GOLDEN SHEEN SWEEP
+      function launchEmbersToReactor(sourceEl) {
+        const reactor = document.getElementById('ascendIgnitionReactor');
+        if (!reactor || !sourceEl) return;
+        const sr = sourceEl.getBoundingClientRect();
+        const tr = reactor.getBoundingClientRect();
+        const startX = sr.left + sr.width / 2;
+        const startY = sr.top + sr.height / 2;
+        const endX = tr.right - 74;
+        const endY = tr.top + tr.height / 2;
 
-    function applyConfigToBar(bar) {
-      let matched = null;
-      for (const [sel, cfg] of Object.entries(BAR_CONFIG)) {
-        if (bar.matches(sel)) {
-          matched = cfg;
-          break;
+        // Golden sheen on parent card
+        const pCard = sourceEl.closest('.bento-card, .p-4, [data-quick-add]');
+        if (pCard) {
+          pCard.classList.remove('sheen-sweep-active');
+          void pCard.offsetWidth;
+          pCard.classList.add('sheen-sweep-active');
+          setTimeout(() => pCard.classList.remove('sheen-sweep-active'), 800);
+        }
+
+        for (let i = 0; i < 6; i++) {
+          const dot = document.createElement('div');
+          dot.className = 'flying-ember';
+          document.body.appendChild(dot);
+          const delay = i * 45;
+          const arcX = (Math.random() - 0.5) * 90;
+          const dur = 580 + Math.random() * 180;
+          const t0 = performance.now() + delay;
+
+          function anim(now) {
+            if (now < t0) { requestAnimationFrame(anim); return; }
+            const p = Math.min(1, (now - t0) / dur);
+            const ep = 1 - Math.pow(1 - p, 3);
+            const cx = startX + (endX - startX) * ep + Math.sin(p * Math.PI) * arcX;
+            const cy = startY + (endY - startY) * ep - Math.sin(p * Math.PI) * 55;
+            const sc = 1.15 - p * 0.55;
+            dot.style.transform = `translate3d(${cx.toFixed(1)}px, ${cy.toFixed(1)}px, 0) scale(${sc.toFixed(2)})`;
+            dot.style.opacity = String(1 - p * 0.2);
+            if (p < 1) requestAnimationFrame(anim);
+            else {
+              dot.remove();
+              if (i === 5) {
+                reactor.classList.remove('reactor-charge-hit');
+                void reactor.offsetWidth;
+                reactor.classList.add('reactor-charge-hit');
+              }
+            }
+          }
+          requestAnimationFrame(anim);
         }
       }
 
-      const cfg = matched || {
-        glow: 'rgba(245, 158, 11, 0.58)',
-        tipGlow: '#f59e0b',
-        sweepSec: '2.2s',
-        pulseSec: '2.6s',
-        tipSec: '1.4s'
-      };
+      document.addEventListener('click', (e) => {
+        const qa = e.target.closest('[data-quick-add]');
+        if (qa) launchEmbersToReactor(qa);
+      });
+      document.addEventListener('change', (e) => {
+        if (e.target.classList && e.target.classList.contains('today-slot-checkbox') && e.target.checked) {
+          launchEmbersToReactor(e.target);
+        }
+      });
 
-      bar.style.setProperty('--prog-sweep-speed', cfg.sweepSec);
-      bar.style.animation = `progPulse ${cfg.pulseSec} ease-in-out infinite alternate`;
-      bar.style.boxShadow = `0 0 14px ${cfg.glow}, 0 3px 10px rgba(15, 23, 42, 0.16)`;
-
-      let tip = bar.querySelector('.prog-3d-tip');
-      if (!tip) {
-        tip = document.createElement('span');
-        tip.className = 'prog-3d-tip';
-        tip.setAttribute('aria-hidden', 'true');
-        bar.appendChild(tip);
+      // 3. MECHANICAL ROLLING ODOMETER NUMBERS (for XP & PYQ Counters)
+      let lastXpVal = 0, lastPyqVal = 0;
+      function animateRollText(el, fromVal, toVal, formatFn) {
+        if (!el || fromVal === toVal) return;
+        const t0 = performance.now(), dur = 420;
+        function step(now) {
+          const p = Math.min(1, (now - t0) / dur);
+          const ep = 1 - Math.pow(1 - p, 3);
+          const cur = Math.round(fromVal + (toVal - fromVal) * ep);
+          el.textContent = formatFn(cur);
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
       }
 
-      tip.style.setProperty('--tip-glow', cfg.tipGlow);
-      tip.style.setProperty('--tip-speed', cfg.tipSec);
+      const heroTitle = document.getElementById('heroRingTitle');
+      if (heroTitle) {
+        new MutationObserver(() => {
+          const m = heroTitle.textContent.match(/^(\d+)\s*\/\s*50 PYQs Today\s*(.*)$/);
+          if (!m) return;
+          const next = Number(m[1]), tail = m[2] || '';
+          if (next !== lastPyqVal) {
+            const prev = lastPyqVal;
+            lastPyqVal = next;
+            if (Math.abs(next - prev) > 0 && Math.abs(next - prev) <= 100) {
+              animateRollText(heroTitle, prev, next, v => `${v} / 50 PYQs Today ${tail}`.trim());
+            }
+          }
+        }).observe(heroTitle, { childList: true, characterData: true, subtree: true });
+      }
 
-      const pct = parseFloat(bar.style.width) || 0;
-      tip.style.opacity = pct > 2 ? '1' : '0';
-    }
+      // 4. GLIDING BOTTOM-DOCK MORPH PILL
+      function updateDockMorphPill() {
+        const nav = document.getElementById('mobileBottomNav');
+        const pill = document.getElementById('mobDockMorphPill');
+        if (!nav || !pill) return;
+        const activeBtn = nav.querySelector('.mob-nav-btn.mob-active');
+        if (!activeBtn) return;
+        const nr = nav.getBoundingClientRect();
+        const br = activeBtn.getBoundingClientRect();
+        if (br.width <= 0) return;
+        pill.style.width = (br.width - 4) + 'px';
+        pill.style.transform = `translate3d(${(br.left - nr.left + 2).toFixed(1)}px, 0, 0)`;
+      }
+      window.addEventListener('resize', updateDockMorphPill, { passive: true });
+      window.addEventListener('click', () => setTimeout(updateDockMorphPill, 40));
+      setTimeout(updateDockMorphPill, 200);
+    })();
+  </script>
+  <!-- TACTILE LOGIN SCREEN (USERNAME + PASSWORD) -->
+  <div id="ascendLoginGate" role="dialog" aria-label="Project Ascend Login">
+    <div class="login-card">
+      <div class="flex flex-col items-center text-center mb-5">
+        <div class="w-16 h-16 rounded-2xl overflow-hidden shadow-lg ring-2 ring-amber-400/70 mb-3">
+          <img src="data:image/webp;base64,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" alt="Ascend" class="w-full h-full object-cover" />
+        </div>
+        <h2 class="font-display font-extrabold text-xl text-[#1F2421] tracking-tight">PROJECT ASCEND</h2>
+        <p id="loginSubtitle" class="text-[11px] font-mono-num text-[#66635B] mt-0.5">Sign in to your JEE 2027 Vault</p>
+      </div>
+      <form id="ascendLoginForm" class="space-y-3">
+        <div>
+          <label class="block text-[10px] font-mono-num font-bold uppercase text-[#5C584F] mb-1">Username</label>
+          <input id="loginUserInp" type="text" required autocomplete="username" placeholder="Enter username" class="login-input" />
+        </div>
+        <div>
+          <label class="block text-[10px] font-mono-num font-bold uppercase text-[#5C584F] mb-1">Password</label>
+          <input id="loginPassInp" type="password" required autocomplete="current-password" placeholder="Enter password" class="login-input" />
+        </div>
+        <div id="loginErrorMsg" class="hidden text-[11px] font-bold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl px-3 py-1.5"></div>
+        <button type="submit" class="spring-btn w-full py-3 rounded-xl bg-gradient-to-b from-[#2D453C] to-[#1A2B24] text-white font-display font-extrabold text-xs uppercase tracking-wider shadow-lg">
+          Unlock Workspace &rarr;
+        </button>
+      </form>
+    </div>
+  </div>
+  <script>
+    // === LOGIN GATE (USERNAME + PASSWORD) ===
+    (function initAscendLogin() {
+      const CRED_KEY = 'ascend_auth_cred_v1';
+      const SESS_KEY = 'ascend_auth_session_v1';
+      const gate = document.getElementById('ascendLoginGate');
+      const form = document.getElementById('ascendLoginForm');
+      const uInp = document.getElementById('loginUserInp');
+      const pInp = document.getElementById('loginPassInp');
+      const errEl = document.getElementById('loginErrorMsg');
+      const subEl = document.getElementById('loginSubtitle');
+      if (!gate || !form) return;
 
-    function syncAllProgressBars() {
-      document.querySelectorAll(ALL_SELECTORS.join(',')).forEach(applyConfigToBar);
-    }
+      const savedCred = (() => { try { return JSON.parse(localStorage.getItem(CRED_KEY) || 'null'); } catch(e) { return null; } })();
+      const isUnlocked = localStorage.getItem(SESS_KEY) === '1';
 
-    window.AscendProgressFX = {
-      config: BAR_CONFIG,
-      setBarStyle(selector, overrides = {}) {
-        BAR_CONFIG[selector] = { ...(BAR_CONFIG[selector] || {}), ...overrides };
-        syncAllProgressBars();
-      },
-      refresh: syncAllProgressBars
-    };
+      if (!savedCred && subEl) {
+        subEl.textContent = 'Create your Username & Password (First Login)';
+      }
 
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', syncAllProgressBars);
-    } else {
-      syncAllProgressBars();
-    }
+      if (!isUnlocked) {
+        gate.classList.add('login-open');
+      }
 
-    const observer = new MutationObserver(syncAllProgressBars);
-    observer.observe(document.body, {
-      attributes: true,
-      childList: true,
-      subtree: true,
-      attributeFilter: ['style', 'class']
-    });
-  })();
-</script>
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const u = (uInp.value || '').trim();
+        const p = (pInp.value || '').trim();
+        if (!u || !p) return;
+
+        if (!savedCred) {
+          localStorage.setItem(CRED_KEY, JSON.stringify({ u, p }));
+          localStorage.setItem(SESS_KEY, '1');
+          gate.classList.remove('login-open');
+          if (typeof popXpToast === 'function') popXpToast(`🔓 Welcome, ${u}!`);
+          return;
+        }
+
+        if (u.toLowerCase() === savedCred.u.toLowerCase() && p === savedCred.p) {
+          localStorage.setItem(SESS_KEY, '1');
+          if (errEl) errEl.classList.add('hidden');
+          gate.classList.remove('login-open');
+          if (typeof popXpToast === 'function') popXpToast(`🔓 Welcome back, ${savedCred.u}!`);
+        } else if (errEl) {
+          errEl.textContent = 'Incorrect username or password. Try again.';
+          errEl.classList.remove('hidden');
+        }
+      });
+    })();
+
+    // === CUSTOM MP3 FOCUS PLAYER ===
+    (function initCustomMp3Player() {
+      const audio = document.getElementById('customFocusAudio');
+      const playBtn = document.getElementById('mp3PlayPauseBtn');
+      const fileInp = document.getElementById('mp3FileInput');
+      const volSl = document.getElementById('mp3VolSlider');
+      const lbl = document.getElementById('mp3TrackLabel');
+      if (!audio || !playBtn) return;
+
+      audio.volume = 0.7;
+      if (volSl) volSl.oninput = () => { audio.volume = Number(volSl.value); };
+
+      playBtn.onclick = () => {
+        if (audio.paused) {
+          audio.play().then(() => {
+            playBtn.textContent = '⏸ Pause MP3';
+            if (typeof popXpToast === 'function') popXpToast('🎵 Focus MP3 Playing');
+          }).catch(() => {
+            if (typeof popXpToast === 'function') popXpToast('Tap Pick MP3 or upload focus_music.mp3');
+          });
+        } else {
+          audio.pause();
+          playBtn.textContent = '▶ Play MP3';
+        }
+      };
+
+      if (fileInp) {
+        fileInp.onchange = () => {
+          const f = fileInp.files && fileInp.files[0];
+          if (!f) return;
+          audio.src = URL.createObjectURL(f);
+          if (lbl) lbl.textContent = f.name;
+          audio.play().then(() => { playBtn.textContent = '⏸ Pause MP3'; }).catch(() => {});
+        };
+      }
+    })();
   </script>
 </body>
 </html>
