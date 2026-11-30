@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29.2",
+  "version": "2026-11-30.2",
   "days": [
     {
       "d": 1,
@@ -185,22 +185,22 @@
     },
     {
       "d": 10,
-      "tag": "W1 • HL1 Lock",
+      "tag": "School Work • Shifted → Dec 7–8",
       "s1": [
         "Physics",
         "phy_thermo",
-        "Thermodynamics & KTG (Slot 2/2)",
-        "Carnot efficiency, degrees of freedom, v_rms, gas mixtures • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
-        25
+        "Thermodynamics & KTG Slot 2/2 (Moved → Dec 7)",
+        "Shifted cleanly to Day 17 (Mon, Dec 7) — Sheet #18 (25 PYQs).",
+        "Moved → D17",
+        0
       ],
       "s2": [
         "Chemistry",
         "chem_thermo",
-        "Chemical Thermodynamics (Slot 2/2)",
-        "ΔH, ΔS, Gibbs free energy (ΔG° = -RT ln K), spontaneity • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
-        25
+        "Chemical Thermodynamics Slot 2/2 (Moved → Dec 8)",
+        "Shifted cleanly to Day 18 (Tue, Dec 8) right before Electrochemistry — Sheet #17 (25 PYQs).",
+        "Moved → D18",
+        0
       ]
     },
     {
@@ -335,42 +335,58 @@
     },
     {
       "d": 17,
-      "tag": "W2A • HL2 (School)",
+      "tag": "W2A • HL2 + Phy Thermo Lock",
       "s1": [
         "Chemistry",
         "chem_kinetics",
         "Chemical Kinetics & Arrhenius (Slot 1/1)",
-        "0th/1st order graphs, half-life ratios, Arrhenius ln k vs 1/T • 30 PYQs.",
-        "Prime + Ghiso • 4.25h",
-        30
+        "0th/1st order graphs, half-life ratios, Arrhenius Ea & parallel reactions • 25 PYQs.",
+        "2-3h Rev • 3.0h",
+        25
       ],
       "s2": [
         "Maths",
         "math_func_lim",
         "Continuity & Differentiability (Slot 2/2 — L&CD)",
-        "Piecewise continuity, sharp corners, LHD/RHD, functional differentiability • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "LHD/RHD, non-differentiable corner points, functional equations • 25 PYQs.",
+        "2-3h Rev • 2.75h",
+        25
+      ],
+      "s3": [
+        "Physics",
+        "phy_thermo",
+        "Thermodynamics & KTG Slot 2/2 (Catch-Up from Nov 30)",
+        "Cyclic P-V graphs, gas mixtures, Mean Free Path, Second Law • Sheet #18 (25 PYQs).",
+        "Catch-Up • 2.25h",
         25
       ]
     },
     {
       "d": 18,
-      "tag": "W2A • HL2 (School)",
+      "tag": "W2A • HL2 + Pre-Electrochem",
       "s1": [
         "Physics",
         "phy_semi_units",
         "Semiconductors, Logic Gates & Units/Errors (Slot 1/1)",
-        "Zener regulator, rectifier graphs, NAND/NOR, Vernier/screw gauge • 30 PYQs.",
-        "Prime + Ghiso • 4.25h",
-        30
+        "Zener regulator, rectifier, NAND/NOR gates, Vernier/Screw gauge • 25 PYQs.",
+        "2-3h Rev • 3.0h",
+        25
       ],
       "s2": [
         "Maths",
         "math_vec3d",
         "Vector Algebra (Slot 1/2)",
-        "Dot/cross products, projection, scalar/vector triple product • 30 PYQs.",
-        "Ghiso + Zombie • 4.0h",
-        30
+        "Dot/cross product, projection, coplanarity & linear combinations • 25 PYQs.",
+        "Manzil 1.5x • 3.0h",
+        25
+      ],
+      "s3": [
+        "Chemistry",
+        "chem_thermo",
+        "Chemical Thermodynamics Slot 2/2 (Catch-Up • Pre-Electrochem)",
+        "Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).",
+        "Catch-Up • 2.25h",
+        25
       ]
     },
     {
