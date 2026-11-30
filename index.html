@@ -1698,23 +1698,6 @@
       box-shadow: 0 0 26px 2px rgba(251, 191, 36, 0.68) !important;
     }
 
-    /* B. 3D Parallax Tilt Surface & Moving Specular Glare */
-    .tilt-3d-card {
-      transform-style: preserve-3d;
-      will-change: transform;
-      position: relative;
-    }
-    .tilt-3d-card::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      pointer-events: none;
-      z-index: 3;
-      background: radial-gradient(280px circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255, 248, 225, 0.18), transparent 65%);
-      opacity: var(--glare-op, 0);
-      transition: opacity 0.3s ease;
-    }
 
     /* C. Golden Sheen Sweep on Slot Lock & Reactor Impact Pulse */
     .sheen-sweep-active {
@@ -1834,6 +1817,18 @@
       border-color: #C87447;
       box-shadow: 0 0 0 3px rgba(200, 116, 71, 0.20);
     }
+
+
+    /* === ZERO-LAG SILKY MOBILE SCROLL & GPU OVERRIDES === */
+    #motion4kCanvas { display: none !important; }
+    header.sticky, .mobile-bottom-nav, .bento-card {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      will-change: auto !important;
+    }
+    header.sticky { background: #F4EFE6 !important; }
+    .mobile-bottom-nav { background: #F0EADF !important; }
+    .bento-card { animation: none !important; }
 
   </style>
 </head>
@@ -7049,7 +7044,8 @@
       // === ULTRA-CRISP 4K HiDPI MOTION GRAPHICS ENGINE (Silky Ribbons + Luminous Prisms) ===
       (function init4KMotionGraphics() {
         const c = document.getElementById('motion4kCanvas');
-        if (!c) return;
+        if (c) c.style.display = 'none';
+        return;
         const ctx = c.getContext('2d', { alpha: true });
         let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2.5);
         function resize() {
@@ -7221,12 +7217,12 @@
     })();
   </script>
   <script>
-    // === 4K PAID-GRADE 3D MOLTEN-GOLD GYROSCOPE REACTOR (REFERENCE EDITION) ===
+    // === ULTRA-SMOOTH ZERO-LAG 3D MOLTEN-GOLD GYROSCOPE REACTOR ===
     (function init4kReactor() {
       const c = document.getElementById('reactor4kCanvas');
       if (!c) return;
       const ctx = c.getContext('2d');
-      let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+      let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 1.5);
       function resize() {
         const rect = c.parentElement.getBoundingClientRect();
         w = rect.width || 360;
@@ -7238,129 +7234,116 @@
       resize();
       window.addEventListener('resize', resize, { passive: true });
 
-      const embers = Array.from({ length: 42 }, (_, i) => ({
+      const embers = Array.from({ length: 18 }, (_, i) => ({
         ang: Math.random() * Math.PI * 2,
-        rad: 26 + Math.random() * 44,
-        spd: (0.015 + Math.random() * 0.025) * (i % 2 ? 1 : -1),
-        tilt: (Math.random() - 0.5) * 1.1,
-        sz: 1.0 + Math.random() * 2.2,
-        bright: Math.random()
+        rad: 26 + Math.random() * 40,
+        spd: (0.025 + Math.random() * 0.03) * (i % 2 ? 1 : -1),
+        sz: 1.2 + Math.random() * 1.8
       }));
 
-      let t = 0;
-      function getProgressFrac() {
+      let lastDayKey = -1, cachedFrac = 0.15, cachedPct = 15;
+      function syncReactorDomIfNeeded() {
         const now = new Date();
         const start = new Date(2026, 10, 21, 0, 0, 0);
         const exam = new Date(2027, 0, 21, 9, 0, 0);
-        const daysLeft = Math.max(0, Math.ceil((exam.getTime() - now.getTime()) / 86400000));
         const curDay = (typeof appState !== 'undefined' && appState.activeDay)
           ? appState.activeDay
           : Math.max(1, Math.min(60, Math.round((now - start) / 86400000) + 1));
-        const frac = Math.max(0.05, Math.min(1, curDay / 60));
-
+        if (curDay === lastDayKey) return;
+        lastDayKey = curDay;
+        const daysLeft = Math.max(0, Math.ceil((exam.getTime() - now.getTime()) / 86400000));
+        cachedFrac = Math.max(0.05, Math.min(1, curDay / 60));
+        cachedPct = Math.round(cachedFrac * 100);
         const numEl = document.getElementById('reactorDaysLeftNum');
         const badgeEl = document.getElementById('reactorDayBadge');
         const subEl = document.getElementById('reactorSubText');
-        const pct = Math.round(frac * 100);
         if (numEl) numEl.textContent = String(daysLeft);
         if (badgeEl) badgeEl.textContent = `DAY ${String(curDay).padStart(2,'0')} / 60`;
-        if (subEl) subEl.textContent = `${pct}% Charged • ${60 - curDay} Roadmap Days Left`;
-        return { frac, pct };
+        if (subEl) subEl.textContent = `${cachedPct}% Charged • ${60 - curDay} Roadmap Days Left`;
       }
 
-      function draw() {
-        if (document.hidden) { requestAnimationFrame(draw); return; }
-        t += 0.022;
-        const { frac, pct } = getProgressFrac();
+      let t = 0, lastFrame = 0;
+      function draw(now) {
+        requestAnimationFrame(draw);
+        if (document.hidden || (now - lastFrame < 33)) return; // Smooth ~30fps, zero CPU heat
+        lastFrame = now;
+        t += 0.04;
+        syncReactorDomIfNeeded();
 
         ctx.clearRect(0, 0, w, h);
 
         // Deep British Racing Pine metallic base
         const bg = ctx.createLinearGradient(0, 0, w, h);
         bg.addColorStop(0, '#2B4239');
-        bg.addColorStop(0.55, '#1F322B');
         bg.addColorStop(1, '#16241F');
         ctx.fillStyle = bg;
         ctx.fillRect(0, 0, w, h);
 
-        // Subtle warm progress fill bar along bottom edge
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.08)';
+        // Bottom golden progress strip
+        ctx.fillStyle = 'rgba(255,255,255,0.08)';
         ctx.fillRect(0, h - 4, w, 4);
-        const progG = ctx.createLinearGradient(0, 0, w * frac, 0);
-        progG.addColorStop(0, '#F59E0B');
-        progG.addColorStop(1, '#FDE047');
-        ctx.fillStyle = progG;
-        ctx.fillRect(0, h - 4, w * frac, 4);
+        ctx.fillStyle = '#F59E0B';
+        ctx.fillRect(0, h - 4, w * cachedFrac, 4);
 
-        // Center of 3D Molten-Gold Gyroscope Orb on right side
         const gx = w - 74, gy = h * 0.50;
 
-        // Warm fiery radial halo behind gyroscope
-        const halo = ctx.createRadialGradient(gx, gy, 8, gx, gy, 76);
-        halo.addColorStop(0, 'rgba(251, 146, 60, 0.52)');
-        halo.addColorStop(0.45, 'rgba(245, 158, 11, 0.22)');
+        // Soft warm halo (no expensive shadowBlur!)
+        const halo = ctx.createRadialGradient(gx, gy, 8, gx, gy, 72);
+        halo.addColorStop(0, 'rgba(251, 146, 60, 0.48)');
+        halo.addColorStop(0.5, 'rgba(245, 158, 11, 0.16)');
         halo.addColorStop(1, 'rgba(251, 146, 60, 0)');
         ctx.fillStyle = halo;
         ctx.beginPath();
-        ctx.arc(gx, gy, 76, 0, Math.PI * 2);
+        ctx.arc(gx, gy, 72, 0, Math.PI * 2);
         ctx.fill();
 
-        // 3 Tilted 3D Rotating Brass & Molten-Fire Gyroscopic Rings
+        // 3 Rotating Brass & Fire Gyroscopic Rings (zero shadowBlur)
         const rings = [
-          { rx: 52, ry: 22, rot: t * 0.85, col: '#F59E0B', w: 3.0 },
-          { rx: 48, ry: 20, rot: -t * 1.15 + 1.1, col: '#FDE68A', w: 2.2 },
-          { rx: 42, ry: 34, rot: t * 0.6 + 2.2, col: '#EA580C', w: 2.6 }
+          { rx: 50, ry: 21, rot: t * 0.85, col: '#F59E0B', lw: 2.6 },
+          { rx: 46, ry: 19, rot: -t * 1.15 + 1.1, col: '#FDE68A', lw: 2.0 },
+          { rx: 40, ry: 32, rot: t * 0.6 + 2.2, col: '#EA580C', lw: 2.2 }
         ];
         for (const rg of rings) {
           ctx.save();
           ctx.translate(gx, gy);
           ctx.rotate(rg.rot);
           ctx.strokeStyle = rg.col;
-          ctx.lineWidth = rg.w;
-          ctx.shadowColor = '#F97316';
-          ctx.shadowBlur = 12;
+          ctx.lineWidth = rg.lw;
           ctx.beginPath();
           ctx.ellipse(0, 0, rg.rx, rg.ry, 0, 0, Math.PI * 2);
           ctx.stroke();
           ctx.restore();
         }
 
-        // Orbiting glowing golden sparks / embers
+        // Orbiting embers
+        ctx.fillStyle = 'rgba(254, 215, 130, 0.82)';
         for (const e of embers) {
           e.ang += e.spd;
           const ex = gx + Math.cos(e.ang) * e.rad;
-          const ey = gy + Math.sin(e.ang) * (e.rad * 0.62) + Math.sin(e.ang * 2 + t) * 4;
-          const al = 0.45 + 0.55 * Math.abs(Math.sin(t * 2 + e.bright * 6));
-          ctx.fillStyle = `rgba(254, 215, 130, ${al.toFixed(2)})`;
+          const ey = gy + Math.sin(e.ang) * (e.rad * 0.62);
           ctx.beginPath();
           ctx.arc(ex, ey, e.sz, 0, Math.PI * 2);
           ctx.fill();
         }
 
-        // Central Glowing Molten Core Sphere with live % text
-        const coreG = ctx.createRadialGradient(gx - 5, gy - 5, 2, gx, gy, 24);
+        // Central Molten Core Sphere
+        const coreG = ctx.createRadialGradient(gx - 5, gy - 5, 2, gx, gy, 22);
         coreG.addColorStop(0, '#FEF08A');
-        coreG.addColorStop(0.5, '#F59E0B');
+        coreG.addColorStop(0.55, '#F59E0B');
         coreG.addColorStop(1, '#9A3412');
-        ctx.save();
-        ctx.shadowColor = '#F59E0B';
-        ctx.shadowBlur = 18;
         ctx.fillStyle = coreG;
         ctx.beginPath();
-        ctx.arc(gx, gy, 22, 0, Math.PI * 2);
+        ctx.arc(gx, gy, 21, 0, Math.PI * 2);
         ctx.fill();
         ctx.strokeStyle = 'rgba(255, 247, 214, 0.85)';
-        ctx.lineWidth = 1.5;
+        ctx.lineWidth = 1.4;
         ctx.stroke();
-        ctx.restore();
 
         ctx.fillStyle = '#FFFFFF';
         ctx.font = '800 13px "JetBrains Mono", monospace';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText(pct + '%', gx, gy + 0.5);
-
-        requestAnimationFrame(draw);
+        ctx.fillText(cachedPct + '%', gx, gy + 0.5);
       }
       requestAnimationFrame(draw);
     })();
@@ -7990,47 +7973,6 @@
   </script>
   <script>
     (function initFivePack3DMotion() {
-      // 1. 3D TILT PARALLAX + GLARE (Pointer + Phone Gyroscope)
-      const tiltCards = [
-        document.getElementById('ascendIgnitionReactor'),
-        document.getElementById('edtechHeroGraphic')
-      ].filter(Boolean);
-
-      tiltCards.forEach(card => {
-        card.classList.add('tilt-3d-card');
-        card.addEventListener('pointermove', (e) => {
-          const r = card.getBoundingClientRect();
-          const px = (e.clientX - r.left) / r.width;
-          const py = (e.clientY - r.top) / r.height;
-          const rx = (0.5 - py) * 7;
-          const ry = (px - 0.5) * 9;
-          card.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-          card.style.setProperty('--glare-x', (px * 100).toFixed(1) + '%');
-          card.style.setProperty('--glare-y', (py * 100).toFixed(1) + '%');
-          card.style.setProperty('--glare-op', '1');
-        }, { passive: true });
-        card.addEventListener('pointerleave', () => {
-          card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
-          card.style.setProperty('--glare-op', '0');
-        });
-      });
-
-      // Subtle mobile phone tilt (DeviceOrientation)
-      if (window.DeviceOrientationEvent) {
-        window.addEventListener('deviceorientation', (e) => {
-          if (e.gamma === null || e.beta === null) return;
-          const ry = Math.max(-6, Math.min(6, e.gamma * 0.22));
-          const rx = Math.max(-5, Math.min(5, (e.beta - 45) * 0.14));
-          const gx = 50 + ry * 5;
-          const gy = 50 + rx * 5;
-          tiltCards.forEach(card => {
-            card.style.transform = `perspective(900px) rotateX(${(-rx).toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-            card.style.setProperty('--glare-x', gx.toFixed(1) + '%');
-            card.style.setProperty('--glare-y', gy.toFixed(1) + '%');
-            card.style.setProperty('--glare-op', '0.7');
-          });
-        }, { passive: true });
-      }
 
       // 2. EMBER-TO-REACTOR FLIGHT + GOLDEN SHEEN SWEEP
       function launchEmbersToReactor(sourceEl) {
