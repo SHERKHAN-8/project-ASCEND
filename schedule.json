@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03.1",
+  "version": "2026-12-03.2",
   "days": [
     {
       "d": 1,
@@ -217,9 +217,9 @@
       "s2": [
         "Chemistry",
         "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons Slot 1/3 (Moved → Dec 4)",
-        "Shifted to Day 14 (Fri, Dec 4) so you finish Electrostatics cleanly.",
-        "Moved → D14",
+        "GOC, Isomerism & Hydrocarbons Slot 1/3 (Moved → Dec 5)",
+        "Shifted to Day 15 (Sat, Dec 5) before Organic Part 2.",
+        "Moved → D15",
         0
       ]
     },
@@ -237,9 +237,9 @@
       "s2": [
         "Chemistry",
         "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons Slot 2/3 (Moved → Dec 5)",
-        "Shifted to Day 15 (Sat, Dec 5) before Organic Part 2.",
-        "Moved → D15",
+        "GOC, Isomerism & Hydrocarbons Slot 2/3 (Moved → Dec 9)",
+        "Shifted to Day 19 (Wed, Dec 9) right before Hydrocarbons & Haloalkanes.",
+        "Moved → D19",
         0
       ]
     },
@@ -257,15 +257,15 @@
       "s2": [
         "Chemistry",
         "chem_solutions",
-        "Solutions & Colligative Properties (Slot 1/1)",
-        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf • Sheet #12 (25 PYQs).",
-        "2-3h Rev • 3.0h",
-        25
+        "Solutions & Colligative Properties (Moved → Dec 4)",
+        "Shifted to Day 14 (Fri, Dec 4) so you finish Electrostatics cleanly.",
+        "Moved → D14",
+        0
       ]
     },
     {
       "d": 14,
-      "tag": "W2A • HL2 + GOC 1/3",
+      "tag": "W2A • HL2 + Solutions",
       "s1": [
         "Physics",
         "phy_current",
@@ -284,16 +284,16 @@
       ],
       "s3": [
         "Chemistry",
-        "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons (Slot 1/3 — GOC)",
-        "Inductive, resonance, hyperconjugation, aromaticity, acidity/basicity • Sheet #20 (25 PYQs).",
-        "Manzil 1.5x • 2.5h",
+        "chem_solutions",
+        "Solutions & Colligative Properties (Slot 1/1 — Shifted from Dec 3)",
+        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf • Sheet #12 (25 PYQs).",
+        "2-3h Rev • 3.0h",
         25
       ]
     },
     {
       "d": 15,
-      "tag": "W2A • HL2 + GOC 2/3",
+      "tag": "W2A • HL2 + GOC 1/3",
       "s1": [
         "Physics",
         "phy_current",
@@ -313,8 +313,8 @@
       "s3": [
         "Chemistry",
         "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons (Slot 2/3 — Isomerism)",
-        "Geometrical (E/Z), optical (R/S, meso, enantiomers), conformations • Sheet #22 (25 PYQs).",
+        "GOC, Isomerism & Hydrocarbons (Slot 1/3 — GOC)",
+        "Inductive, resonance, hyperconjugation, aromaticity, acidity/basicity • Sheet #20 (25 PYQs).",
         "Manzil 1.5x • 2.5h",
         25
       ]
@@ -407,7 +407,7 @@
     },
     {
       "d": 19,
-      "tag": "W2A • HL2 (School)",
+      "tag": "W2A • HL2 + GOC 2/3",
       "s1": [
         "Chemistry",
         "chem_mole_redox",
@@ -423,6 +423,14 @@
         "Shortest distance between skew lines, mirror image & foot of perp • 30 PYQs.",
         "Ghiso + Zombie • 4.0h",
         30
+      ],
+      "s3": [
+        "Chemistry",
+        "chem_goc_hc",
+        "GOC, Isomerism & Hydrocarbons (Slot 2/3 — Isomerism)",
+        "Geometrical (E/Z), optical (R/S, meso, enantiomers), conformations • Sheet #22 (25 PYQs).",
+        "Manzil 1.5x • 2.5h",
+        25
       ]
     },
     {
