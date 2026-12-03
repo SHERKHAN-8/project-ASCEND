@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30.2",
+  "version": "2026-12-03.1",
   "days": [
     {
       "d": 1,
@@ -205,7 +205,7 @@
     },
     {
       "d": 11,
-      "tag": "W2A • HL2 (School)",
+      "tag": "W2A • HL2 (Electro 1)",
       "s1": [
         "Physics",
         "phy_electro",
@@ -217,15 +217,15 @@
       "s2": [
         "Chemistry",
         "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons (Slot 1/3)",
-        "Inductive, resonance, hyperconjugation, carbocation stability • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
-        25
+        "GOC, Isomerism & Hydrocarbons Slot 1/3 (Moved → Dec 4)",
+        "Shifted to Day 14 (Fri, Dec 4) so you finish Electrostatics cleanly.",
+        "Moved → D14",
+        0
       ]
     },
     {
       "d": 12,
-      "tag": "W2A • HL2 (School)",
+      "tag": "W2A • HL2 (Electro 2)",
       "s1": [
         "Physics",
         "phy_electro",
@@ -237,69 +237,85 @@
       "s2": [
         "Chemistry",
         "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons (Slot 2/3)",
-        "Acidic/basic rankings, structural & stereoisomerism • 30 PYQs.",
-        "Ghiso + Zombie • 4.0h",
-        30
+        "GOC, Isomerism & Hydrocarbons Slot 2/3 (Moved → Dec 5)",
+        "Shifted to Day 15 (Sat, Dec 5) before Organic Part 2.",
+        "Moved → D15",
+        0
       ]
     },
     {
       "d": 13,
-      "tag": "W2A • HL2 (School)",
+      "tag": "W2A • Electrostatics Finish",
       "s1": [
-        "Chemistry",
-        "chem_solutions",
-        "Solutions & Colligative Properties (Slot 1/1 — Shifted)",
-        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf • Sheet #12 (25 PYQs).",
-        "Prime + Zombie • 4.25h",
+        "Physics",
+        "phy_electro",
+        "Electrostatics & Capacitors — Final Finish & PYQs",
+        "Complete remaining Electrostatics + Capacitors/RC circuits & dielectrics • Sheets #21 & #23.",
+        "Finish • 4.5h",
         25
       ],
       "s2": [
         "Chemistry",
-        "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons (Slot 3/3)",
-        "Alkene additions, ozonolysis, benzene EAS • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "chem_solutions",
+        "Solutions & Colligative Properties (Slot 1/1)",
+        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf • Sheet #12 (25 PYQs).",
+        "2-3h Rev • 3.0h",
         25
       ]
     },
     {
       "d": 14,
-      "tag": "W2A • HL2 (School)",
+      "tag": "W2A • HL2 + GOC 1/3",
       "s1": [
         "Physics",
         "phy_current",
         "Current Electricity & Instruments (Slot 1/2)",
         "Linked from Electro: Drift velocity, Kirchhoff, cell combinations • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Prime + Ghiso • 3.25h",
         25
       ],
       "s2": [
         "Maths",
         "math_stline_circ",
         "Straight Lines & Circles (Slot 1/2)",
-        "Parallel lines, orthocentre/circumcentre, family of lines • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "Family of lines, angle bisectors, centroid/orthocenter, circle equations • 25 PYQs.",
+        "Prime + Ghiso • 2.75h",
+        25
+      ],
+      "s3": [
+        "Chemistry",
+        "chem_goc_hc",
+        "GOC, Isomerism & Hydrocarbons (Slot 1/3 — GOC)",
+        "Inductive, resonance, hyperconjugation, aromaticity, acidity/basicity • Sheet #20 (25 PYQs).",
+        "Manzil 1.5x • 2.5h",
         25
       ]
     },
     {
       "d": 15,
-      "tag": "W2A • HL2 (School)",
+      "tag": "W2A • HL2 + GOC 2/3",
       "s1": [
         "Physics",
         "phy_current",
         "Current Electricity & Instruments (Slot 2/2)",
         "Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Prime + Ghiso • 3.25h",
         25
       ],
       "s2": [
         "Maths",
         "math_stline_circ",
         "Straight Lines & Circles (Slot 2/2)",
-        "Tangency condition, orthogonal circles, chord of contact • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "Tangents, normals, radical axis, orthogonality & common chords • 25 PYQs.",
+        "Prime + Ghiso • 2.75h",
+        25
+      ],
+      "s3": [
+        "Chemistry",
+        "chem_goc_hc",
+        "GOC, Isomerism & Hydrocarbons (Slot 2/3 — Isomerism)",
+        "Geometrical (E/Z), optical (R/S, meso, enantiomers), conformations • Sheet #22 (25 PYQs).",
+        "Manzil 1.5x • 2.5h",
         25
       ]
     },
@@ -411,21 +427,29 @@
     },
     {
       "d": 20,
-      "tag": "W2A • HL2 Lock",
+      "tag": "W2A • HL2 Lock + Pre-Haloalkanes",
       "s1": [
         "Chemistry",
         "chem_mole_redox",
         "Electrochemistry (Slot 2/2)",
         "Nernst equation, Kohlrausch Λm vs √C graph, Faraday laws • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Manzil 1.5x • 3.25h",
         25
       ],
       "s2": [
         "Maths",
         "math_prob_stat",
         "Statistics (Slot 1/2 — Mean, Variance & SD)",
-        "Corrected mean/variance, combined variance, coding shortcuts • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "Incorrect observation correction, combined mean/variance, linear transformation • 25 PYQs.",
+        "2-3h Rev • 2.0h",
+        25
+      ],
+      "s3": [
+        "Chemistry",
+        "chem_goc_hc",
+        "GOC, Isomerism & Hydrocarbons (Slot 3/3 — Hydrocarbons)",
+        "Before Day 21 Haloalkanes: Alkanes, alkenes (Markovnikov/ozonolysis), alkynes, EAS • Sheet #24 (25 PYQs).",
+        "Manzil 1.5x • 3.0h",
         25
       ]
     },
