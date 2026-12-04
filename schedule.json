@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03.2",
+  "version": "2026-12-05.1",
   "days": [
     {
       "d": 1,
@@ -265,30 +265,30 @@
     },
     {
       "d": 14,
-      "tag": "W2A • HL2 + Solutions",
+      "tag": "W2A • Current Elec Only",
       "s1": [
         "Physics",
         "phy_current",
         "Current Electricity & Instruments (Slot 1/2)",
-        "Linked from Electro: Drift velocity, Kirchhoff, cell combinations • 25 PYQs.",
-        "Prime + Ghiso • 3.25h",
+        "Linked from Electro: Drift velocity, Kirchhoff, cell combinations • Sheet #25 (25 PYQs).",
+        "Prime + Ghiso • 4.25h",
         25
       ],
       "s2": [
         "Maths",
         "math_stline_circ",
-        "Straight Lines & Circles (Slot 1/2)",
-        "Family of lines, angle bisectors, centroid/orthocenter, circle equations • 25 PYQs.",
-        "Prime + Ghiso • 2.75h",
-        25
+        "Straight Lines & Circles Slot 1/2 (Moved → Jan 3)",
+        "Shifted to Day 44 (Sun, Jan 3) so Dec 4 focuses purely on Current Electricity.",
+        "Moved → D44",
+        0
       ],
       "s3": [
         "Chemistry",
         "chem_solutions",
-        "Solutions & Colligative Properties (Slot 1/1 — Shifted from Dec 3)",
-        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf • Sheet #12 (25 PYQs).",
-        "2-3h Rev • 3.0h",
-        25
+        "Solutions & Colligative (Moved → Jan 4)",
+        "Shifted to Day 45 (Mon, Jan 4) for clean physical chem lock.",
+        "Moved → D45",
+        0
       ]
     },
     {
@@ -950,36 +950,48 @@
     },
     {
       "d": 44,
-      "tag": "W3 • Pre-Lock Sweep",
+      "tag": "W3 • Catch-Up Lock",
       "s1": [
+        "Maths",
+        "math_stline_circ",
+        "Straight Lines & Circles (Slot 1/2 — Catch-Up from Dec 4)",
+        "Family of lines, angle bisectors, centroid/orthocenter, circle equations • Sheet #26 (25 PYQs).",
+        "Catch-Up • 4.0h",
+        25
+      ],
+      "s2": [
         "Chemistry",
         "chem_pblock_salt",
         "Inorganic & Organic High-Yield NCERT Sweep",
         "Final NCERT exception & named reaction lock.",
         "Rev • 4.0h",
         25
-      ],
-      "s2": [
-        "Maths",
-        "math_def_int",
-        "Calculus & Algebra Speed Drill",
-        "Timed 25-PYQ mixed set on weak selected topics.",
-        "Drill • 4.0h",
-        25
       ]
     },
     {
       "d": 45,
-      "tag": "Jan 4 • FINAL SELECTED SLOT",
+      "tag": "Jan 4 • Catch-Up + Lock",
       "s1": [
-        "Physics",
-        "phy_rot",
-        "FINAL SELECTED CHAPTER LOCK (Weakest Selected Slot)",
-        "Finish any remaining selected-chapter PYQs (Rotational / Weakest HL1–4) — Strictly Last Selected Slot!",
-        "Final Lock • 4.5h",
+        "Chemistry",
+        "chem_solutions",
+        "Solutions & Colligative Properties (Catch-Up from Dec 4)",
+        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf • Sheet #12 (25 PYQs).",
+        "Catch-Up • 3.5h",
         25
       ],
       "s2": [
+        "Physics",
+        "phy_rot",
+        "FINAL SELECTED CHAPTER LOCK (Weakest Selected Slot)",
+        "Finish any remaining selected-chapter PYQs before Jan 5 close.",
+        "Final Lock • 4.5h",
+        25
+      ]
+    },
+    {
+      "d": 46,
+      "tag": "Jan 5 • SYLLABUS CLOSE",
+      "s1": [
         "Physics",
         "phy_modern",
         "SYLLABUS LOCK BENCHMARK (75Q Diagnostic)",
@@ -987,11 +999,19 @@
         "Benchmark • 3.5h",
         25,
         true
+      ],
+      "s2": [
+        "Maths",
+        "math_def_int",
+        "Selected-Syllabus Final Speed Sweep",
+        "Timed 25-PYQ mixed drill on weak selected chapters.",
+        "Final Lock • 4.0h",
+        25
       ]
     },
     {
-      "d": 46,
-      "tag": "Jan 5 • FORMULA-ONLY BONUS",
+      "d": 47,
+      "tag": "Jan 6 • FORMULA-ONLY BONUS",
       "s1": [
         "Physics",
         "phy_grav_fluid",
@@ -1010,8 +1030,8 @@
       ]
     },
     {
-      "d": 47,
-      "tag": "Full Mock 1 (Jan 6)",
+      "d": 48,
+      "tag": "Full Mock 1 (Jan 7)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -1033,8 +1053,8 @@
       ]
     },
     {
-      "d": 48,
-      "tag": "Full Mock 2 (Jan 7)",
+      "d": 49,
+      "tag": "Full Mock 2 (Jan 8)",
       "isMockDay": true,
       "s1": [
         "Chemistry",
@@ -1056,8 +1076,8 @@
       ]
     },
     {
-      "d": 49,
-      "tag": "Full Mock 3 (Jan 8)",
+      "d": 50,
+      "tag": "Full Mock 3 (Jan 9)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -1079,8 +1099,8 @@
       ]
     },
     {
-      "d": 50,
-      "tag": "Full Mock 4 (Jan 9)",
+      "d": 51,
+      "tag": "Full Mock 4 (Jan 10)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -1102,37 +1122,15 @@
       ]
     },
     {
-      "d": 51,
-      "tag": "Full Mock 5 (Sun)",
+      "d": 52,
+      "tag": "Full Mock 5 (Jan 11)",
       "isMockDay": true,
       "s1": [
         "Physics",
         "phy_modern",
         "FULL MOCK 5 (09:00–12:00 Confidence Lock)",
-        "Final full-length paper on Sunday before final school week.",
-        "Mock • 3.0h",
-        40,
-        true
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_pblock_salt",
-        "Mock 5 Light Review & Rhythm Lock",
-        "Review errors calmly; lock exam-day pacing.",
-        "Autopsy • 2.5h",
-        35,
-        true
-      ]
-    },
-    {
-      "d": 52,
-      "tag": "W4 • Final Lock",
-      "s1": [
-        "Physics",
-        "phy_mag",
-        "MOCK 4–5 TARGETED REPAIR (3.5h)",
-        "Patch recurring errors across Electrodynamics & Modern Physics.",
-        "Prime • 3.5h",
+        "Final full-length paper + confidence lock.",
+        "Mock 5 • 3.0h",
         25,
         true
       ],
@@ -1140,10 +1138,9 @@
         "Chemistry",
         "chem_coord",
         "Zombie NCERT Scan: Coordination & d/f-Block",
-        "Zero new theory — active recall of colors, ligands, CFT.",
-        "Ghiso + Zombie • 4.0h",
-        25,
-        true
+        "Quick error-log patch + NCERT tables.",
+        "Repair • 3.0h",
+        25
       ]
     },
     {
