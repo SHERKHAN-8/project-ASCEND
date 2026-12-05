@@ -1790,6 +1790,110 @@
     .mobile-bottom-nav { background: #F0EADF !important; }
     .bento-card { animation: none !important; }
 
+
+    /* === SPECIAL NATIVE-APP GPU ANIMATIONS & EFFECTS (ZERO-LAG) === */
+    /* 1. Sticky Header Molten-Gold Scroll Progress Laser */
+    #headerScrollLaser {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2.5px;
+      width: 100%;
+      background: linear-gradient(90deg, #E85D2A 0%, #F59E0B 50%, #4ADE80 100%);
+      transform-origin: left center;
+      transform: scaleX(0);
+      pointer-events: none;
+      transition: transform 0.08s linear;
+    }
+
+    /* 2. Finger-Tap Material Ripple Wave */
+    .touch-ripple-host {
+      position: relative !important;
+      overflow: hidden !important;
+    }
+    .touch-ripple-wave {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      background: radial-gradient(circle, rgba(254, 240, 138, 0.52) 0%, rgba(245, 158, 11, 0.18) 65%, transparent 100%);
+      transform: scale(0);
+      opacity: 0.9;
+      animation: rippleExpand 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes rippleExpand {
+      to { transform: scale(2.8); opacity: 0; }
+    }
+
+    /* 3. Elastic Spring Checkbox Pop */
+    .tactile-check:checked {
+      animation: checkElasticPop 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes checkElasticPop {
+      0%   { transform: scale(0.72); }
+      55%  { transform: scale(1.24); }
+      100% { transform: scale(1); }
+    }
+
+    /* 4. Micro-Spark Burst on Checkbox / Quick-Log */
+    .micro-spark {
+      position: fixed;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 999999;
+      will-change: transform, opacity;
+    }
+
+    /* 5. Breathing Cyan Ring Glow & Liquid XP Shimmer */
+    #heroRingCircle {
+      animation: ringBreathe 3.2s ease-in-out infinite alternate;
+    }
+    @keyframes ringBreathe {
+      0%   { filter: drop-shadow(0 0 4px rgba(94, 234, 212, 0.55)); }
+      100% { filter: drop-shadow(0 0 11px rgba(94, 234, 212, 0.95)); }
+    }
+    #heroXpBarFill {
+      position: relative;
+      overflow: hidden;
+    }
+    #heroXpBarFill::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.65), transparent);
+      transform: translateX(-100%);
+      animation: barShimmer 2.2s infinite;
+    }
+
+    /* 6. Reactor Tap Shockwave Ring */
+    .reactor-tap-ring {
+      position: absolute;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2.5px solid #FDE047;
+      pointer-events: none;
+      z-index: 15;
+      transform: translate(-50%, -50%) scale(0.5);
+      opacity: 0.95;
+      animation: reactorTapExpand 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes reactorTapExpand {
+      to { transform: translate(-50%, -50%) scale(4.2); opacity: 0; }
+    }
+
+    /* 7. Crisp Slot & Tip Card Stagger Reveal */
+    #todaySlotsContainer > div, #chapterTipsGrid > div {
+      animation: slotRevealUp 0.34s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+    #todaySlotsContainer > div:nth-child(2) { animation-delay: 0.06s; }
+    #todaySlotsContainer > div:nth-child(3) { animation-delay: 0.12s; }
+    @keyframes slotRevealUp {
+      from { opacity: 0; transform: translate3d(0, 10px, 0); }
+      to   { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
   </style>
 </head>
 <body>
@@ -1842,6 +1946,9 @@
           <button id="navTabTarget" data-view="target" class="view-tab spring-btn px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-2 text-slate-600 hover:text-slate-900">
             <span>&#127919; Score Target</span>
           </button>
+          <button id="navTabTips" data-view="tips" class="view-tab spring-btn px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-2 text-slate-600 hover:text-slate-900">
+            <span>&#128161; Chapter Tips</span>
+          </button>
           <button id="navTabTimeline" data-view="timeline" class="view-tab spring-btn px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-2 text-slate-600 hover:text-slate-900">
             <span>60-Day Roadmap</span>
             <span class="kbd-pill hidden md:inline">3</span>
@@ -1888,6 +1995,9 @@
           <button id="headerBeatsBtn" type="button" class="spring-btn px-2 py-1 rounded-xl bg-white hover:bg-orange-50 border border-orange-200 text-orange-700 text-xs font-bold flex items-center gap-1" title="Focus Audio & Trending Indian Lo-Fi">
             <span>&#127911;</span>
           </button>
+          <button id="headerTipsBtn" type="button" class="spring-btn px-2.5 py-1 rounded-xl bg-amber-100 hover:bg-amber-200 border border-amber-300 text-amber-950 text-xs font-bold flex items-center gap-1" title="Low-Time Chapter Utilisation Tips">
+            <span>&#128161;</span><span>Tips</span>
+          </button>
 
           <!-- Raycast-Style ⌘K Command Palette Trigger -->
           <button id="openCmdPaletteBtn" class="spring-btn px-2.5 py-1 rounded-lg bg-white hover:bg-slate-50 border border-slate-200 text-xs text-slate-600 hover:text-slate-900 flex items-center gap-2 shadow-2xs" title="Open Command Palette (Ctrl+K / Cmd+K)">
@@ -1909,6 +2019,7 @@
         </div>
       </div>
     </div>
+    <div id="headerScrollLaser" aria-hidden="true"></div>
   </header>
 
   <!-- ===================================================================== -->
@@ -2821,6 +2932,48 @@
       <div id="targetPlanResultsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
     </section>
 
+        <!-- =================================================================== -->
+    <!-- VIEW 7: LOW-TIME CHAPTER BEST-UTILISATION TIPS & STUDY PLAYBOOK     -->
+    <!-- =================================================================== -->
+    <section id="viewChapterTips" class="view-panel view-hidden space-y-4">
+      <div class="bento-card p-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200/80">
+          <div>
+            <span class="px-2 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-[10px] font-mono-num font-extrabold uppercase">LOW-TIME 80/20 PLAYBOOK</span>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-slate-900 mt-1">Chapter Best-Utilisation Tips (All 42 Chapters)</h2>
+            <p class="text-xs text-slate-500 mt-0.5">Exact 80/20 core topics, what to skip when short on time, and #1 NTA traps for maximum score per hour.</p>
+          </div>
+        </div>
+
+        <!-- Smart "Time Available Today" Planner Widget -->
+        <div class="mt-3 p-3.5 rounded-2xl bg-[#293F37] text-white flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-mono-num uppercase text-amber-300 font-bold">SMART SESSION ALLOCATOR</div>
+            <div id="timeAllocatorOutput" class="text-xs font-semibold text-slate-100 mt-0.5">4h Available &rarr; 1.5h Crisp Theory/Notes + 2.5h Timed PYQs (40/60 Rule)</div>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button type="button" data-timeopt="2" class="time-opt-btn px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-mono-num font-bold">2h</button>
+            <button type="button" data-timeopt="4" class="time-opt-btn px-2.5 py-1 rounded-lg bg-amber-400 text-slate-950 text-[11px] font-mono-num font-extrabold">4h</button>
+            <button type="button" data-timeopt="6" class="time-opt-btn px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-mono-num font-bold">6h</button>
+            <button type="button" data-timeopt="8" class="time-opt-btn px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-mono-num font-bold">8h</button>
+          </div>
+        </div>
+
+        <!-- Subject Filter + Search -->
+        <div class="mt-3 flex flex-wrap items-center gap-2">
+          <input id="tipsSearchInput" type="search" placeholder="Search chapter (e.g. Electrostatics, GOC, Vectors)..." class="flex-1 min-w-[180px] px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-amber-500" />
+          <div class="flex flex-wrap gap-1.5" id="tipsSubjFilterBar">
+            <button type="button" data-tipsubj="ALL" class="ladder-pill-btn active text-[11px]">All (42)</button>
+            <button type="button" data-tipsubj="Physics" class="ladder-pill-btn text-[11px]">Physics</button>
+            <button type="button" data-tipsubj="Chemistry" class="ladder-pill-btn text-[11px]">Chemistry</button>
+            <button type="button" data-tipsubj="Maths" class="ladder-pill-btn text-[11px]">Maths</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="chapterTipsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+    </section>
+
     <section id="viewAnalytics" class="view-panel view-hidden space-y-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <div class="lg:col-span-7 bento-card p-5 sm:p-6">
@@ -3386,19 +3539,19 @@
         // WINDOW 1 EXTENDED (NOV 28 – NOV 30 • DAYS 08–10 • SCHOOL 1–5:30 PM • THERMO PAIR CLOSES HL1)
         { d: 8, tag: 'W1 • HL1 (School)', s1: ['Physics', 'phy_thermo', 'Thermodynamics & KTG (Slot 1/2)', 'First law, P-V cyclic work, isothermal vs adiabatic graphs • 25 PYQs.', 'Prime + Ghiso • 4.25h', 25], s2: ['Chemistry', 'chem_thermo', 'Chemical Thermodynamics (Slot 1/2)', 'Paired with Phy Thermo: First law, work sign convention, Hess law • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
         { d: 9, tag: 'Weekly Test 1', isMockDay: true, s1: ['Physics', 'phy_mech1', 'WEEKLY CUMULATIVE TEST 1 (09:00–12:00)', '50 Questions covering Nov 21–28 Hit List 1 syllabus.', 'Test • 3.0h', 25, true], s2: ['Maths', 'math_seq_series', 'Sequences & Series (Catch-Up from Nov 27) + Error Autopsy', 'AP, GP, AGP, AM-GM inequality, telescoping V_n method • Sheet #14 (25 PYQs).', '2-3h Rev • 3.0h', 25] },
-        { d: 10, tag: 'W1 • HL1 Lock', s1: ['Physics', 'phy_thermo', 'Thermodynamics & KTG (Slot 2/2)', 'Carnot efficiency, degrees of freedom, v_rms, gas mixtures • 25 PYQs.', 'Prime + Ghiso • 4.25h', 25], s2: ['Chemistry', 'chem_thermo', 'Chemical Thermodynamics (Slot 2/2)', 'ΔH, ΔS, Gibbs free energy (ΔG° = -RT ln K), spontaneity • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
+        { d: 10, tag: 'School Work • Shifted → Dec 7–8', s1: ['Physics', 'phy_thermo', 'Thermodynamics & KTG Slot 2/2 (Moved → Dec 7)', 'Shifted cleanly to Day 17 (Mon, Dec 7) — Sheet #18 (25 PYQs).', 'Moved → D17', 0], s2: ['Chemistry', 'chem_thermo', 'Chemical Thermodynamics Slot 2/2 (Moved → Dec 8)', 'Shifted cleanly to Day 18 (Tue, Dec 8) right before Electrochemistry — Sheet #17 (25 PYQs).', 'Moved → D18', 0] },
 
         // WINDOW 2A: SCHOOL CRUISE — HIT LIST 2 (DEC 01 – DEC 10 • 10 SCHOOL DAYS • 8.25h/DAY)
-        { d: 11, tag: 'W2A • HL2 (School)', s1: ['Physics', 'phy_electro', 'Electrostatics Full Manzil — Part 1 (Coulomb, E-Field & Gauss)', 'Coulomb force, electric field E(r) graphs, Gauss flux & dipole • Sheet #19 (25 PYQs).', 'Manzil 1.5x • 4.25h', 25], s2: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons (Slot 1/3)', 'Inductive, resonance, hyperconjugation, carbocation stability • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
-        { d: 12, tag: 'W2A • HL2 (School)', s1: ['Physics', 'phy_electro', 'Electrostatics Full Manzil — Part 2 (Potential, Capacitors & RC)', 'Electric potential, electrostatic energy, dielectrics & RC circuits • Sheets #21 & #23.', 'Manzil 1.5x • 4.25h', 25], s2: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons (Slot 2/3)', 'Acidic/basic rankings, structural & stereoisomerism • 30 PYQs.', 'Ghiso + Zombie • 4.0h', 30] },
-        { d: 13, tag: 'W2A • HL2 (School)', s1: ['Chemistry', 'chem_solutions', 'Solutions & Colligative Properties (Slot 1/1 — Shifted)', 'Raoult\'s law (+/- deviations), Henry\'s law, Van \'t Hoff i, ΔTb/ΔTf • Sheet #12 (25 PYQs).', 'Prime + Zombie • 4.25h', 25], s2: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons (Slot 3/3)', 'Alkene additions, ozonolysis, benzene EAS • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
-        { d: 14, tag: 'W2A • HL2 (School)', s1: ['Physics', 'phy_current', 'Current Electricity & Instruments (Slot 1/2)', 'Linked from Electro: Drift velocity, Kirchhoff, cell combinations • 25 PYQs.', 'Prime + Ghiso • 4.25h', 25], s2: ['Maths', 'math_stline_circ', 'Straight Lines & Circles (Slot 1/2)', 'Parallel lines, orthocentre/circumcentre, family of lines • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
-        { d: 15, tag: 'W2A • HL2 (School)', s1: ['Physics', 'phy_current', 'Current Electricity & Instruments (Slot 2/2)', 'Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • 25 PYQs.', 'Prime + Ghiso • 4.25h', 25], s2: ['Maths', 'math_stline_circ', 'Straight Lines & Circles (Slot 2/2)', 'Tangency condition, orthogonal circles, chord of contact • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
+        { d: 11, tag: 'W2A • HL2 (Electro 1)', s1: ['Physics', 'phy_electro', 'Electrostatics Full Manzil — Part 1 (Coulomb, E-Field & Gauss)', 'Coulomb force, electric field E(r) graphs, Gauss flux & dipole • Sheet #19 (25 PYQs).', 'Manzil 1.5x • 4.25h', 25], s2: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons Slot 1/3 (Moved → Dec 5)', 'Shifted to Day 15 (Sat, Dec 5) before Organic Part 2.', 'Moved → D15', 0] },
+        { d: 12, tag: 'W2A • HL2 (Electro 2)', s1: ['Physics', 'phy_electro', 'Electrostatics Full Manzil — Part 2 (Potential, Capacitors & RC)', 'Electric potential, electrostatic energy, dielectrics & RC circuits • Sheets #21 & #23.', 'Manzil 1.5x • 4.25h', 25], s2: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons Slot 2/3 (Moved → Dec 9)', 'Shifted to Day 19 (Wed, Dec 9) right before Hydrocarbons & Haloalkanes.', 'Moved → D19', 0] },
+        { d: 13, tag: 'W2A • Electrostatics Finish', s1: ['Physics', 'phy_electro', 'Electrostatics & Capacitors — Final Finish & PYQs', 'Complete remaining Electrostatics + Capacitors/RC circuits & dielectrics • Sheets #21 & #23.', 'Finish • 4.5h', 25], s2: ['Chemistry', 'chem_solutions', 'Solutions & Colligative Properties (Moved → Dec 4)', 'Shifted to Day 14 (Fri, Dec 4) so you finish Electrostatics cleanly.', 'Moved → D14', 0] },
+        { d: 14, tag: 'W2A • Current Elec Only', s1: ['Physics', 'phy_current', 'Current Electricity & Instruments (Slot 1/2)', 'Linked from Electro: Drift velocity, Kirchhoff, cell combinations • Sheet #25 (25 PYQs).', 'Prime + Ghiso • 4.25h', 25], s2: ['Maths', 'math_stline_circ', 'Straight Lines & Circles Slot 1/2 (Moved → Jan 3)', 'Shifted to Day 44 (Sun, Jan 3) so Dec 4 focuses purely on Current Electricity.', 'Moved → D44', 0], s3: ['Chemistry', 'chem_solutions', 'Solutions & Colligative (Moved → Jan 4)', 'Shifted to Day 45 (Mon, Jan 4) for clean physical chem lock.', 'Moved → D45', 0] },
+        { d: 15, tag: 'W2A • HL2 + GOC 1/3', s1: ['Physics', 'phy_current', 'Current Electricity & Instruments (Slot 2/2)', 'Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • 25 PYQs.', 'Prime + Ghiso • 3.25h', 25], s2: ['Maths', 'math_stline_circ', 'Straight Lines & Circles (Slot 2/2)', 'Tangents, normals, radical axis, orthogonality & common chords • 25 PYQs.', 'Prime + Ghiso • 2.75h', 25], s3: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons (Slot 1/3 — GOC)', 'Inductive, resonance, hyperconjugation, aromaticity, acidity/basicity • Sheet #20 (25 PYQs).', 'Manzil 1.5x • 2.5h', 25] },
         { d: 16, tag: 'Weekly Test 2 • Pre-L&CD', isMockDay: true, s1: ['Physics', 'phy_electro', 'WEEKLY CUMULATIVE TEST 2 (09:00–12:00)', '60 Questions on HL1 + HL2.', 'Test • 3.0h', 25, true], s2: ['Maths', 'math_func_lim', 'Functions — Domain, Range & Inverse (Pre-Continuity)', 'Before Day 17 Continuity & Diff: domain/range, one-one/onto, inverse • Sheet #07 (25 PYQs).', 'Catch-Up • 3.5h', 25], s3: ['Maths', 'math_quad_complex', 'Quadratic Equations (Catch-Up • Pre-Conics)', 'Common roots, location of roots, Newton sum • Sheet #09 (25 PYQs).', '2-3h Rev • 2.5h', 25] },
-        { d: 17, tag: 'W2A • HL2 (School)', s1: ['Chemistry', 'chem_kinetics', 'Chemical Kinetics & Arrhenius (Slot 1/1)', '0th/1st order graphs, half-life ratios, Arrhenius ln k vs 1/T • 30 PYQs.', 'Prime + Ghiso • 4.25h', 30], s2: ['Maths', 'math_func_lim', 'Continuity & Differentiability (Slot 2/2 — L&CD)', 'Piecewise continuity, sharp corners, LHD/RHD, functional differentiability • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
-        { d: 18, tag: 'W2A • HL2 (School)', s1: ['Physics', 'phy_semi_units', 'Semiconductors, Logic Gates & Units/Errors (Slot 1/1)', 'Zener regulator, rectifier graphs, NAND/NOR, Vernier/screw gauge • 30 PYQs.', 'Prime + Ghiso • 4.25h', 30], s2: ['Maths', 'math_vec3d', 'Vector Algebra (Slot 1/2)', 'Dot/cross products, projection, scalar/vector triple product • 30 PYQs.', 'Ghiso + Zombie • 4.0h', 30] },
-        { d: 19, tag: 'W2A • HL2 (School)', s1: ['Chemistry', 'chem_mole_redox', 'Mole Concept & Redox (Slot 1/2)', 'Stoichiometry, limiting reagent, n-factor, disproportionation • 25 PYQs.', 'Prime + Ghiso • 4.25h', 25], s2: ['Maths', 'math_vec3d', '3D Geometry (Slot 2/2)', 'Shortest distance between skew lines, mirror image & foot of perp • 30 PYQs.', 'Ghiso + Zombie • 4.0h', 30] },
-        { d: 20, tag: 'W2A • HL2 Lock', s1: ['Chemistry', 'chem_mole_redox', 'Electrochemistry (Slot 2/2)', 'Nernst equation, Kohlrausch Λm vs √C graph, Faraday laws • 25 PYQs.', 'Prime + Ghiso • 4.25h', 25], s2: ['Maths', 'math_prob_stat', 'Statistics (Slot 1/2 — Mean, Variance & SD)', 'Corrected mean/variance, combined variance, coding shortcuts • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
+        { d: 17, tag: 'W2A • HL2 + Phy Thermo Lock', s1: ['Chemistry', 'chem_kinetics', 'Chemical Kinetics & Arrhenius (Slot 1/1)', '0th/1st order graphs, half-life ratios, Arrhenius Ea & parallel reactions • 25 PYQs.', '2-3h Rev • 3.0h', 25], s2: ['Maths', 'math_func_lim', 'Continuity & Differentiability (Slot 2/2 — L&CD)', 'LHD/RHD, non-differentiable corner points, functional equations • 25 PYQs.', '2-3h Rev • 2.75h', 25], s3: ['Physics', 'phy_thermo', 'Thermodynamics & KTG Slot 2/2 (Catch-Up from Nov 30)', 'Cyclic P-V graphs, gas mixtures, Mean Free Path, Second Law • Sheet #18 (25 PYQs).', 'Catch-Up • 2.25h', 25] },
+        { d: 18, tag: 'W2A • HL2 + Pre-Electrochem', s1: ['Physics', 'phy_semi_units', 'Semiconductors, Logic Gates & Units/Errors (Slot 1/1)', 'Zener regulator, rectifier, NAND/NOR gates, Vernier/Screw gauge • 25 PYQs.', '2-3h Rev • 3.0h', 25], s2: ['Maths', 'math_vec3d', 'Vector Algebra (Slot 1/2)', 'Dot/cross product, projection, coplanarity & linear combinations • 25 PYQs.', 'Manzil 1.5x • 3.0h', 25], s3: ['Chemistry', 'chem_thermo', 'Chemical Thermodynamics Slot 2/2 (Catch-Up • Pre-Electrochem)', 'Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).', 'Catch-Up • 2.25h', 25] },
+        { d: 19, tag: 'W2A • HL2 + GOC 2/3', s1: ['Chemistry', 'chem_mole_redox', 'Mole Concept & Redox (Slot 1/2)', 'Stoichiometry, limiting reagent, n-factor, disproportionation • 25 PYQs.', 'Prime + Ghiso • 4.25h', 25], s2: ['Maths', 'math_vec3d', '3D Geometry (Slot 2/2)', 'Shortest distance between skew lines, mirror image & foot of perp • 30 PYQs.', 'Ghiso + Zombie • 4.0h', 30], s3: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons (Slot 2/3 — Isomerism)', 'Geometrical (E/Z), optical (R/S, meso, enantiomers), conformations • Sheet #22 (25 PYQs).', 'Manzil 1.5x • 2.5h', 25] },
+        { d: 20, tag: 'W2A • HL2 Lock + Pre-Haloalkanes', s1: ['Chemistry', 'chem_mole_redox', 'Electrochemistry (Slot 2/2)', 'Nernst equation, Kohlrausch Λm vs √C graph, Faraday laws • 25 PYQs.', 'Manzil 1.5x • 3.25h', 25], s2: ['Maths', 'math_prob_stat', 'Statistics (Slot 1/2 — Mean, Variance & SD)', 'Incorrect observation correction, combined mean/variance, linear transformation • 25 PYQs.', '2-3h Rev • 2.0h', 25], s3: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons (Slot 3/3 — Hydrocarbons)', 'Before Day 21 Haloalkanes: Alkanes, alkenes (Markovnikov/ozonolysis), alkynes, EAS • Sheet #24 (25 PYQs).', 'Manzil 1.5x • 3.0h', 25] },
 
         // WINDOW 2B: SCHOOL CRUISE — HIT LIST 3 (DEC 11 – DEC 19 • 9 SCHOOL DAYS • 8.25h/DAY)
         { d: 21, tag: 'W2B • HL3 (School)', s1: ['Physics', 'phy_grav_fluid', 'Gravitation & Fluid Mechanics (Slot 1/2)', 'g(h,d) graph, orbital/escape velocity, Kepler laws • 25 PYQs.', 'Prime + Ghiso • 4.25h', 25], s2: ['Chemistry', 'chem_halo_alc', 'Haloalkanes, Alcohols, Phenols & Ethers (Slot 1/2)', 'SN1/SN2/E1/E2 mechanisms, Lucas test, dehydration • 25 PYQs.', 'Ghiso + Zombie • 4.0h', 25] },
@@ -3426,19 +3579,19 @@
         { d: 41, tag: 'W3 • Sectionals', isMockDay: true, s1: ['Maths', 'math_vec3d', 'MATHS SECTIONAL TEST (09:00–10:30)', '25 Questions (Timed 75m) + 2.5h triage analysis. Target: 45+.', 'Sectional • 4.0h', 25, true], s2: ['Chemistry', 'chem_pblock_salt', 'Inorganic & Organic Rapid NCERT Audit', 'Color tables, named reagents, Coordination & p/d-block exceptions.', 'Zombie • 4.0h', 35, true] },
         { d: 42, tag: 'W3 • HL4 Lock', s1: ['Maths', 'math_pnc_trig', 'Application of Derivatives — AOD (Slot 2/2)', 'Monotonicity, local maxima/minima, tangents/normals, Rolle/LMVT • 30 PYQs.', 'Prime 1 + Ghiso • 5.0h', 30], s2: ['Physics', 'phy_rot', 'Rotational Motion — Standard MI & Axes (Slot 1/1)', 'Parallel/perpendicular axes, pure rolling incline speed, angular momentum • 25 PYQs.', 'Prime 2 + Zombie • 5.0h', 25] },
         { d: 43, tag: 'W3 • Consolidation', s1: ['Physics', 'phy_emw', 'Electromagnetic Waves (Slot 1/1) + Graph Drill', 'E/B field amplitude, displacement current, EM spectrum order • Sheet #71 (25 PYQs).', '2-3h Rev • 3.5h', 25], s2: ['Physics', 'phy_modern', 'Fix Weaknesses Queue Elimination', 'Clear top pending error-log items across HL1–HL4 before Jan 4 lock.', 'Repair • 4.0h', 25] },
-        { d: 44, tag: 'W3 • Pre-Lock Sweep', s1: ['Chemistry', 'chem_pblock_salt', 'Inorganic & Organic High-Yield NCERT Sweep', 'Final NCERT exception & named reaction lock.', 'Rev • 4.0h', 25], s2: ['Maths', 'math_def_int', 'Calculus & Algebra Speed Drill', 'Timed 25-PYQ mixed set on weak selected topics.', 'Drill • 4.0h', 25] },
+        { d: 44, tag: 'Jan 3 • Catch-Up + NCERT', s1: ['Maths', 'math_stline_circ', 'Straight Lines & Circles (Slot 1/2 — Catch-Up)', 'Family of lines, angle bisectors, centroid/orthocenter, circle equations & tangents • Sheet #26 (25 PYQs).', 'Catch-Up • 4.0h', 25], s2: ['Chemistry', 'chem_pblock_salt', 'p-Block, d/f-Block & Named Reactions NCERT Sweep', 'Oxidation states, KMnO4/K2Cr2O7, group 15–18 anomalies, Aldol/Cannizzaro/Sandmeyer.', 'Rev • 4.0h', 25] },
 
         // WINDOW 3 (MOCK PHASE A): WINTER BREAK FULL MOCKS 1–4 (JAN 04 – JAN 09 • 6 SCHOOL-FREE DAYS • 9:00–12:00 AM SHIFT)
-        { d: 45, tag: 'Jan 4 • FINAL SELECTED SLOT', s1: ['Physics', 'phy_rot', 'FINAL SELECTED CHAPTER LOCK (Weakest Selected Slot)', 'Finish any remaining selected-chapter PYQs (Rotational / Weakest HL1–4) — Strictly Last Selected Slot!', 'Final Lock • 4.5h', 25], s2: ['Physics', 'phy_modern', 'SYLLABUS LOCK BENCHMARK (75Q Diagnostic)', 'All selected chapters closed today! 75Q timed benchmark + error triage.', 'Benchmark • 3.5h', 25, true] },
-        { d: 46, tag: 'Jan 5 • FORMULA-ONLY BONUS', s1: ['Physics', 'phy_grav_fluid', 'Bonus Easy Formula Topics — Physics (Unselected Chapters)', 'Surface tension, excess pressure, terminal velocity, calorimetry, thermal expansion, Doppler/beats formulas.', 'Formula-Only • 4.0h', 25], s2: ['Maths', 'math_pnc_trig', 'Bonus Easy Formula Topics — Chem & Maths (Unselected)', 'Trig equations/identities, basic heights/properties, Chem practical/qualitative formula traps.', 'Formula-Only • 4.0h', 25] },
-        { d: 47, tag: 'Full Mock 1 (Jan 6)', isMockDay: true, s1: ['Physics', 'phy_modern', 'FULL MOCK 1 (09:00–12:00 NTA Shift)', 'Complete 75Q CBT Simulation • Target 185+ Net.', 'Mock 1 • 3.0h', 25, true], s2: ['Chemistry', 'chem_coord', 'Mock 1 — 3h Post-Mortem & Error Log', 'Classify every error into Silly vs Formula vs Concept.', 'Autopsy • 3.0h', 25, true] },
-        { d: 48, tag: 'Full Mock 2 (Jan 7)', isMockDay: true, s1: ['Chemistry', 'chem_bonding', 'FULL MOCK 2 (09:00–12:00 NTA Shift)', 'Enforce Chem (40m) -> Phy (55m) -> Math (75m).', 'Mock 2 • 3.0h', 25, true], s2: ['Maths', 'math_vec3d', 'Mock 2 — 3h Targeted Repair', 'Solve 20 PYQs strictly from Mock 2 weak chapters.', 'Repair • 3.0h', 25, true] },
-        { d: 49, tag: 'Full Mock 3 (Jan 8)', isMockDay: true, s1: ['Physics', 'phy_optics', 'FULL MOCK 3 (15:00–18:00 Shift 2 Sim)', 'Evening shift stamina + accuracy lock.', 'Mock 3 • 3.0h', 25, true], s2: ['Chemistry', 'chem_carbonyl', 'Mock 3 — 3h Post-Mortem & Graph Drill', 'Slope/area graphs & NCERT named reaction sweep.', 'Autopsy • 3.0h', 25, true] },
-        { d: 50, tag: 'Full Mock 4 (Jan 9)', isMockDay: true, s1: ['Physics', 'phy_mech1', 'FULL MOCK 4 (09:00–12:00 NTA Shift)', 'High-stakes simulation: strict 85%+ accuracy gate.', 'Mock 4 • 3.0h', 25, true], s2: ['Maths', 'math_matrices', 'Mock 4 — 3h Precision Audit', 'Eliminate negative-marking traps & speed bottlenecks.', 'Audit • 3.0h', 25, true] },
+        { d: 45, tag: 'Jan 4 • Solutions + Phy Lock', s1: ['Chemistry', 'chem_solutions', 'Solutions & Colligative Properties (Slot 1/1)', 'Raoult\'s law (+/- deviations), Henry\'s law, Van \'t Hoff i, ΔTb/ΔTf, osmotic pressure • Sheet #12 (25 PYQs).', '2-3h Rev • 3.5h', 25], s2: ['Physics', 'phy_rot', 'Rotational (MI & Axes) + Optics Weak-Topic Lock', 'Parallel/perpendicular axis theorems, rolling acceleration, Lens Maker, YDSE fringe shift.', 'Final Lock • 4.5h', 25] },
+        { d: 46, tag: 'Jan 5 • SELECTED SYLLABUS CLOSE', s1: ['Maths', 'math_def_int', 'Calculus, Conics & Vectors/3D Final Lock', 'King\'s property, 16ab/3 AUC, shortest distance skew lines, focal chord & tangent shortcuts.', 'Final Lock • 4.0h', 25], s2: ['Physics', 'phy_modern', 'SYLLABUS LOCK BENCHMARK (75Q NTA Diagnostic)', 'All selected chapters closed! Timed 3h benchmark + 3-Skill Error Autopsy.', 'Benchmark • 3.5h', 25, true] },
+        { d: 47, tag: 'Jan 6 • FORMULA-ONLY BONUS', s1: ['Physics', 'phy_grav_fluid', 'Unselected Easy Formulas — Physics (Bonus +12M)', 'Surface tension & excess pressure, Stokes terminal velocity, Calorimetry/expansion, Doppler/beats, Elasticity.', 'Formula-Only • 4.0h', 25], s2: ['Maths', 'math_pnc_trig', 'Unselected Easy Formulas — Chem & Maths (Bonus +12M)', 'Trig equations/general solutions, Salt Analysis flame/ring/chromyl tests, POC Rf/Lassaigne/Kjeldahl.', 'Formula-Only • 4.0h', 25] },
+        { d: 48, tag: 'Full Mock 1 (Jan 7)', isMockDay: true, s1: ['Physics', 'phy_modern', 'FULL MOCK 1 (09:00–12:00 NTA Shift)', 'Complete 75Q CBT Simulation • Target 185+ Net.', 'Mock 1 • 3.0h', 25, true], s2: ['Chemistry', 'chem_coord', 'Mock 1 — 3h Post-Mortem & Error Log', 'Classify every error into Silly vs Formula vs Concept.', 'Autopsy • 3.0h', 25, true] },
+        { d: 49, tag: 'Full Mock 2 (Jan 8)', isMockDay: true, s1: ['Chemistry', 'chem_bonding', 'FULL MOCK 2 (09:00–12:00 NTA Shift)', 'Enforce Chem (40m) -> Phy (55m) -> Math (75m).', 'Mock 2 • 3.0h', 25, true], s2: ['Maths', 'math_vec3d', 'Mock 2 — 3h Targeted Repair', 'Solve 20 PYQs strictly from Mock 2 weak chapters.', 'Repair • 3.0h', 25, true] },
+        { d: 50, tag: 'Full Mock 3 (Jan 9)', isMockDay: true, s1: ['Physics', 'phy_optics', 'FULL MOCK 3 (15:00–18:00 Shift 2 Sim)', 'Evening shift stamina + accuracy lock.', 'Mock 3 • 3.0h', 25, true], s2: ['Chemistry', 'chem_carbonyl', 'Mock 3 — 3h Post-Mortem & Graph Drill', 'Slope/area graphs & NCERT named reaction sweep.', 'Autopsy • 3.0h', 25, true] },
 
         // WINDOW 4: FINAL LOCK & TAPER (JAN 10 – JAN 19 • 10 DAYS • SCHOOL 1–5:30 PM • 7.5h/DAY • ZERO NEW CHAPTERS)
-        { d: 51, tag: 'Full Mock 5 (Sun)', isMockDay: true, s1: ['Physics', 'phy_modern', 'FULL MOCK 5 (09:00–12:00 Confidence Lock)', 'Final full-length paper on Sunday before final school week.', 'Mock • 3.0h', 40, true], s2: ['Chemistry', 'chem_pblock_salt', 'Mock 5 Light Review & Rhythm Lock', 'Review errors calmly; lock exam-day pacing.', 'Autopsy • 2.5h', 35, true] },
-        { d: 52, tag: 'W4 • Final Lock', s1: ['Physics', 'phy_mag', 'MOCK 4–5 TARGETED REPAIR (3.5h)', 'Patch recurring errors across Electrodynamics & Modern Physics.', 'Prime • 3.5h', 25, true], s2: ['Chemistry', 'chem_coord', 'Zombie NCERT Scan: Coordination & d/f-Block', 'Zero new theory — active recall of colors, ligands, CFT.', 'Ghiso + Zombie • 4.0h', 25, true] },
+        { d: 51, tag: 'Full Mock 4 (Jan 10)', isMockDay: true, s1: ['Physics', 'phy_mech1', 'FULL MOCK 4 (09:00–12:00 NTA Shift)', 'High-stakes simulation: strict 85%+ accuracy gate.', 'Mock 4 • 3.0h', 25, true], s2: ['Maths', 'math_matrices', 'Mock 4 — 3h Precision Audit', 'Eliminate negative-marking traps & speed bottlenecks.', 'Audit • 3.0h', 25, true] },
+        { d: 52, tag: 'Full Mock 5 (Jan 11)', isMockDay: true, s1: ['Physics', 'phy_modern', 'FULL MOCK 5 (09:00–12:00 Confidence Lock)', 'Final full-length paper + confidence lock.', 'Mock 5 • 3.0h', 25, true], s2: ['Chemistry', 'chem_coord', 'Zombie NCERT Scan: Coordination & d/f-Block', 'Quick error-log patch + NCERT tables.', 'Repair • 3.0h', 25] },
         { d: 53, tag: 'W4 • Final Lock', s1: ['Maths', 'math_vec3d', 'TIER-1 MATHS SPEED LOCK (3.5h)', 'Vectors/3D, Matrices, Statistics, Sequences — 25 timed PYQs.', 'Prime • 3.5h', 25, true], s2: ['Chemistry', 'chem_mole_redox', 'Physical Chem Integer Precision Drill', '20 Section-B numericals (Nernst, Kinetics, Solutions, Thermo).', 'Ghiso + Zombie • 4.0h', 20, true] },
         { d: 54, tag: 'W4 • Final Lock', s1: ['Physics', 'phy_thermo', 'PHYSICS FORMULA & GRAPH MASTER SCAN', 'Review all 11 Physics concept graphs & high-yield formulas.', 'Prime • 3.5h', 20, true], s2: ['Chemistry', 'chem_carbonyl', 'Organic Named Reactions & Tests Recall', 'Aldol, Cannizzaro, Reimer-Tiemann, Tollens, Iodoform, Hinsberg.', 'Ghiso + Zombie • 4.0h', 20, true] },
         { d: 55, tag: 'W4 • Final Lock', s1: ['Maths', 'math_def_int', 'CALCULUS & CONICS SHORTCUT LOCK', 'King\'s property, 16ab/3, linear IF, parabola/ellipse tangents.', 'Prime • 3.5h', 20, true], s2: ['Physics', 'phy_semi_units', 'Error-Log Triage Queue Sweep (Part 1)', 'Re-attempt every remaining Physics mistake in Fix Weaknesses.', 'Ghiso + Zombie • 4.0h', 20, true] },
@@ -4004,9 +4157,14 @@
             <div class="flex flex-wrap items-center justify-between gap-2 mt-4 pt-2.5 border-t border-slate-900/[0.07] text-[11px] font-mono-num">
               <span class="text-sky-700 font-medium">Target: ${slot.pyqTarget} PYQs</span>
               <span class="text-emerald-700 font-medium">+${Math.round(slot.marksWeight)}M</span>
-              <button type="button" data-launch-cbt-chap="${slot.chapterId}" data-launch-cbt-title="${slot.title}" data-launch-cbt-subj="${slot.subject}" class="launch-slot-cbt-btn spring-btn px-2.5 py-1 rounded-lg bg-gradient-to-r from-sky-600 to-indigo-600 text-white font-sans font-bold text-[10px] shadow-2xs">
-                &#9889; Launch NTA Test
-              </button>
+                            <div class="flex items-center gap-1.5">
+                <button type="button" data-launch-3yr-chap="${slot.chapterId}" data-launch-3yr-title="${slot.title}" data-launch-3yr-subj="${slot.subject}" class="launch-slot-3yr-btn spring-btn px-2.5 py-1 rounded-lg bg-[#C87447] hover:bg-orange-700 text-white text-[10px] font-bold">
+                  &#127919; 3-Yr PYQ Mock
+                </button>
+                <button type="button" data-launch-cbt-chap="${slot.chapterId}" data-launch-cbt-title="${slot.title}" data-launch-cbt-subj="${slot.subject}" class="launch-slot-cbt-btn spring-btn px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-sky-700 text-white text-[10px] font-bold">
+                  &#9889; NTA CBT
+                </button>
+              </div>
             </div>
           </div>
         `;
@@ -4015,6 +4173,11 @@
       slotsContainer.querySelectorAll('.launch-slot-cbt-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           openNtaCbtSimulator(btn.dataset.launchCbtChap, btn.dataset.launchCbtTitle, btn.dataset.launchCbtSubj);
+        });
+      });
+      slotsContainer.querySelectorAll('.launch-slot-3yr-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openNtaCbtSimulator(btn.dataset.launch3yrChap, btn.dataset.launch3yrTitle + ' • 3-Yr PYQ Mock (2024–26)', btn.dataset.launch3yrSubj, 'all', 15, 'pyq_only', false);
         });
       });
 
@@ -5283,7 +5446,10 @@
             </div>
             <div class="pt-2 border-t border-slate-200/70 flex items-center justify-between gap-2">
               <span class="text-[11px] text-slate-500 truncate" title="${esc(ch.archetype)}">#1: ${esc(ch.archetype.slice(0, 44))}…</span>
-              <button type="button" data-tr-launch-ch="${ch.cbtId}" class="text-[11px] font-bold text-amber-700 hover:text-amber-900 shrink-0">Drill CBT &rarr;</button>
+                            <div class="flex items-center gap-2 shrink-0">
+                <button type="button" data-jan-pattern="${ch.cbtId}" data-jan-chname="${esc(ch.name)}" class="spring-btn px-2.5 py-1 rounded-lg bg-[#293F37] text-amber-200 border border-amber-400/40 text-[10px] font-bold">&#128202; 5-Yr Jan Patterns</button>
+                <button type="button" data-tr-launch-ch="${ch.cbtId}" class="text-[11px] font-bold text-amber-700 hover:text-amber-900">CBT &rarr;</button>
+              </div>
             </div>
           </div>
         `;
@@ -5296,6 +5462,11 @@
           if (chObj) openNtaCbtSimulator(chObj.id, chObj.name, chObj.subject, 'all', 10, 'hybrid', false);
         });
       });
+      grid.querySelectorAll('[data-jan-pattern]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (typeof openJanPatternModal === 'function') openJanPatternModal(btn.dataset.janPattern, btn.dataset.janChname);
+        });
+      });
     }
 
     function switchView(viewName) {
@@ -5306,7 +5477,8 @@
         topics: document.getElementById('viewTopics'),
         timeline: document.getElementById('viewTimeline'),
         analytics: document.getElementById('viewAnalytics'),
-        target: document.getElementById('viewTargetPlanner')
+        target: document.getElementById('viewTargetPlanner'),
+        tips: document.getElementById('viewChapterTips')
       };
       Object.keys(views).forEach(k => {
         if (!views[k]) return;
@@ -5584,32 +5756,55 @@
     }
 
     function renderAll() {
-      const v = (appState && appState.activeView) ? appState.activeView : 'mission';
-      renderTopStatusAndSelect();
-      if (v === 'mission') {
-        if (document.body.classList.contains('view-ladder25')) {
-          if (typeof renderDaily25Ladder === 'function') renderDaily25Ladder();
-        } else {
-          renderTodaysCommand();
-          if (typeof renderDailyPyqVault === 'function') renderDailyPyqVault();
-          if (typeof renderMobileEdtechHero === 'function') renderMobileEdtechHero();
+      const validViews = ['mission', 'chapters', 'topics', 'timeline', 'analytics', 'target', 'tips'];
+      const v = (appState && validViews.includes(appState.activeView)) ? appState.activeView : 'mission';
+      if (appState) appState.activeView = v;
+
+      // Always keep visible panel strictly in sync with appState.activeView (prevents blank/stale screen on reload)
+      const panelMap = {
+        mission: document.getElementById('viewMission'),
+        chapters: document.getElementById('viewChapters'),
+        topics: document.getElementById('viewTopics'),
+        timeline: document.getElementById('viewTimeline'),
+        analytics: document.getElementById('viewAnalytics'),
+        target: document.getElementById('viewTargetPlanner'),
+        tips: document.getElementById('viewChapterTips')
+      };
+      Object.keys(panelMap).forEach(k => {
+        if (!panelMap[k]) return;
+        panelMap[k].classList.toggle('view-hidden', k !== v);
+      });
+
+      try { renderTopStatusAndSelect(); } catch(e) { console.error(e); }
+      try {
+        if (v === 'mission') {
+          if (document.body.classList.contains('view-ladder25')) {
+            if (typeof renderDaily25Ladder === 'function') renderDaily25Ladder();
+          } else {
+            renderTodaysCommand();
+            if (typeof renderDailyPyqVault === 'function') renderDailyPyqVault();
+            if (typeof renderMobileEdtechHero === 'function') renderMobileEdtechHero();
+          }
+        } else if (v === 'chapters') {
+          renderChaptersHub();
+        } else if (v === 'topics') {
+          renderTopicPriorityView();
+        } else if (v === 'timeline') {
+          renderMasterTimeline();
+        } else if (v === 'target') {
+          if (typeof renderTargetPlanner === 'function') renderTargetPlanner();
+          if (typeof renderTrajectoryAndMistakes === 'function') renderTrajectoryAndMistakes();
+        } else if (v === 'tips') {
+          if (typeof renderChapterTipsView === 'function') renderChapterTipsView();
+        } else if (v === 'analytics') {
+          renderAnalyticsView();
         }
-      } else if (v === 'chapters') {
-        renderChaptersHub();
-      } else if (v === 'topics') {
-        renderTopicPriorityView();
-      } else if (v === 'timeline') {
-        renderMasterTimeline();
-      } else if (v === 'target') {
-        if (typeof renderTargetPlanner === 'function') renderTargetPlanner();
-        if (typeof renderTrajectoryAndMistakes === 'function') renderTrajectoryAndMistakes();
-      } else if (v === 'analytics') {
-        renderAnalyticsView();
-      }
-      // Keep desktop side panels updated only on desktop screens
-      if (window.innerWidth > 768 && v === 'mission') {
-        renderThermometer();
-        renderMistakeBookmarkModule();
+        if (window.innerWidth > 768 && v === 'mission') {
+          renderThermometer();
+          renderMistakeBookmarkModule();
+        }
+      } catch(e) {
+        console.error('renderAll error:', e);
       }
     }
 
@@ -6428,6 +6623,7 @@
       updateAutoSyncUI();
       syncRoadmapToLiveClock(false);
       setInterval(() => syncRoadmapToLiveClock(false), 1000);
+      appState.activeView = 'mission';
       updateTimerUI();
       renderAll();
     });
@@ -6673,17 +6869,23 @@
       if (badge) badge.textContent = `Day ${String(curDayObj.day).padStart(2, '0')} • ${curDayObj.dateStr}`;
 
       const todaySheets = DAILY_PYQ_VAULT.filter(s => {
-        if (curDayObj.day === 6) return false;
+        if (curDayObj.day === 6 || curDayObj.day === 10) return false;
         if (curDayObj.day === 7) return s.idx === 13;
         if (curDayObj.day === 9) return s.idx === 10 || s.idx === 14;
-        if (curDayObj.day === 11) return s.idx === 19 || (s.day === 11 && s.subject !== 'Physics');
-        if (curDayObj.day === 12) return s.idx === 21 || s.idx === 23 || (s.day === 12 && s.subject !== 'Physics');
-        if (curDayObj.day === 13) return s.idx === 12 || (s.day === 13 && s.subject !== 'Physics');
+        if (curDayObj.day === 11) return s.idx === 19;
+        if (curDayObj.day === 12) return s.idx === 21 || s.idx === 23;
+        if (curDayObj.day === 13) return s.idx === 21 || s.idx === 23 || s.idx === 12;
+        if (curDayObj.day === 14) return s.idx === 25;
+        if (curDayObj.day === 15) return s.day === 15 || s.idx === 22;
         if (curDayObj.day === 16) return s.idx === 7 || s.idx === 9;
+        if (curDayObj.day === 17) return s.day === 17 || s.idx === 18;
+        if (curDayObj.day === 18) return s.day === 18 || s.idx === 17;
+        if (curDayObj.day === 20) return s.day === 20 || s.idx === 24;
         if (curDayObj.day === 23) return s.idx === 8 || s.idx === 11;
         if (curDayObj.day === 29) return s.day === 29 || s.idx === 3;
         if (curDayObj.day === 43) return s.day === 43;
-        if (curDayObj.day === 44) return false;
+        if (curDayObj.day === 44) return s.idx === 26;
+        if (curDayObj.day === 45) return s.idx === 12;
         return s.day === curDayObj.day;
       });
       if (!todaySheets.length) {
@@ -8125,6 +8327,382 @@
           audio.play().then(() => { playBtn.textContent = '⏸ Pause MP3'; }).catch(() => {});
         };
       }
+    })();
+  </script>
+  <script>
+    // === 42-CHAPTER LOW-TIME BEST-UTILISATION TIPS ENGINE ===
+    const CHAPTER_TIPS_DB = {
+      phy_mech1: { must: "v-t / a-t / v-x graphs, projectile range/max-height ratios, FBD friction & pulley constraints.", skip: "Multi-wedge pseudo-force monsters & complex variable-mass derivations.", trap: "Forgetting static friction self-adjusts (f ≤ μN) instead of always equaling μN.", cap: "3h Rev" },
+      phy_wep: { must: "Work-Energy Theorem (W_all = ΔK), U(x) equilibrium points, vertical circle critical speeds, 1D elastic collisions.", skip: "Oblique 2D inelastic collision long algebra.", trap: "Using conservation of mechanical energy when non-conservative friction is present.", cap: "2.5h Rev" },
+      phy_modern: { must: "Photoelectric (Kmax = hν − φ), de Broglie λ ratios (p/α/e), Bohr radius/energy/Rydberg, nuclear binding energy & decay.", skip: "Davisson-Germer historical setup & long nuclear reactor theory.", trap: "Unit slip between eV and Joules; hc = 12400 eV·Å saves 2 minutes.", cap: "3.5h Rev" },
+      phy_current: { must: "Drift velocity, Kirchhoff loop/nodal shortcuts, cell combinations, meter bridge, galvanometer → ammeter/voltmeter, power.", skip: "Infinite ladder networks beyond 1 standard recurrence.", trap: "Mixing internal resistance r in series vs parallel cell combinations.", cap: "4h Manzil" },
+      phy_electro: { must: "Gauss flux symmetry, E(r)/V(r) hollow vs solid sphere graphs, dipole torque/PE, dielectric slab insertion (battery connected vs disconnected), RC steady state.", skip: "Cavity off-center complex integrals & multi-shell earthing beyond 2 shells.", trap: "Battery connected = V constant; disconnected = Q constant!", cap: "5h Manzil" },
+      phy_mag: { must: "Biot-Savart arc/wire B-field, Ampere B(r) graphs, solenoid/toroid, Lorentz circular/helical path, force between parallel wires, torque on loop.", skip: "Cyclotron lengthy theory & earth magnetism (deleted).", trap: "Right-hand rule sign for negative charge (electron reverses force direction!).", cap: "4h Manzil" },
+      phy_emi_ac: { must: "Faraday/Lenz direction, motional EMF (Blv & rotating rod ½BωL²), self/mutual inductance, LCR phasor/resonance/power factor, transformer.", skip: "Complex LC oscillation differential equations.", trap: "Using peak value instead of RMS value in P = V_rms I_rms cosφ.", cap: "4h Manzil" },
+      phy_optics: { must: "Mirror/Lens Maker formula, power of combination, prism minimum deviation, YDSE fringe width/shift/intensity, single-slit diffraction, Brewster angle.", skip: "Resolving power of telescope/microscope (check trimmed syllabus).", trap: "Cartesian sign convention for u, v, f—always mark incident ray as +x.", cap: "5h Manzil" },
+      phy_grav_fluid: { must: "g(h,d) variation, orbital & escape velocity, Kepler T² ∝ r³, Bernoulli efflux, Stokes terminal velocity, surface tension excess pressure.", skip: "Complex rotating fluid paraboloid derivations.", trap: "Height h comparable to R: never use 1 − 2h/R approximation when h ≥ R/10.", cap: "3.5h Rev" },
+      phy_thermo: { must: "v_rms/v_avg/v_mp ratios, gas mixtures (Cv_mix, γ_mix), Mean Free Path, First Law (ΔQ = ΔU + W), Adiabatic TV^(γ-1)=C, P-V cyclic work.", skip: "Long Carnot/Refrigerator derivations (keep only 3 insurance formulas).", trap: "Using °C instead of Kelvin in T ratios or Physics vs Chemistry work sign.", cap: "4h Manzil" },
+      phy_semi_units: { must: "Zener voltage regulator, forward/reverse diode circuits, NAND/NOR/XOR truth tables, Vernier & Screw Gauge zero error, % error propagation.", skip: "Transistor amplifier characteristics (deleted).", trap: "Adding instead of subtracting negative zero error on Vernier/Screw Gauge.", cap: "2.5h Rev" },
+      phy_rot: { must: "Standard Moment of Inertia table + Parallel & Perpendicular Axis Theorems, angular momentum conservation (I₁ω₁ = I₂ω₂), pure rolling a = g sinθ/(1+I/mR²).", skip: "Instantaneous axis of rotation & toppling + slipping combo monsters.", trap: "Taking torque about a non-CM accelerating point without pseudo-torque.", cap: "2.5h Rev" },
+      phy_solids: { must: "Young's modulus Y = FL/AΔL, elongation due to own weight (MgL/2AY), elastic energy density ½×stress×strain, thermal stress YαΔT.", skip: "Poisson ratio lengthy proofs.", trap: "Diameter halved → Area becomes 1/4 → elongation becomes 4×.", cap: "1.5h Rev" },
+      phy_waves_shm: { must: "SHM spring-block combinations, simple pendulum effective g, string wave speed √(T/μ), organ pipe harmonics, beats.", skip: "Complex wave-equation partial derivatives.", trap: "Closed organ pipe has ONLY odd harmonics (1:3:5), not all integers.", cap: "3h Rev" },
+      phy_emw: { must: "c = E₀/B₀, E×B direction = wave propagation, displacement current I_d = ε₀ dΦ/dt, radiation pressure (I/c vs 2I/c), EM spectrum wavelength order.", skip: "Maxwell curl equations.", trap: "Confusing absorbing (I/c) vs perfectly reflecting (2I/c) radiation pressure.", cap: "1.5h Rev" },
+      chem_coord: { must: "IUPAC naming, CFT splitting (octahedral/tetrahedral), strong vs weak field spectrochemical series, spin-only μ = √(n(n+2)) BM, geometrical/optical isomerism, EAN.", skip: "Jahn-Teller distortion deep theory.", trap: "Co³⁺ with H₂O/oxalate acts strong-field (low spin) in NCERT!", cap: "4h Manzil" },
+      chem_carbonyl: { must: "Aldol, Cross-Aldol, Cannizzaro, Haloform/Iodoform test, Tollens/Fehling/2,4-DNP tests, Clemmensen/Wolff-Kishner/DIBAL-H/LiAlH₄ selectivity, carboxylic acidity.", skip: "Rare obscure named reactions outside NCERT.", trap: "Aldehydes without α-H give Cannizzaro; CH₃CO- or CH₃CH(OH)- gives Iodoform.", cap: "4.5h Manzil" },
+      chem_bonding: { must: "VSEPR shapes & lone pairs, hybridization, MOT bond order/paramagnetism (B₂, C₂, N₂, O₂, O₂⁺, O₂⁻), dipole moment symmetry, Fajan's covalent character, H-bonding.", skip: "Quantum mechanical LCAO wavefunction integrals.", trap: "14-electron boundary in MOT: ≤14e⁻ uses π2p below σ2p; >14e⁻ flips!", cap: "4h Manzil" },
+      chem_dfblock: { must: "3d electronic configs (Cr, Cu exceptions), oxidation state stability, KMnO₄ & K₂Cr₂O₇ oxidations in acidic/neutral/basic medium, lanthanoid contraction & color/magnetism.", skip: "Metallurgy extraction steps (deleted).", trap: "KMnO₄ n-factor: Acidic = 5, Neutral/faintly alkaline = 3, Strongly alkaline = 1.", cap: "2.5h NCERT" },
+      chem_eq: { must: "Kp = Kc(RT)^Δng, Le Chatelier shifts, pH of weak acid/base, buffer Henderson equation, salt hydrolysis, Ksp & common-ion solubility.", skip: "Polyprotic acid 3rd dissociation exact cubic equations.", trap: "Ignoring water's 10⁻⁷ M H⁺ when acid concentration is 10⁻⁸ M (pH ≈ 6.98, NOT 8!).", cap: "3.5h Rev" },
+      chem_atomic: { must: "Bohr r_n, v_n, E_n, Rydberg hydrogen spectrum lines, photoelectric/de Broglie, quantum numbers (n, l, m, s) & radial (n−l−1) / angular (l) nodes.", skip: "Schrödinger radial wavefunction polynomial plots beyond 1s/2s/2p.", trap: "Total nodes = n − 1; radial nodes = n − l − 1 (don't swap them!).", cap: "2.5h Rev" },
+      chem_amines: { must: "Basicity order in gas vs aqueous phase (2°>1°>3° for methyl, 2°>3°>1° for ethyl), Gabriel phthalimide, Hoffmann bromamide, Carbylamine, Hinsberg, Diazonium coupling.", skip: "Detailed nitroalkane reductions outside NCERT.", trap: "Aniline does NOT undergo Friedel-Crafts reaction (forms salt with AlCl₃).", cap: "2.5h Rev" },
+      chem_kinetics: { must: "0th & 1st order integrated rate laws, half-life (t₁/₂), t_99.9% = 10 × t_50% shortcut, Arrhenius k = Ae^(-Ea/RT) log plot, pseudo-first-order.", skip: "3rd order kinetics derivations.", trap: "Using log₁₀ vs ln (missing 2.303 factor in Arrhenius slope −Ea/2.303R).", cap: "2.5h Rev" },
+      chem_solutions: { must: "Molarity/Molality/Mole fraction, Henry's law, Raoult's law (+/− azeotropes), Van 't Hoff factor i (dissociation/association), ΔTb, ΔTf, π = iCRT.", skip: "Complex ternary phase diagrams.", trap: "Forgetting Van 't Hoff factor i for electrolytes like K₂SO₄ (i=3) or dimerizing benzoic acid.", cap: "2.5h Rev" },
+      chem_thermo: { must: "IUPAC work w = −P_ext ΔV, ΔH = ΔU + Δn_g RT, Hess's law (Formation vs Bond Enthalpy sign!), Entropy ΔS, Spontaneity ΔG = ΔH − TΔS, ΔG° = −2.303RT logK.", skip: "Long calorimeter experimental details.", trap: "Bond Enthalpy = Reactants − Products (opposite of Formation Enthalpy!).", cap: "3.5h Rev" },
+      chem_biomol: { must: "Reducing vs non-reducing sugars (Sucrose = non-reducing!), glycosidic linkages (α/β), glucose reactions (HI, Br₂, HNO₃), essential amino acids, DNA/RNA bases, vitamins.", skip: "Drawing full Haworth stereochemistry from scratch.", trap: "Fructose reduces Tollens/Fehling despite being a ketose (enolization in base).", cap: "2h NCERT" },
+      chem_mole_redox: { must: "Limiting reagent, empirical formula, n-factor for disproportionation, equivalent concept, Nernst equation (E = E° − 0.059/n logQ), Kohlrausch Λm°, Faraday's laws.", skip: "Dry cell/fuel cell long paragraphs (just memorize anode/cathode).", trap: "Nernst at 298K uses 0.0591/n with log₁₀, NOT natural log ln.", cap: "4h Manzil" },
+      chem_goc_hc: { must: "I/R/M/H effects, aromaticity (4n+2), carbocation stability & rearrangements, acidic/basic strength, E/Z & R/S + meso/enantiomers, alkene Markovnikov/ozonolysis, EAS.", skip: "Obscure conformational energy barriers beyond ethane/butane/cyclohexane.", trap: "SIR effect (ortho-substituted benzoic acid is MORE acidic; ortho-aniline is LESS basic).", cap: "5h Manzil" },
+      chem_halo_alc: { must: "SN1 vs SN2 vs E1 vs E2 (solvent/substrate), Lucas/Victor Meyer test, Reimer-Tiemann, Kolbe, Williamson ether synthesis (3° halide gives alkene!), HI cleavage of ethers.", skip: "Polyhalogen industrial uses.", trap: "Anisole + HI ALWAYS gives Phenol + CH₃I (aryl-O bond has partial double bond character).", cap: "3.5h Rev" },
+      chem_pblock_salt: { must: "NCERT Group 13–18 anomalous trends, inert pair effect, oxoacids of P/S/Cl (P-H & S-S bonds), xenon fluorides shapes, Salt Analysis group reagents & chromyl/brown-ring tests.", skip: "Deleted industrial manufacturing plants (Contact/Haber process diagrams).", trap: "H₃PO₂ is monobasic (2 P-H bonds), H₃PO₃ is dibasic (1 P-H bond), H₃PO₄ is tribasic!", cap: "3h NCERT" },
+      math_vec3d: { must: "Dot/cross product, scalar triple product [a b c], projection, shortest distance between skew lines, foot of perpendicular & image of point in a line/plane.", skip: "Angle between planes (deleted in trimmed syllabus—focus heavily on 3D lines!).", trap: "Check if lines are parallel before applying skew-line formula (b₁×b₂ = 0 gives 0/0!).", cap: "4.5h Manzil" },
+      math_func_lim: { must: "Equivalence relation counting, domain/range/one-one/onto, Maclaurin series (sin, cos, tan, eˣ, ln(1+x)), 1^∞ shortcut, L'Hôpital + Newton-Leibniz, LHD/RHD corner points.", skip: "Abstract functional-equation olympiad proofs.", trap: "Never replace sin x → x inside sums/differences like (tan x − sin x)/x³!", cap: "4h Rev" },
+      math_conics: { must: "Standard equations, eccentricity relations, focal chord (t₁t₂ = −1), parametric tangent/normal equations, director circle, confocal ellipse-hyperbola orthogonality.", skip: "Chords of contact & complex pole-polar derivations.", trap: "Swap a and b carefully for vertical ellipse (x²/b² + y²/a² = 1, b < a).", cap: "5h Manzil" },
+      math_def_int: { must: "King's property ∫f(a+b−x), even/odd & periodic properties, Leibniz differentiation under integral, |x|/[x] splitting, standard AUC shortcuts (16ab/3, 8a²/3m³).", skip: "Long indefinite integration tricks (only learn standard forms used inside definite!).", trap: "Always check where curve crosses x-axis in AUC—area is always ∫|y|dx.", cap: "5h Manzil" },
+      math_prob_stat: { must: "Mean/Variance/SD shortcut (σ² = Σx²/n − x̄²), incorrect observation replacement, linear transformation (y = ax+b), Bayes theorem, Binomial distribution (np, npq).", skip: "Poisson & continuous PDF integrals.", trap: "Adding constant b to every data point changes Mean by +b, but Variance stays UNCHANGED!", cap: "2.5h Rev" },
+      math_matrices: { must: "Adjoint identities (|adj A| = |A|^(n-1), adj(adj A) = |A|^(n-2) A), Cayley-Hamilton power reduction, symmetric/skew-symmetric, Cramer's rule (Δ=0 consistency).", skip: "Elementary row operations for 4×4 inverse.", trap: "In Cramer's rule, Δ = Δx = Δy = Δz = 0 can still mean NO solution (parallel planes)—verify!", cap: "4h Manzil" },
+      math_seq_series: { must: "AP/GP nth term & sum, AGP multiply-by-r trick, AM ≥ GM ≥ HM for min/max, telescoping V_n method (split denominator into consecutive difference).", skip: "Obscure harmonic progression identities.", trap: "AM ≥ GM only applies to POSITIVE real numbers!", cap: "3h Rev" },
+      math_binomial: { must: "General term T_(r+1), term independent of x, middle/greatest term, remainder problems via (a±1)^n expansion, sum of binomial coeffs via x=1, −1, i, differentiation.", skip: "Multinomial complex 4-variable sums beyond simple coefficient finding.", trap: "Remainder must be non-negative (if expansion gives −3 mod 7, answer is 7 − 3 = 4).", cap: "2.5h Rev" },
+      math_diffeq: { must: "Variable separable, homogeneous (y = vx), Linear DE dy/dx + Py = Q with Integrating Factor e^(∫Pdx), Bernoulli & exact differential inspection d(xy), d(y/x).", skip: "Formation of DE (deleted) & orthogonal trajectory lengthy curves.", trap: "Always normalize coefficient of dy/dx to 1 before finding P(x) for Integrating Factor!", cap: "2.5h Rev" },
+      math_stline_circ: { must: "Slope/intercept/parametric line, distance from point & between parallel lines, image of point, circle center-radius, tangent length √S₁, orthogonal circles (2g₁g₂+2f₁f₂=c₁+c₂).", skip: "Pair of straight lines homogeneous 2nd-degree long problems.", trap: "Check if circle is real (g² + f² − c > 0) before solving tangent lengths.", cap: "3.5h Rev" },
+      math_quad_complex: { must: "Sum/product of roots, Newton's sum (S_n recurrence), location of roots (D, −b/2a, af(k)), modulus/argument, cube roots of unity (1+ω+ω²=0), Argand circle/perpendicular bisector.", skip: "Complex geometry rotation theorems beyond 90°/60°.", trap: "In Newton's sum, sign of every term flips with the equation's coefficients.", cap: "3.5h Rev" },
+      math_pnc_trig: { must: "Dictionary rank, gap/string method, identical distribution (stars & bars), derangement, ITF principal domain/range & telescoping tan⁻¹(a−b)/(1+ab), AOD monotonicity & local extrema.", skip: "Circular permutation complex necklace cases & Rolle's theorem proofs.", trap: "ITF: sin⁻¹(sin x) = x ONLY when x ∈ [−π/2, π/2]—fold x into range first!", cap: "3.5h Rev" }
+    };
+
+    let activeTipsSubj = 'ALL', activeTipsQuery = '';
+
+    function renderChapterTipsView() {
+      const grid = document.getElementById('chapterTipsGrid');
+      if (!grid || typeof CHAPTER_REGISTRY === 'undefined') return;
+      const q = activeTipsQuery.trim().toLowerCase();
+      const filtered = CHAPTER_REGISTRY.filter(ch => {
+        if (activeTipsSubj !== 'ALL' && ch.subject !== activeTipsSubj) return false;
+        if (!q) return true;
+        const tip = CHAPTER_TIPS_DB[ch.id] || {};
+        return (`${ch.name} ${ch.subject} ${tip.must || ''} ${tip.trap || ''}`).toLowerCase().includes(q);
+      });
+
+      grid.innerHTML = filtered.map(ch => {
+        const tip = CHAPTER_TIPS_DB[ch.id] || { must: "Focus on last 3 years PYQ patterns.", skip: "Skip low-yield derivations.", trap: "Double check units & signs.", cap: "3h Rev" };
+        const badgeCls = typeof getSubjectBadgeClass === 'function' ? getSubjectBadgeClass(ch.subject) : 'bg-slate-100 text-slate-800';
+        return `
+          <div class="bento-card p-4 flex flex-col justify-between gap-2.5">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="inline-flex items-center gap-1 pl-1 pr-2 py-0.5 rounded-lg text-[10px] font-mono-num font-bold uppercase ${badgeCls}">
+                    ${typeof getSubjectMemeImg === 'function' ? getSubjectMemeImg(ch.subject, 'w-4 h-4') : ''}
+                    <span>${ch.subject}</span>
+                  </span>
+                  ${typeof getStudyModeBadge === 'function' ? getStudyModeBadge(ch.id) : ''}
+                </div>
+                <span class="px-2 py-0.5 rounded-md bg-amber-100 border border-amber-300 text-amber-950 font-mono-num text-[10px] font-bold">⏱ ${tip.cap}</span>
+              </div>
+              <h4 class="font-display font-extrabold text-sm text-slate-900 leading-snug">${ch.name}</h4>
+              <div class="mt-2 space-y-1.5 text-[11px] leading-relaxed">
+                <div class="p-2 rounded-lg bg-emerald-50/80 border border-emerald-200/80 text-emerald-950"><strong class="text-emerald-800">✅ 80/20 Must-Do:</strong> ${tip.must}</div>
+                <div class="p-2 rounded-lg bg-slate-100/90 border border-slate-200 text-slate-700"><strong>⏭ Skip / Trim:</strong> ${tip.skip}</div>
+                <div class="p-2 rounded-lg bg-rose-50/80 border border-rose-200/80 text-rose-950"><strong class="text-rose-800">⚠️ #1 NTA Trap:</strong> ${tip.trap}</div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-slate-200/80 text-[10px] font-mono-num">
+              <span class="text-slate-600">Weight: <strong>+${ch.marks}M</strong> &bull; ${ch.pyqTarget} PYQs</span>
+              <button type="button" data-tip-cbt="${ch.id}" class="spring-btn px-2.5 py-1 rounded-lg bg-[#293F37] text-white font-bold text-[10px]">&#9889; Practice CBT</button>
+            </div>
+          </div>
+        `;
+      }).join('') || '<div class="col-span-full text-center text-xs text-slate-500 py-8">No matching chapter tips found.</div>';
+
+      grid.querySelectorAll('[data-tip-cbt]').forEach(btn => {
+        btn.onclick = () => {
+          const ch = CHAPTER_REGISTRY.find(c => c.id === btn.dataset.tipCbt);
+          if (ch && typeof openNtaCbtSimulator === 'function') openNtaCbtSimulator(ch.id, ch.name, ch.subject);
+        };
+      });
+    }
+
+    (function initChapterTipsEvents() {
+      const hdrBtn = document.getElementById('headerTipsBtn');
+      if (hdrBtn) hdrBtn.onclick = () => {
+        document.body.classList.remove('view-ladder25');
+        if (typeof switchView === 'function') switchView('tips');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      const inp = document.getElementById('tipsSearchInput');
+      if (inp) inp.oninput = (e) => { activeTipsQuery = e.target.value; renderChapterTipsView(); };
+      document.querySelectorAll('#tipsSubjFilterBar [data-tipsubj]').forEach(b => {
+        b.onclick = () => {
+          activeTipsSubj = b.dataset.tipsubj;
+          document.querySelectorAll('#tipsSubjFilterBar [data-tipsubj]').forEach(x => x.classList.toggle('active', x === b));
+          renderChapterTipsView();
+        };
+      });
+      const ALLOC = {
+        2: "2h Available → 35m Trigger-Formula Notes + 1h 15m Timed PYQs (15 Qs) + 10m Error Log.",
+        4: "4h Available → 1.5h Crisp Theory/Notes + 2.5h Timed PYQs (25 Qs + OMR Check).",
+        6: "6h Available → Slot 1 (3h: 1.2h Theory + 1.8h PYQs) + Slot 2 (2.5h Pure PYQ Sheet) + 30m Recall.",
+        8: "8h Available → 1 Manzil Half-Block (2.5h @ 1.6x + 2h PYQs) + 1 Light Rev Chapter (3h) + 30m Autopsy."
+      };
+      document.querySelectorAll('.time-opt-btn').forEach(b => {
+        b.onclick = () => {
+          document.querySelectorAll('.time-opt-btn').forEach(x => {
+            x.className = 'time-opt-btn px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-mono-num font-bold';
+          });
+          b.className = 'time-opt-btn px-2.5 py-1 rounded-lg bg-amber-400 text-slate-950 text-[11px] font-mono-num font-extrabold';
+          const out = document.getElementById('timeAllocatorOutput');
+          if (out) out.textContent = ALLOC[b.dataset.timeopt] || ALLOC[4];
+        };
+      });
+    })();
+  </script>
+  <script>
+    (function initSpecialAppEffects() {
+      // 1. Scroll Progress Laser
+      const laser = document.getElementById('headerScrollLaser');
+      if (laser) {
+        let scrollTick = false;
+        window.addEventListener('scroll', () => {
+          if (scrollTick) return;
+          scrollTick = true;
+          requestAnimationFrame(() => {
+            const docH = document.documentElement.scrollHeight - window.innerHeight;
+            const frac = docH > 0 ? Math.min(1, Math.max(0, window.scrollY / docH)) : 0;
+            laser.style.transform = `scaleX(${frac.toFixed(3)})`;
+            scrollTick = false;
+          });
+        }, { passive: true });
+      }
+
+      // 2. Finger-Tap Material Ripple on Buttons & Day Pills
+      document.addEventListener('pointerdown', (e) => {
+        const btn = e.target.closest('.spring-btn, .day-pill-chip, .ladder-pill-btn, .mob-nav-btn');
+        if (!btn) return;
+        const r = btn.getBoundingClientRect();
+        const sz = Math.max(r.width, r.height) * 0.75;
+        const wave = document.createElement('span');
+        wave.className = 'touch-ripple-wave';
+        wave.style.width = sz + 'px';
+        wave.style.height = sz + 'px';
+        wave.style.left = (e.clientX - r.left - sz / 2) + 'px';
+        wave.style.top = (e.clientY - r.top - sz / 2) + 'px';
+        btn.classList.add('touch-ripple-host');
+        btn.appendChild(wave);
+        setTimeout(() => wave.remove(), 500);
+      }, { passive: true });
+
+      // 3. Micro-Spark Radial Burst on Slot Checkbox Check
+      function spawnSparkBurst(x, y) {
+        const cols = ['#FDE047', '#F97316', '#4ADE80', '#5EEAD4'];
+        for (let i = 0; i < 8; i++) {
+          const sp = document.createElement('div');
+          sp.className = 'micro-spark';
+          sp.style.background = cols[i % cols.length];
+          sp.style.left = x + 'px';
+          sp.style.top = y + 'px';
+          document.body.appendChild(sp);
+          const ang = (i / 8) * Math.PI * 2 + Math.random() * 0.3;
+          const dist = 24 + Math.random() * 18;
+          const tx = Math.cos(ang) * dist;
+          const ty = Math.sin(ang) * dist;
+          sp.animate([
+            { transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
+            { transform: `translate(calc(-50% + ${tx.toFixed(1)}px), calc(-50% + ${ty.toFixed(1)}px)) scale(0.2)`, opacity: 0 }
+          ], { duration: 420, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' }).onfinish = () => sp.remove();
+        }
+      }
+      document.addEventListener('change', (e) => {
+        if (e.target.classList && e.target.classList.contains('tactile-check') && e.target.checked) {
+          const r = e.target.getBoundingClientRect();
+          spawnSparkBurst(r.left + r.width / 2, r.top + r.height / 2);
+        }
+      });
+
+      // 4. Interactive Reactor Tap Shockwave + Pulse
+      const reactor = document.getElementById('ascendIgnitionReactor');
+      if (reactor) {
+        reactor.style.cursor = 'pointer';
+        reactor.addEventListener('click', (e) => {
+          if (typeof triggerMobileHaptic === 'function') triggerMobileHaptic();
+          const r = reactor.getBoundingClientRect();
+          const ring = document.createElement('div');
+          ring.className = 'reactor-tap-ring';
+          ring.style.left = (r.width - 74) + 'px';
+          ring.style.top = (r.height * 0.5) + 'px';
+          reactor.appendChild(ring);
+          reactor.classList.remove('reactor-charge-hit');
+          void reactor.offsetWidth;
+          reactor.classList.add('reactor-charge-hit');
+          setTimeout(() => ring.remove(), 680);
+        });
+      }
+    })();
+  </script>
+  <!-- 5-YEAR JANUARY REPEATED PATTERNS MODAL (PIE CHART + 2024-26 PRIORITY) -->
+  <div id="janPatternModal" class="fixed inset-0 z-[99999] hidden items-center justify-center bg-black/60 p-3 sm:p-4">
+    <div class="w-full max-w-xl max-h-[90vh] rounded-2xl bg-[#F6F2EA] border border-slate-300 shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 py-3 bg-[#293F37] text-white flex items-center justify-between gap-2 shrink-0">
+        <div class="min-w-0">
+          <div class="text-[10px] font-mono-num font-bold uppercase tracking-wider text-amber-300">5-YR JAN PYQ PATTERNS &bull; 70% (2024–26) + 30% (2022–23)</div>
+          <h3 id="janPatTitle" class="font-display font-extrabold text-sm sm:text-base truncate">Chapter Repeated Patterns</h3>
+        </div>
+        <button type="button" id="closeJanPatBtn" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-rose-600 text-xs font-bold shrink-0">&times; Close</button>
+      </div>
+      <div id="janPatBody" class="p-4 overflow-y-auto space-y-3.5 flex-1"></div>
+      <div class="px-4 py-3 bg-[#EAE3D5] border-t border-slate-300/70 flex items-center justify-between gap-2 shrink-0">
+        <span class="text-[10px] font-mono-num font-bold text-[#5C584F]">Weighted by Jan Shift Recurrence</span>
+        <button type="button" id="janPatLaunch3YrBtn" class="spring-btn px-3.5 py-2 rounded-xl bg-[#C87447] hover:bg-orange-700 text-white text-xs font-extrabold shadow-md">&#127919; Launch 3-Yr PYQ Mock (2024–26)</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    // === 5-YEAR JANUARY PYQ REPEATED PATTERNS ANALYZER (PIE CHART + WEIGHTED 2024-26 vs 2022-23) ===
+    let activeJanPatChapId = null;
+
+    function buildPieSvg(slices) {
+      const total = slices.reduce((a, s) => a + s.val, 0) || 1;
+      const colors = ['#293F37', '#C87447', '#D97706', '#0F766E', '#57534E', '#B91C1C'];
+      let cum = 0;
+      const cx = 75, cy = 75, r = 64;
+      const paths = slices.map((s, idx) => {
+        const frac = s.val / total;
+        const startA = cum * 2 * Math.PI - Math.PI / 2;
+        cum += frac;
+        const endA = cum * 2 * Math.PI - Math.PI / 2;
+        const x1 = cx + r * Math.cos(startA), y1 = cy + r * Math.sin(startA);
+        const x2 = cx + r * Math.cos(endA), y2 = cy + r * Math.sin(endA);
+        const largeArc = frac > 0.5 ? 1 : 0;
+        const col = colors[idx % colors.length];
+        s._col = col;
+        s._pct = Math.round(frac * 100);
+        if (frac >= 0.999) {
+          return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${col}" stroke="#F6F2EA" stroke-width="2"/>`;
+        }
+        return `<path d="M ${cx} ${cy} L ${x1.toFixed(1)} ${y1.toFixed(1)} A ${r} ${r} 0 ${largeArc} 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${col}" stroke="#F6F2EA" stroke-width="2"/>`;
+      }).join('');
+      return `<svg viewBox="0 0 150 150" class="w-36 h-36 shrink-0 drop-shadow-sm">${paths}<circle cx="${cx}" cy="${cy}" r="26" fill="#F6F2EA"/><text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="9" font-weight="800" fill="#1F2421" font-family="JetBrains Mono">5-YR</text><text x="${cx}" y="${cy+10}" text-anchor="middle" font-size="8" font-weight="700" fill="#C87447" font-family="JetBrains Mono">JAN PYQ</text></svg>`;
+    }
+
+    function openJanPatternModal(cbtId, chName) {
+      const modal = document.getElementById('janPatternModal');
+      const titleEl = document.getElementById('janPatTitle');
+      const bodyEl = document.getElementById('janPatBody');
+      if (!modal || !bodyEl) return;
+
+      activeJanPatChapId = cbtId;
+      const bp = (typeof BLUEPRINT_54 !== 'undefined') ? (BLUEPRINT_54.find(x => x.cbtId === cbtId) || BLUEPRINT_54.find(x => x.name === chName)) : null;
+      const chObj = (typeof CHAPTER_REGISTRY !== 'undefined') ? CHAPTER_REGISTRY.find(c => c.id === cbtId) : null;
+      const tipObj = (typeof CHAPTER_TIPS_DB !== 'undefined') ? CHAPTER_TIPS_DB[cbtId] : null;
+      const finalName = (bp && bp.name) || (chObj && chObj.name) || chName || 'Chapter';
+      if (titleEl) titleEl.textContent = finalName;
+
+      // 1. Scan real DAILY_PYQ_VAULT for January PYQs matching this chapter's keywords (2024-26 weight 2.3x, 2022-23 weight 1.0x)
+      const kw = finalName.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length >= 4);
+      let recent3Count = 0, prior2Count = 0;
+      const topicBuckets = {};
+      if (typeof DAILY_PYQ_VAULT !== 'undefined') {
+        DAILY_PYQ_VAULT.forEach(sheet => {
+          const stxt = (sheet.title + ' ' + sheet.topics).toLowerCase();
+          if (!kw.some(k => stxt.includes(k))) return;
+          (sheet.questions || []).forEach(q => {
+            const sh = String(q.sh || '');
+            const isRecent = /2024|2025|2026/.test(sh);
+            const isPrior = /2022|2023/.test(sh);
+            if (!isRecent && !isPrior) return;
+            const isJan = /jan/i.test(sh);
+            const w = (isRecent ? 2.3 : 1.0) * (isJan ? 1.4 : 0.8);
+            if (isRecent) recent3Count++; else prior2Count++;
+            const tName = (q.top || 'Core Concept').trim();
+            topicBuckets[tName] = (topicBuckets[tName] || 0) + w;
+          });
+        });
+      }
+
+      // 2. Build top 5 weighted pattern slices (combine blueprint subtopics + real vault recurrence)
+      let slices = [];
+      if (bp && Array.isArray(bp.subtopics) && bp.subtopics.length) {
+        slices = bp.subtopics.slice(0, 5).map(st => ({
+          name: st.name,
+          val: Math.max(10, Number(st.freq) || 20),
+          diff: st.difficulty || 'Med',
+          prio: st.priority || 'HIGH'
+        }));
+      } else {
+        slices = Object.entries(topicBuckets)
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 5)
+          .map(([name, val]) => ({ name, val, diff: 'Med', prio: 'HIGH' }));
+      }
+      if (!slices.length) {
+        slices = [{ name: 'Core Conceptual & Formula PYQs', val: 65, diff: 'Med', prio: 'HIGH' }, { name: 'Numerical / Graph Traps', val: 35, diff: 'Hard', prio: 'MED' }];
+      }
+
+      const pieSvg = buildPieSvg(slices);
+      const rPct = (recent3Count + prior2Count) > 0 ? Math.round((recent3Count / (recent3Count + prior2Count)) * 100) : 70;
+      const pPct = 100 - rPct;
+
+      bodyEl.innerHTML = `
+        <!-- Pie Chart + Legend -->
+        <div class="p-3.5 rounded-2xl bg-white border border-slate-200 flex flex-col sm:flex-row items-center gap-4">
+          ${pieSvg}
+          <div class="flex-1 w-full space-y-1.5">
+            <div class="text-[10px] font-mono-num font-bold uppercase text-[#5C584F]">Top Repeated Jan Subtopic Share</div>
+            ${slices.map(s => `
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span class="flex items-center gap-1.5 min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-sm shrink-0" style="background:${s._col}"></span>
+                  <span class="font-semibold text-slate-800 truncate">${s.name}</span>
+                </span>
+                <span class="font-mono-num font-extrabold text-slate-900 shrink-0">${s._pct}%</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- 5-Yr Recency Weight Split (Last 3 Yrs 2024-26 vs Prior 2 Yrs 2022-23) -->
+        <div class="p-3 rounded-xl bg-white border border-slate-200">
+          <div class="flex items-center justify-between text-[10px] font-mono-num font-bold mb-1.5">
+            <span class="text-[#293F37]">2024–2026 Jan Priority (${rPct}%)</span>
+            <span class="text-[#C87447]">2022–2023 Baseline (${pPct}%)</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full overflow-hidden flex bg-slate-200">
+            <div style="width:${rPct}%;background:#293F37;"></div>
+            <div style="width:${pPct}%;background:#C87447;"></div>
+          </div>
+        </div>
+
+        <!-- Concise Repeated Pattern Playbook -->
+        <div class="p-3.5 rounded-xl bg-white border border-slate-200 space-y-2 text-xs">
+          <div class="text-[10px] font-mono-num font-extrabold uppercase text-[#293F37]">Repeated Exam Pattern &amp; Trap</div>
+          ${bp && bp.archetype ? `<div><strong class="text-slate-900">🔁 Most Repeated Question:</strong> <span class="text-slate-700">${bp.archetype}</span></div>` : ''}
+          ${tipObj ? `<div><strong class="text-emerald-800">✅ High-ROI Core:</strong> <span class="text-slate-700">${tipObj.must}</span></div>` : ''}
+          ${(bp && bp.trap) || (tipObj && tipObj.trap) ? `<div class="p-2 rounded-lg bg-rose-50 border border-rose-200 text-rose-950"><strong>⚠️ Repeated NTA Trap:</strong> ${(bp && bp.trap) || tipObj.trap}</div>` : ''}
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    (function initJanPatternEvents() {
+      const modal = document.getElementById('janPatternModal');
+      const closeBtn = document.getElementById('closeJanPatBtn');
+      const launchBtn = document.getElementById('janPatLaunch3YrBtn');
+      if (closeBtn && modal) closeBtn.onclick = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+      if (modal) modal.addEventListener('click', e => { if (e.target === modal) { modal.classList.add('hidden'); modal.classList.remove('flex'); } });
+      if (launchBtn) launchBtn.onclick = () => {
+        if (modal) { modal.classList.add('hidden'); modal.classList.remove('flex'); }
+        const ch = (typeof CHAPTER_REGISTRY !== 'undefined') ? CHAPTER_REGISTRY.find(c => c.id === activeJanPatChapId) : null;
+        if (ch && typeof openNtaCbtSimulator === 'function') {
+          openNtaCbtSimulator(ch.id, ch.name + ' • 3-Yr PYQ Mock (2024–26)', ch.subject, 'all', 15, 'pyq_only', false);
+        }
+      };
     })();
   </script>
 </body>
