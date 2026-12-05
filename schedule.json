@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05.1",
+  "version": "2026-12-05.3",
   "days": [
     {
       "d": 1,
@@ -293,29 +293,21 @@
     },
     {
       "d": 15,
-      "tag": "W2A • HL2 + GOC 1/3",
+      "tag": "W2A • Current 2/2 + GOC 1/3",
       "s1": [
         "Physics",
         "phy_current",
         "Current Electricity & Instruments (Slot 2/2)",
-        "Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • 25 PYQs.",
-        "Prime + Ghiso • 3.25h",
+        "Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • Sheet #27 (25 PYQs).",
+        "Prime + Ghiso • 4.0h",
         25
       ],
       "s2": [
-        "Maths",
-        "math_stline_circ",
-        "Straight Lines & Circles (Slot 2/2)",
-        "Tangents, normals, radical axis, orthogonality & common chords • 25 PYQs.",
-        "Prime + Ghiso • 2.75h",
-        25
-      ],
-      "s3": [
         "Chemistry",
         "chem_goc_hc",
         "GOC, Isomerism & Hydrocarbons (Slot 1/3 — GOC)",
         "Inductive, resonance, hyperconjugation, aromaticity, acidity/basicity • Sheet #20 (25 PYQs).",
-        "Manzil 1.5x • 2.5h",
+        "Manzil 1.5x • 4.0h",
         25
       ]
     },
@@ -930,83 +922,83 @@
     },
     {
       "d": 43,
-      "tag": "W3 • Consolidation",
+      "tag": "Jan 2 • EMW + NCERT Sweep",
       "s1": [
         "Physics",
         "phy_emw",
         "Electromagnetic Waves (Slot 1/1) + Graph Drill",
         "E/B field amplitude, displacement current, EM spectrum order • Sheet #71 (25 PYQs).",
-        "2-3h Rev • 3.5h",
-        25
-      ],
-      "s2": [
-        "Physics",
-        "phy_modern",
-        "Fix Weaknesses Queue Elimination",
-        "Clear top pending error-log items across HL1–HL4 before Jan 4 lock.",
-        "Repair • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 44,
-      "tag": "W3 • Catch-Up Lock",
-      "s1": [
-        "Maths",
-        "math_stline_circ",
-        "Straight Lines & Circles (Slot 1/2 — Catch-Up from Dec 4)",
-        "Family of lines, angle bisectors, centroid/orthocenter, circle equations • Sheet #26 (25 PYQs).",
-        "Catch-Up • 4.0h",
+        "2-3h Rev • 3.0h",
         25
       ],
       "s2": [
         "Chemistry",
         "chem_pblock_salt",
-        "Inorganic & Organic High-Yield NCERT Sweep",
-        "Final NCERT exception & named reaction lock.",
+        "p-Block, d/f-Block & Named Reactions NCERT Sweep",
+        "Oxidation states, KMnO4/K2Cr2O7, group 15–18 anomalies, Aldol/Cannizzaro/Sandmeyer.",
         "Rev • 4.0h",
         25
       ]
     },
     {
+      "d": 44,
+      "tag": "Jan 3 • Full Straight Lines & Circles",
+      "s1": [
+        "Maths",
+        "math_stline_circ",
+        "Straight Lines & Circles (Slot 1/2 — Catch-Up)",
+        "Family of lines, angle bisectors, centroid/orthocenter, circle equations • Sheet #26 (25 PYQs).",
+        "Catch-Up • 4.0h",
+        25
+      ],
+      "s2": [
+        "Maths",
+        "math_stline_circ",
+        "Straight Lines & Circles (Slot 2/2 — Catch-Up)",
+        "Tangents, normals, radical axis, orthogonality & common chords • Sheet #28 (25 PYQs).",
+        "Catch-Up • 4.0h",
+        25
+      ]
+    },
+    {
       "d": 45,
-      "tag": "Jan 4 • Catch-Up + Lock",
+      "tag": "Jan 4 • Solutions + Phy Lock",
       "s1": [
         "Chemistry",
         "chem_solutions",
-        "Solutions & Colligative Properties (Catch-Up from Dec 4)",
-        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf • Sheet #12 (25 PYQs).",
-        "Catch-Up • 3.5h",
+        "Solutions & Colligative Properties (Slot 1/1)",
+        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf, osmotic pressure • Sheet #12 (25 PYQs).",
+        "2-3h Rev • 3.5h",
         25
       ],
       "s2": [
         "Physics",
         "phy_rot",
-        "FINAL SELECTED CHAPTER LOCK (Weakest Selected Slot)",
-        "Finish any remaining selected-chapter PYQs before Jan 5 close.",
+        "Rotational (MI & Axes) + Optics Weak-Topic Lock",
+        "Parallel/perpendicular axis theorems, rolling acceleration, Lens Maker, YDSE fringe shift.",
         "Final Lock • 4.5h",
         25
       ]
     },
     {
       "d": 46,
-      "tag": "Jan 5 • SYLLABUS CLOSE",
+      "tag": "Jan 5 • SELECTED SYLLABUS CLOSE",
       "s1": [
+        "Maths",
+        "math_def_int",
+        "Calculus, Conics & Vectors/3D Final Lock",
+        "King's property, 16ab/3 AUC, shortest distance skew lines, focal chord & tangent shortcuts.",
+        "Final Lock • 4.0h",
+        25
+      ],
+      "s2": [
         "Physics",
         "phy_modern",
-        "SYLLABUS LOCK BENCHMARK (75Q Diagnostic)",
-        "All selected chapters closed today! 75Q timed benchmark + error triage.",
+        "SYLLABUS LOCK BENCHMARK (75Q NTA Diagnostic)",
+        "All selected chapters closed! Timed 3h benchmark + 3-Skill Error Autopsy.",
         "Benchmark • 3.5h",
         25,
         true
-      ],
-      "s2": [
-        "Maths",
-        "math_def_int",
-        "Selected-Syllabus Final Speed Sweep",
-        "Timed 25-PYQ mixed drill on weak selected chapters.",
-        "Final Lock • 4.0h",
-        25
       ]
     },
     {
@@ -1015,16 +1007,16 @@
       "s1": [
         "Physics",
         "phy_grav_fluid",
-        "Bonus Easy Formula Topics — Physics (Unselected Chapters)",
-        "Surface tension, excess pressure, terminal velocity, calorimetry, thermal expansion, Doppler/beats formulas.",
+        "Unselected Easy Formulas — Physics (Bonus +12M)",
+        "Surface tension & excess pressure, Stokes terminal velocity, Calorimetry/expansion, Doppler/beats, Elasticity.",
         "Formula-Only • 4.0h",
         25
       ],
       "s2": [
         "Maths",
         "math_pnc_trig",
-        "Bonus Easy Formula Topics — Chem & Maths (Unselected)",
-        "Trig equations/identities, basic heights/properties, Chem practical/qualitative formula traps.",
+        "Unselected Easy Formulas — Chem & Maths (Bonus +12M)",
+        "Trig equations/general solutions, Salt Analysis flame/ring/chromyl tests, POC Rf/Lassaigne/Kjeldahl.",
         "Formula-Only • 4.0h",
         25
       ]
