@@ -1352,7 +1352,7 @@
       border: 1px solid var(--border-hairline) !important;
       border-radius: 12px !important;
       font-weight: 700 !important;
-      transition: all 0.25s var(--ease-spring) !important;
+      transition: transform 0.22s var(--ease-spring), background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.22s ease !important;
     }
     .day-pill-chip.active {
       background: var(--ink-primary) !important;
@@ -1892,6 +1892,30 @@
     @keyframes slotRevealUp {
       from { opacity: 0; transform: translate3d(0, 10px, 0); }
       to   { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
+
+    /* === FINAL ZERO-LAG REFINEMENTS & MODAL SCROLL ISOLATION === */
+    #janPatternModal > div, #beatsModal > div, #funQuizModal > div, #vaultOmrModal > div, #vaultBrowserModal > div {
+      overscroll-behavior: contain;
+    }
+    #janPatBody, #omrQuestionsBody, #vaultBrowserList, #chapterTipsGrid, #topicPriorityCardsGrid {
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+    }
+    /* Crisp active state for headerTipsBtn */
+    #headerTipsBtn {
+      background: linear-gradient(180deg, #FDE68A 0%, #F59E0B 100%) !important;
+      border: 1px solid rgba(180, 83, 9, 0.45) !important;
+      border-radius: 999px !important;
+      color: #1F2421 !important;
+      box-shadow: 0 4px 10px -2px rgba(217, 119, 6, 0.35), inset 0 1px 0 rgba(255,255,255,0.6) !important;
+    }
+    /* Prevent accidental horizontal page wobble on mobile */
+    html, body {
+      overscroll-behavior-x: none;
+      max-width: 100vw;
+      overflow-x: clip;
     }
 
   </style>
@@ -3546,7 +3570,7 @@
         { d: 12, tag: 'W2A • HL2 (Electro 2)', s1: ['Physics', 'phy_electro', 'Electrostatics Full Manzil — Part 2 (Potential, Capacitors & RC)', 'Electric potential, electrostatic energy, dielectrics & RC circuits • Sheets #21 & #23.', 'Manzil 1.5x • 4.25h', 25], s2: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons Slot 2/3 (Moved → Dec 9)', 'Shifted to Day 19 (Wed, Dec 9) right before Hydrocarbons & Haloalkanes.', 'Moved → D19', 0] },
         { d: 13, tag: 'W2A • Electrostatics Finish', s1: ['Physics', 'phy_electro', 'Electrostatics & Capacitors — Final Finish & PYQs', 'Complete remaining Electrostatics + Capacitors/RC circuits & dielectrics • Sheets #21 & #23.', 'Finish • 4.5h', 25], s2: ['Chemistry', 'chem_solutions', 'Solutions & Colligative Properties (Moved → Dec 4)', 'Shifted to Day 14 (Fri, Dec 4) so you finish Electrostatics cleanly.', 'Moved → D14', 0] },
         { d: 14, tag: 'W2A • Current Elec Only', s1: ['Physics', 'phy_current', 'Current Electricity & Instruments (Slot 1/2)', 'Linked from Electro: Drift velocity, Kirchhoff, cell combinations • Sheet #25 (25 PYQs).', 'Prime + Ghiso • 4.25h', 25], s2: ['Maths', 'math_stline_circ', 'Straight Lines & Circles Slot 1/2 (Moved → Jan 3)', 'Shifted to Day 44 (Sun, Jan 3) so Dec 4 focuses purely on Current Electricity.', 'Moved → D44', 0], s3: ['Chemistry', 'chem_solutions', 'Solutions & Colligative (Moved → Jan 4)', 'Shifted to Day 45 (Mon, Jan 4) for clean physical chem lock.', 'Moved → D45', 0] },
-        { d: 15, tag: 'W2A • HL2 + GOC 1/3', s1: ['Physics', 'phy_current', 'Current Electricity & Instruments (Slot 2/2)', 'Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • 25 PYQs.', 'Prime + Ghiso • 3.25h', 25], s2: ['Maths', 'math_stline_circ', 'Straight Lines & Circles (Slot 2/2)', 'Tangents, normals, radical axis, orthogonality & common chords • 25 PYQs.', 'Prime + Ghiso • 2.75h', 25], s3: ['Chemistry', 'chem_goc_hc', 'GOC, Isomerism & Hydrocarbons (Slot 1/3 — GOC)', 'Inductive, resonance, hyperconjugation, aromaticity, acidity/basicity • Sheet #20 (25 PYQs).', 'Manzil 1.5x • 2.5h', 25] },
+        { d: 15, tag: 'W2A • Current 2/2 + GOC 1/3', s1: ['Physics', 'phy_current', 'Current Electricity & Instruments (Slot 2/2)', 'Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • Sheet #27 (25 PYQs).', 'Prime + Ghiso • 4.0h', 25], s2: ['Chemistry', 'chem_goc_hc', 'GOC + IUPAC Core Rules (Slot 1/3)', 'IUPAC (Priority/Prefix-Suffix, -en-yne locant, Cyclic vs Acyclic, Aromatic retained names, Allylic/Vinylic/Benzylic 1°/2°/3°) + GOC I/R/M/H, aromaticity • Sheet #20 (25 PYQs).', 'Manzil 1.5x • 4.0h', 25] },
         { d: 16, tag: 'Weekly Test 2 • Pre-L&CD', isMockDay: true, s1: ['Physics', 'phy_electro', 'WEEKLY CUMULATIVE TEST 2 (09:00–12:00)', '60 Questions on HL1 + HL2.', 'Test • 3.0h', 25, true], s2: ['Maths', 'math_func_lim', 'Functions — Domain, Range & Inverse (Pre-Continuity)', 'Before Day 17 Continuity & Diff: domain/range, one-one/onto, inverse • Sheet #07 (25 PYQs).', 'Catch-Up • 3.5h', 25], s3: ['Maths', 'math_quad_complex', 'Quadratic Equations (Catch-Up • Pre-Conics)', 'Common roots, location of roots, Newton sum • Sheet #09 (25 PYQs).', '2-3h Rev • 2.5h', 25] },
         { d: 17, tag: 'W2A • HL2 + Phy Thermo Lock', s1: ['Chemistry', 'chem_kinetics', 'Chemical Kinetics & Arrhenius (Slot 1/1)', '0th/1st order graphs, half-life ratios, Arrhenius Ea & parallel reactions • 25 PYQs.', '2-3h Rev • 3.0h', 25], s2: ['Maths', 'math_func_lim', 'Continuity & Differentiability (Slot 2/2 — L&CD)', 'LHD/RHD, non-differentiable corner points, functional equations • 25 PYQs.', '2-3h Rev • 2.75h', 25], s3: ['Physics', 'phy_thermo', 'Thermodynamics & KTG Slot 2/2 (Catch-Up from Nov 30)', 'Cyclic P-V graphs, gas mixtures, Mean Free Path, Second Law • Sheet #18 (25 PYQs).', 'Catch-Up • 2.25h', 25] },
         { d: 18, tag: 'W2A • HL2 + Pre-Electrochem', s1: ['Physics', 'phy_semi_units', 'Semiconductors, Logic Gates & Units/Errors (Slot 1/1)', 'Zener regulator, rectifier, NAND/NOR gates, Vernier/Screw gauge • 25 PYQs.', '2-3h Rev • 3.0h', 25], s2: ['Maths', 'math_vec3d', 'Vector Algebra (Slot 1/2)', 'Dot/cross product, projection, coplanarity & linear combinations • 25 PYQs.', 'Manzil 1.5x • 3.0h', 25], s3: ['Chemistry', 'chem_thermo', 'Chemical Thermodynamics Slot 2/2 (Catch-Up • Pre-Electrochem)', 'Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).', 'Catch-Up • 2.25h', 25] },
@@ -3578,8 +3602,8 @@
         { d: 40, tag: 'W3 • Sectionals', isMockDay: true, s1: ['Physics', 'phy_modern', 'PHYSICS SECTIONAL TEST (09:00–10:15)', '25 Questions (Timed 60m) + Error Autopsy. Target: 75+.', 'Sectional • 3.0h', 25, true], s2: ['Chemistry', 'chem_coord', 'CHEMISTRY SECTIONAL TEST (10:45–12:00)', '25 Questions (Timed 45m) + Error Autopsy. Target: 75+.', 'Sectional • 3.0h', 25, true] },
         { d: 41, tag: 'W3 • Sectionals', isMockDay: true, s1: ['Maths', 'math_vec3d', 'MATHS SECTIONAL TEST (09:00–10:30)', '25 Questions (Timed 75m) + 2.5h triage analysis. Target: 45+.', 'Sectional • 4.0h', 25, true], s2: ['Chemistry', 'chem_pblock_salt', 'Inorganic & Organic Rapid NCERT Audit', 'Color tables, named reagents, Coordination & p/d-block exceptions.', 'Zombie • 4.0h', 35, true] },
         { d: 42, tag: 'W3 • HL4 Lock', s1: ['Maths', 'math_pnc_trig', 'Application of Derivatives — AOD (Slot 2/2)', 'Monotonicity, local maxima/minima, tangents/normals, Rolle/LMVT • 30 PYQs.', 'Prime 1 + Ghiso • 5.0h', 30], s2: ['Physics', 'phy_rot', 'Rotational Motion — Standard MI & Axes (Slot 1/1)', 'Parallel/perpendicular axes, pure rolling incline speed, angular momentum • 25 PYQs.', 'Prime 2 + Zombie • 5.0h', 25] },
-        { d: 43, tag: 'W3 • Consolidation', s1: ['Physics', 'phy_emw', 'Electromagnetic Waves (Slot 1/1) + Graph Drill', 'E/B field amplitude, displacement current, EM spectrum order • Sheet #71 (25 PYQs).', '2-3h Rev • 3.5h', 25], s2: ['Physics', 'phy_modern', 'Fix Weaknesses Queue Elimination', 'Clear top pending error-log items across HL1–HL4 before Jan 4 lock.', 'Repair • 4.0h', 25] },
-        { d: 44, tag: 'Jan 3 • Catch-Up + NCERT', s1: ['Maths', 'math_stline_circ', 'Straight Lines & Circles (Slot 1/2 — Catch-Up)', 'Family of lines, angle bisectors, centroid/orthocenter, circle equations & tangents • Sheet #26 (25 PYQs).', 'Catch-Up • 4.0h', 25], s2: ['Chemistry', 'chem_pblock_salt', 'p-Block, d/f-Block & Named Reactions NCERT Sweep', 'Oxidation states, KMnO4/K2Cr2O7, group 15–18 anomalies, Aldol/Cannizzaro/Sandmeyer.', 'Rev • 4.0h', 25] },
+        { d: 43, tag: 'Jan 2 • EMW + NCERT Sweep', s1: ['Physics', 'phy_emw', 'Electromagnetic Waves (Slot 1/1) + Graph Drill', 'E/B field amplitude, displacement current, EM spectrum order • Sheet #71 (25 PYQs).', '2-3h Rev • 3.0h', 25], s2: ['Chemistry', 'chem_pblock_salt', 'p-Block, d/f-Block & Named Reactions NCERT Sweep', 'Oxidation states, KMnO4/K2Cr2O7, group 15–18 anomalies, Aldol/Cannizzaro/Sandmeyer.', 'Rev • 4.0h', 25] },
+        { d: 44, tag: 'Jan 3 • Full Straight Lines & Circles', s1: ['Maths', 'math_stline_circ', 'Straight Lines & Circles (Slot 1/2 — Catch-Up)', 'Family of lines, angle bisectors, centroid/orthocenter, circle equations • Sheet #26 (25 PYQs).', 'Catch-Up • 4.0h', 25], s2: ['Maths', 'math_stline_circ', 'Straight Lines & Circles (Slot 2/2 — Catch-Up)', 'Tangents, normals, radical axis, orthogonality & common chords • Sheet #28 (25 PYQs).', 'Catch-Up • 4.0h', 25] },
 
         // WINDOW 3 (MOCK PHASE A): WINTER BREAK FULL MOCKS 1–4 (JAN 04 – JAN 09 • 6 SCHOOL-FREE DAYS • 9:00–12:00 AM SHIFT)
         { d: 45, tag: 'Jan 4 • Solutions + Phy Lock', s1: ['Chemistry', 'chem_solutions', 'Solutions & Colligative Properties (Slot 1/1)', 'Raoult\'s law (+/- deviations), Henry\'s law, Van \'t Hoff i, ΔTb/ΔTf, osmotic pressure • Sheet #12 (25 PYQs).', '2-3h Rev • 3.5h', 25], s2: ['Physics', 'phy_rot', 'Rotational (MI & Axes) + Optics Weak-Topic Lock', 'Parallel/perpendicular axis theorems, rolling acceleration, Lens Maker, YDSE fringe shift.', 'Final Lock • 4.5h', 25] },
@@ -6622,7 +6646,7 @@
       
       updateAutoSyncUI();
       syncRoadmapToLiveClock(false);
-      setInterval(() => syncRoadmapToLiveClock(false), 1000);
+      setInterval(() => { if (!document.hidden && (window.innerWidth > 768 || appState.autoSyncDate)) syncRoadmapToLiveClock(false); }, window.innerWidth <= 768 ? 5000 : 1000);
       appState.activeView = 'mission';
       updateTimerUI();
       renderAll();
@@ -6876,7 +6900,7 @@
         if (curDayObj.day === 12) return s.idx === 21 || s.idx === 23;
         if (curDayObj.day === 13) return s.idx === 21 || s.idx === 23 || s.idx === 12;
         if (curDayObj.day === 14) return s.idx === 25;
-        if (curDayObj.day === 15) return s.day === 15 || s.idx === 22;
+        if (curDayObj.day === 15) return s.idx === 27 || s.idx === 20;
         if (curDayObj.day === 16) return s.idx === 7 || s.idx === 9;
         if (curDayObj.day === 17) return s.day === 17 || s.idx === 18;
         if (curDayObj.day === 18) return s.day === 18 || s.idx === 17;
@@ -6884,7 +6908,7 @@
         if (curDayObj.day === 23) return s.idx === 8 || s.idx === 11;
         if (curDayObj.day === 29) return s.day === 29 || s.idx === 3;
         if (curDayObj.day === 43) return s.day === 43;
-        if (curDayObj.day === 44) return s.idx === 26;
+        if (curDayObj.day === 44) return s.idx === 26 || s.idx === 28;
         if (curDayObj.day === 45) return s.idx === 12;
         return s.day === curDayObj.day;
       });
@@ -7225,7 +7249,7 @@
         });
       });
 
-      window.addEventListener('click', () => setTimeout(syncMobileNav, 30));
+      document.addEventListener('click', (e) => { if (e.target.closest('#mobileBottomNav, [data-view], #headerTipsBtn')) setTimeout(syncMobileNav, 25); });
       setTimeout(syncMobileNav, 120);
 
       // === ULTRA-CRISP 4K HiDPI MOTION GRAPHICS ENGINE (Silky Ribbons + Luminous Prisms) ===
@@ -7459,10 +7483,21 @@
         if (subEl) subEl.textContent = `${cachedPct}% Charged • ${60 - curDay} Roadmap Days Left`;
       }
 
-      let t = 0;
-      function draw() {
+      let reactorVisible = true;
+      if (window.IntersectionObserver && c.parentElement) {
+        new IntersectionObserver((entries) => {
+          reactorVisible = Boolean(entries[0] && entries[0].isIntersecting);
+        }, { threshold: 0.05 }).observe(c.parentElement);
+      }
+
+      let t = 0, lastDrawTs = 0;
+      function draw(now) {
         requestAnimationFrame(draw);
-        if (document.hidden) return;
+        if (document.hidden || !reactorVisible) return;
+        if (typeof appState !== 'undefined' && appState.activeView !== 'mission') return;
+        if (document.body.classList.contains('cbt-open') || document.body.classList.contains('view-ladder25')) return;
+        if (now - lastDrawTs < 28) return; // Smooth ~35fps, zero thermal throttle
+        lastDrawTs = now;
         if (!syncSize()) return;
         t += 0.035;
         try { syncReactorDomIfNeeded(); } catch(e) {}
@@ -8258,7 +8293,9 @@
 
       const heroTitle = document.getElementById('heroRingTitle');
       if (heroTitle) {
+        let isRolling = false;
         new MutationObserver(() => {
+          if (isRolling) return;
           const m = heroTitle.textContent.match(/^(\d+)\s*\/\s*50 PYQs Today\s*(.*)$/);
           if (!m) return;
           const next = Number(m[1]), tail = m[2] || '';
@@ -8266,7 +8303,17 @@
             const prev = lastPyqVal;
             lastPyqVal = next;
             if (Math.abs(next - prev) > 0 && Math.abs(next - prev) <= 100) {
-              animateRollText(heroTitle, prev, next, v => `${v} / 50 PYQs Today ${tail}`.trim());
+              isRolling = true;
+              const t0 = performance.now(), dur = 360;
+              function stepRoll(now) {
+                const p = Math.min(1, (now - t0) / dur);
+                const ep = 1 - Math.pow(1 - p, 3);
+                const cur = Math.round(prev + (next - prev) * ep);
+                heroTitle.textContent = `${cur} / 50 PYQs Today ${tail}`.trim();
+                if (p < 1) requestAnimationFrame(stepRoll);
+                else isRolling = false;
+              }
+              requestAnimationFrame(stepRoll);
             }
           }
         }).observe(heroTitle, { childList: true, characterData: true, subtree: true });
@@ -8286,7 +8333,7 @@
         pill.style.transform = `translate3d(${(br.left - nr.left + 2).toFixed(1)}px, 0, 0)`;
       }
       window.addEventListener('resize', updateDockMorphPill, { passive: true });
-      window.addEventListener('click', () => setTimeout(updateDockMorphPill, 40));
+      document.addEventListener('click', (e) => { if (e.target.closest('#mobileBottomNav, [data-view], #headerTipsBtn')) setTimeout(updateDockMorphPill, 35); });
       setTimeout(updateDockMorphPill, 200);
     })();
   </script>
@@ -8359,7 +8406,7 @@
       chem_thermo: { must: "IUPAC work w = −P_ext ΔV, ΔH = ΔU + Δn_g RT, Hess's law (Formation vs Bond Enthalpy sign!), Entropy ΔS, Spontaneity ΔG = ΔH − TΔS, ΔG° = −2.303RT logK.", skip: "Long calorimeter experimental details.", trap: "Bond Enthalpy = Reactants − Products (opposite of Formation Enthalpy!).", cap: "3.5h Rev" },
       chem_biomol: { must: "Reducing vs non-reducing sugars (Sucrose = non-reducing!), glycosidic linkages (α/β), glucose reactions (HI, Br₂, HNO₃), essential amino acids, DNA/RNA bases, vitamins.", skip: "Drawing full Haworth stereochemistry from scratch.", trap: "Fructose reduces Tollens/Fehling despite being a ketose (enolization in base).", cap: "2h NCERT" },
       chem_mole_redox: { must: "Limiting reagent, empirical formula, n-factor for disproportionation, equivalent concept, Nernst equation (E = E° − 0.059/n logQ), Kohlrausch Λm°, Faraday's laws.", skip: "Dry cell/fuel cell long paragraphs (just memorize anode/cathode).", trap: "Nernst at 298K uses 0.0591/n with log₁₀, NOT natural log ln.", cap: "4h Manzil" },
-      chem_goc_hc: { must: "I/R/M/H effects, aromaticity (4n+2), carbocation stability & rearrangements, acidic/basic strength, E/Z & R/S + meso/enantiomers, alkene Markovnikov/ozonolysis, EAS.", skip: "Obscure conformational energy barriers beyond ethane/butane/cyclohexane.", trap: "SIR effect (ortho-substituted benzoic acid is MORE acidic; ortho-aniline is LESS basic).", cap: "5h Manzil" },
+      chem_goc_hc: { must: "IUPAC Core (1. FG Priority & hydroxy-/oxo-/amino-/cyano- prefixes, 2. -en-yne lowest locant & -enal/-enone, 3. Cyclic vs Acyclic & ring numbering, 4. Aniline/Phenol/Benzaldehyde/Benzoic/Toluene retained names, 5. Allylic/Vinylic/Benzylic & 1°/2°/3° terms) + GOC I/R/M/H, aromaticity (4n+2), carbocation stability, E/Z & R/S, Markovnikov/ozonolysis, EAS.", skip: "Obscure conformational energy barriers beyond ethane/butane/cyclohexane.", trap: "SIR effect (ortho-substituted benzoic acid is MORE acidic; ortho-aniline is LESS basic).", cap: "5h Manzil" },
       chem_halo_alc: { must: "SN1 vs SN2 vs E1 vs E2 (solvent/substrate), Lucas/Victor Meyer test, Reimer-Tiemann, Kolbe, Williamson ether synthesis (3° halide gives alkene!), HI cleavage of ethers.", skip: "Polyhalogen industrial uses.", trap: "Anisole + HI ALWAYS gives Phenol + CH₃I (aryl-O bond has partial double bond character).", cap: "3.5h Rev" },
       chem_pblock_salt: { must: "NCERT Group 13–18 anomalous trends, inert pair effect, oxoacids of P/S/Cl (P-H & S-S bonds), xenon fluorides shapes, Salt Analysis group reagents & chromyl/brown-ring tests.", skip: "Deleted industrial manufacturing plants (Contact/Haber process diagrams).", trap: "H₃PO₂ is monobasic (2 P-H bonds), H₃PO₃ is dibasic (1 P-H bond), H₃PO₄ is tribasic!", cap: "3h NCERT" },
       math_vec3d: { must: "Dot/cross product, scalar triple product [a b c], projection, shortest distance between skew lines, foot of perpendicular & image of point in a line/plane.", skip: "Angle between planes (deleted in trimmed syllabus—focus heavily on 3D lines!).", trap: "Check if lines are parallel before applying skew-line formula (b₁×b₂ = 0 gives 0/0!).", cap: "4.5h Manzil" },
