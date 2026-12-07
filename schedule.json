@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-07.1",
+  "version": "2026-12-07.2",
   "days": [
     {
       "d": 1,
@@ -270,24 +270,16 @@
         "Physics",
         "phy_current",
         "Current Electricity & Instruments (Slot 1/2)",
-        "Linked from Electro: Drift velocity, Kirchhoff, cell combinations • Sheet #25 (25 PYQs).",
+        "Drift velocity, Kirchhoff, cell combinations • Sheet #25 (25 PYQs).",
         "Prime + Ghiso • 4.25h",
         25
       ],
       "s2": [
         "Maths",
         "math_stline_circ",
-        "Straight Lines & Circles Slot 1/2 (Moved → Jan 3)",
-        "Shifted to Day 44 (Sun, Jan 3) so Dec 4 focuses purely on Current Electricity.",
-        "Moved → D44",
-        0
-      ],
-      "s3": [
-        "Chemistry",
-        "chem_solutions",
-        "Solutions & Colligative (Moved → Jan 4)",
-        "Shifted to Day 45 (Mon, Jan 4) for clean physical chem lock.",
-        "Moved → D45",
+        "Straight Lines & Circles (Moved → Dec 18–19)",
+        "Shifted cleanly so Dec 4 focuses on Current Electricity.",
+        "Moved → D28",
         0
       ]
     },
@@ -313,7 +305,7 @@
     },
     {
       "d": 16,
-      "tag": "Weekly Test 2 (Fxn → D31)",
+      "tag": "Weekly Test 2 (2-Slot)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -327,29 +319,22 @@
       "s2": [
         "Maths",
         "math_func_lim",
-        "Functions Slot 2/2 (Moved → Dec 21 Break)",
-        "Shifted to Day 31 (Winter Break) right before Definite Integration • Sheet #07.",
-        "Moved → D31",
-        0
-      ],
-      "s3": [
-        "Maths",
-        "math_quad_complex",
-        "Quadratic Equations (Catch-Up • Pre-Conics)",
-        "Common roots, location of roots, Newton sum • Sheet #09 (25 PYQs).",
-        "2-3h Rev • 2.5h",
-        25
+        "Deep Error Autopsy & Formula Lock (3.0h)",
+        "Functions & Quadratic shifted cleanly to keep max 2 slots/day.",
+        "Autopsy • 3.0h",
+        25,
+        true
       ]
     },
     {
       "d": 17,
-      "tag": "W2A • HL2 + Phy Thermo Lock",
+      "tag": "W2A • HL2 (2-Slot)",
       "s1": [
         "Chemistry",
         "chem_kinetics",
         "Chemical Kinetics & Arrhenius (Slot 1/1)",
         "0th/1st order graphs, half-life ratios, Arrhenius Ea & parallel reactions • 25 PYQs.",
-        "2-3h Rev • 3.0h",
+        "2-3h Rev • 3.5h",
         25
       ],
       "s2": [
@@ -357,15 +342,7 @@
         "math_func_lim",
         "Continuity & Differentiability (Slot 2/2 — L&CD)",
         "LHD/RHD, non-differentiable corner points, functional equations • 25 PYQs.",
-        "2-3h Rev • 2.75h",
-        25
-      ],
-      "s3": [
-        "Physics",
-        "phy_thermo",
-        "Thermodynamics & KTG Slot 2/2 (Catch-Up from Nov 30)",
-        "Cyclic P-V graphs, gas mixtures, Mean Free Path, Second Law • Sheet #18 (25 PYQs).",
-        "Catch-Up • 2.25h",
+        "2-3h Rev • 3.5h",
         25
       ]
     },
@@ -377,91 +354,67 @@
         "phy_semi_units",
         "Semiconductors, Logic Gates & Units/Errors (Slot 1/1)",
         "Zener regulator, rectifier, NAND/NOR gates, Vernier/Screw gauge • 25 PYQs.",
-        "2-3h Rev • 3.0h",
+        "2-3h Rev • 3.5h",
         25
       ],
       "s2": [
-        "Maths",
-        "math_vec3d",
-        "Vector Algebra (Slot 1/2)",
-        "Dot/cross product, projection, coplanarity & linear combinations • 25 PYQs.",
-        "Manzil 1.5x • 3.0h",
-        25
-      ],
-      "s3": [
         "Chemistry",
         "chem_thermo",
-        "Chemical Thermodynamics Slot 2/2 (Catch-Up • Pre-Electrochem)",
+        "Chemical Thermodynamics Slot 2/2 (Pre-Electrochem)",
         "Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).",
-        "Catch-Up • 2.25h",
+        "Catch-Up • 3.5h",
         25
       ]
     },
     {
       "d": 19,
-      "tag": "W2A • HL2 + GOC (Only) Slot 2",
+      "tag": "W2A • Vec 1/2 + GOC 2",
       "s1": [
-        "Chemistry",
-        "chem_mole_redox",
-        "Mole Concept & Redox (Slot 1/2)",
-        "Stoichiometry, limiting reagent, n-factor, equivalent concept • 25 PYQs.",
-        "2-3h Rev • 2.75h",
+        "Maths",
+        "math_vec3d",
+        "Vector Algebra (Slot 1/2)",
+        "Dot/cross product, projection, coplanarity & linear combinations • 25 PYQs.",
+        "Manzil 1.5x • 4.0h",
         25
       ],
       "s2": [
-        "Maths",
-        "math_vec3d",
-        "3D Geometry (Slot 2/2)",
-        "Shortest distance skew lines, foot of perpendicular & image • 25 PYQs.",
-        "Manzil 1.5x • 3.0h",
-        25
-      ],
-      "s3": [
         "Chemistry",
         "chem_goc_hc",
         "GOC (Only — Slot 2: Stability, Acidity & Basicity)",
         "Resonance, hyperconjugation, aromaticity, carbocation rearrangements, SIR/SIP • Sheet #20 (25 PYQs).",
-        "Manzil 1.5x • 2.5h",
+        "Manzil 1.5x • 4.0h",
         25
       ]
     },
     {
       "d": 20,
-      "tag": "W2A • HL2 Lock + Pre-Haloalkanes",
+      "tag": "W2A • 3D + Isomerism/HC",
       "s1": [
-        "Chemistry",
-        "chem_mole_redox",
-        "Electrochemistry (Slot 2/2)",
-        "Nernst equation, Kohlrausch Λm vs √C graph, Faraday laws • 25 PYQs.",
-        "Manzil 1.5x • 3.0h",
+        "Maths",
+        "math_vec3d",
+        "3D Geometry (Slot 2/2)",
+        "Shortest distance skew lines, foot of perpendicular & image • 25 PYQs.",
+        "Manzil 1.5x • 4.0h",
         25
       ],
       "s2": [
-        "Maths",
-        "math_prob_stat",
-        "Statistics (Slot 1/2 — Mean, Variance & SD)",
-        "Incorrect observation correction, combined mean/variance • 25 PYQs.",
-        "2-3h Rev • 2.0h",
-        25
-      ],
-      "s3": [
         "Chemistry",
         "chem_goc_hc",
-        "Isomerism & Hydrocarbons Rapid Lock (Pre-Haloalkanes)",
-        "Before Day 21 Haloalkanes: E/Z, R/S, meso, Markovnikov, ozonolysis, EAS • Sheets #22 & #24.",
-        "2-3h Rev • 3.25h",
+        "Isomerism & Hydrocarbons Lock (Pre-Haloalkanes)",
+        "Before Haloalkanes: E/Z, R/S, meso, Markovnikov, ozonolysis, EAS • Sheets #22 & #24.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 21,
-      "tag": "W2B • HL3 + Current Elec 2/2",
+      "tag": "W2B • CurElec 2/2 + Haloalkanes 1/2",
       "s1": [
         "Physics",
-        "phy_grav_fluid",
-        "Gravitation & Fluid Mechanics (Slot 1/2 — Gravitation)",
-        "g(h,d) graph, orbital/escape velocity, Kepler laws • 25 PYQs.",
-        "2-3h Rev • 2.75h",
+        "phy_current",
+        "Current Electricity & Instruments (Slot 2/2 — Pre-Magnetism)",
+        "Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • Sheet #27 (25 PYQs).",
+        "Prime + Ghiso • 4.0h",
         25
       ],
       "s2": [
@@ -469,35 +422,27 @@
         "chem_halo_alc",
         "Haloalkanes, Alcohols, Phenols & Ethers (Slot 1/2)",
         "SN1/SN2/E1/E2, Lucas/Victor Meyer, Reimer-Tiemann • 25 PYQs.",
-        "2-3h Rev • 3.0h",
-        25
-      ],
-      "s3": [
-        "Physics",
-        "phy_current",
-        "Current Electricity & Instruments (Slot 2/2 — Pre-Magnetism)",
-        "Before Day 24 Magnetism: Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • Sheet #27 (25 PYQs).",
-        "Catch-Up • 2.5h",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 22,
-      "tag": "W2B • HL3 (School)",
+      "tag": "W2B • Gravitation + Haloalkanes 2/2",
       "s1": [
         "Physics",
         "phy_grav_fluid",
-        "Gravitation & Fluid Mechanics (Slot 2/2)",
-        "Bernoulli efflux, terminal velocity v-t, surface tension • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Gravitation & Fluid Mechanics (Slot 1/2 — Gravitation)",
+        "g(h,d) graph, orbital/escape velocity, Kepler laws • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ],
       "s2": [
         "Chemistry",
         "chem_halo_alc",
         "Haloalkanes, Alcohols, Phenols & Ethers (Slot 2/2)",
-        "Reimer-Tiemann, Kolbe, Williamson synthesis, HI ether cleavage • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "Williamson ether synthesis, HI cleavage, Kolbe, esterification • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
@@ -518,144 +463,128 @@
         "Chemistry",
         "chem_bonding",
         "Chemical Bonding & MOT (Slot 2/2 — Pre-Coordination)",
-        "Before Day 25 Coordination: VSEPR, MOT bond order, dipole moment, Fajan rules • Sheet #08 (25 PYQs).",
-        "Catch-Up • 3.5h",
-        25
-      ],
-      "s3": [
-        "Maths",
-        "math_quad_complex",
-        "Complex Numbers (Slot 2/2 Catch-Up)",
-        "Modulus/argument, De Moivre, cube roots of unity, Argand locus • Sheet #11 (25 PYQs).",
-        "2-3h Rev • 2.5h",
+        "VSEPR, MOT bond order, dipole moment, Fajan rules • Sheet #08 (25 PYQs).",
+        "Catch-Up • 4.0h",
         25
       ]
     },
     {
       "d": 24,
-      "tag": "W2B • HL3 (School)",
+      "tag": "W2B • Magnetism 1/2 + Mole/Redox",
       "s1": [
         "Physics",
         "phy_mag",
         "Moving Charges & Magnetism (Slot 1/2)",
-        "Biot-Savart, Ampere B(r) graph, solenoid, moving charge circular/helical paths • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Biot-Savart, Ampere B(r) graph, solenoid, moving charge helical path • 25 PYQs.",
+        "Manzil 1.5x • 4.0h",
         25
       ],
       "s2": [
-        "Maths",
-        "math_prob_stat",
-        "Probability & Distributions (Slot 2/2)",
-        "Conditional probability, Bayes theorem, binomial & random variable mean/variance • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "Chemistry",
+        "chem_mole_redox",
+        "Mole Concept & Redox (Slot 1/2 — Pre-Electrochem)",
+        "Stoichiometry, limiting reagent, n-factor, equivalent concept • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 25,
-      "tag": "W2B • HL3 (School)",
+      "tag": "W2B • Magnetism 2/2 + Electrochem",
       "s1": [
         "Physics",
         "phy_mag",
         "Magnetism & Matter + Torque/Galvanometer (Slot 2/2)",
-        "Force on wire, magnetic dipole torque, dia/para/ferromagnetism • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Force on wire, magnetic dipole torque, moving coil galvanometer • 25 PYQs.",
+        "Manzil 1.5x • 4.0h",
         25
       ],
       "s2": [
         "Chemistry",
-        "chem_coord",
-        "Coordination Compounds (Slot 1/2)",
-        "IUPAC naming, VBT hybridization, CFT splitting & CFSE • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "chem_mole_redox",
+        "Electrochemistry (Slot 2/2)",
+        "Nernst equation, Kohlrausch Λm vs √C graph, Faraday laws • 25 PYQs.",
+        "Manzil 1.5x • 4.0h",
         25
       ]
     },
     {
       "d": 26,
-      "tag": "W2B • HL3 (School)",
+      "tag": "W2B • Coord 1/2 + Chem Eq",
       "s1": [
-        "Maths",
-        "math_conics",
-        "Conic Sections (Slot 1/2 — Parabola & Ellipse)",
-        "Focal chord, tangents, eccentricity, latus rectum • 30 PYQs.",
-        "Prime + Ghiso • 4.25h",
-        30
+        "Chemistry",
+        "chem_coord",
+        "Coordination Compounds (Slot 1/2)",
+        "IUPAC, CFT splitting, spectrochemical series, spin-only μ • 25 PYQs.",
+        "Manzil 1.5x • 4.0h",
+        25
       ],
       "s2": [
         "Chemistry",
         "chem_eq",
         "Chemical Equilibrium (Slot 1/2)",
-        "Kp/Kc, degree of dissociation α, Le Chatelier, conc-time graph • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "Kp = Kc(RT)^Δng, Le Chatelier shifts, degree of dissociation α • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 27,
-      "tag": "W2B • HL3 (School)",
+      "tag": "W2B • Coord 2/2 + Ionic Eq",
       "s1": [
-        "Maths",
-        "math_conics",
-        "Conic Sections (Slot 2/2 — Hyperbola)",
-        "Conjugate hyperbola, asymptotes, confocal ellipse-hyperbola • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Chemistry",
+        "chem_coord",
+        "Coordination Compounds — Isomerism & Organometallics (Slot 2/2)",
+        "Geometrical/optical isomerism, EAN, metal carbonyls • 25 PYQs.",
+        "Manzil 1.5x • 4.0h",
         25
       ],
       "s2": [
         "Chemistry",
         "chem_eq",
         "Ionic Equilibrium (Slot 2/2)",
-        "Buffer pH, titration curve, salt hydrolysis, Ksp common-ion • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "pH, buffer Henderson equation, salt hydrolysis, Ksp & common-ion • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 28,
-      "tag": "W2B • HL3 (School)",
+      "tag": "W2B • StLines 1/2 + Fluids",
       "s1": [
         "Maths",
-        "math_matrices",
-        "Matrices & Properties (Slot 1/2)",
-        "Adjoint |adj(adj A)|, inverse, Cayley-Hamilton, symmetric/skew-symmetric • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "math_stline_circ",
+        "Straight Lines & Circles (Slot 1/2 — Pre-Conics)",
+        "Family of lines, angle bisectors, centroid/orthocenter, circle equations • Sheet #26 (25 PYQs).",
+        "2-3h Rev • 4.0h",
         25
       ],
       "s2": [
-        "Chemistry",
-        "chem_coord",
-        "Coordination Compounds — Isomerism & Organometallics (Slot 2/2)",
-        "Cis-trans/optical isomerism, spin-only μ, metal carbonyls & synergic bonding • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "Physics",
+        "phy_grav_fluid",
+        "Gravitation & Fluid Mechanics (Slot 2/2 — Fluids)",
+        "Bernoulli efflux, terminal velocity, surface tension & capillarity • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 29,
-      "tag": "W2B • HL3 Lock + Pre-Modern",
+      "tag": "W2B • StLines 2/2 + Atomic 2/2",
       "s1": [
         "Maths",
-        "math_matrices",
-        "Determinants & System of Equations (Slot 2/2)",
-        "Cramer rule consistency, homogeneous/non-homogeneous • 25 PYQs.",
-        "Prime + Ghiso • 4.0h",
+        "math_stline_circ",
+        "Straight Lines & Circles (Slot 2/2 — Pre-Conics)",
+        "Tangents, normals, radical axis, orthogonality & common chords • Sheet #28 (25 PYQs).",
+        "2-3h Rev • 4.0h",
         25
       ],
       "s2": [
-        "Physics",
-        "phy_solids",
-        "Mechanical Properties of Solids (Slot 1/1)",
-        "Stress-strain, Young modulus, elastic energy • 20 PYQs.",
-        "2-3h Rev • 2.0h",
-        20
-      ],
-      "s3": [
         "Chemistry",
         "chem_atomic",
         "Atomic Structure (Slot 2/2 — Pre-Modern Physics)",
-        "Before Day 33 Modern Physics: quantum numbers, radial/angular nodes, Bohr/de Broglie • Sheet #03 (25 PYQs).",
-        "Catch-Up • 2.5h",
+        "Quantum numbers, radial/angular nodes, Bohr/de Broglie • Sheet #03 (25 PYQs).",
+        "Catch-Up • 4.0h",
         25
       ]
     },
@@ -681,13 +610,13 @@
     },
     {
       "d": 31,
-      "tag": "W3 • Break + Functions 2/2 (Pre-Calculus)",
+      "tag": "W3 • Break (Optics 2 + Carbonyl 2)",
       "s1": [
         "Physics",
         "phy_optics",
         "Ray & Wave Optics (Slot 2/2 — Wave Optics)",
         "YDSE intensity/fringe shift, single-slit diffraction, polarization • 25 PYQs.",
-        "Manzil 1.5x • 3.5h",
+        "Manzil 1.5x • 5.0h",
         25
       ],
       "s2": [
@@ -695,96 +624,88 @@
         "chem_carbonyl",
         "Aldehydes, Ketones & Carboxylic Acids (Slot 2/2)",
         "Aldol, Cannizzaro, Haloform, DIBAL-H, Tollens/Fehling • 25 PYQs.",
-        "Manzil 1.5x • 3.5h",
-        25
-      ],
-      "s3": [
-        "Maths",
-        "math_func_lim",
-        "Functions — Domain, Range & Inverse (Slot 2/2 — Pre-Calculus)",
-        "Before Day 32 Definite Integration: domain/range, one-one/onto, composite & inverse • Sheet #07 (25 PYQs).",
-        "Catch-Up • 3.0h",
+        "Manzil 1.5x • 5.0h",
         25
       ]
     },
     {
       "d": 32,
-      "tag": "W3 • HL4 (Break)",
+      "tag": "W3 • Fxn 2/2 + Amines",
       "s1": [
         "Maths",
-        "math_def_int",
-        "Definite Integration (Slot 1/2)",
-        "King's property, Leibniz rule, greatest integer [x], Wallis/reduction • 30 PYQs.",
-        "Prime 1 + Ghiso • 5.0h",
-        30
+        "math_func_lim",
+        "Functions — Domain, Range & Inverse (Slot 2/2 — Pre-Calculus)",
+        "Domain/range, one-one/onto, composite & inverse functions • Sheet #07 (25 PYQs).",
+        "2-3h Rev • 4.5h",
+        25
       ],
       "s2": [
         "Chemistry",
         "chem_amines",
         "Amines & Diazonium Salts (Slot 1/1)",
-        "Basicity (231/213), Hoffmann, Gabriel, Hinsberg, Azo coupling • 30 PYQs.",
-        "Prime 2 + Zombie • 5.0h",
-        30
+        "Basicity order, Gabriel phthalimide, Hoffmann bromamide, Hinsberg, azo coupling • 25 PYQs.",
+        "2-3h Rev • 4.5h",
+        25
       ]
     },
     {
       "d": 33,
-      "tag": "W3 • HL4 (Break)",
+      "tag": "W3 • Def Int 1/2 + Modern 1/2",
       "s1": [
         "Maths",
         "math_def_int",
-        "Area Under Curves — AUC (Slot 2/2)",
-        "Parabola-parabola (16ab/3) & parabola-line (8a²/3m³) area graphs • 30 PYQs.",
-        "Prime 1 + Ghiso • 5.0h",
-        30
+        "Definite Integration (Slot 1/2)",
+        "King's property, Leibniz rule, |x| & [x] splitting • 25 PYQs.",
+        "Manzil 1.5x • 5.0h",
+        25
       ],
       "s2": [
         "Physics",
         "phy_modern",
         "Modern Physics (Slot 1/2 — Dual Nature)",
-        "Photoelectric V₀-ν graph, de Broglie λ-p hyperbola • 35 PYQs.",
-        "Prime 2 + Zombie • 5.0h",
-        35
+        "Photoelectric effect, de Broglie wavelength ratios, radiation pressure • 25 PYQs.",
+        "2-3h Rev • 4.5h",
+        25
       ]
     },
     {
       "d": 34,
-      "tag": "W3 • HL4 (Break)",
+      "tag": "W3 • AUC 2/2 + Modern 2/2",
       "s1": [
         "Maths",
-        "math_diffeq",
-        "Differential Equations (Slot 1/1)",
-        "Linear DE (Integrating Factor), separable, homogeneous, Bernoulli • 30 PYQs.",
-        "Prime 1 + Ghiso • 5.0h",
-        30
+        "math_def_int",
+        "Area Under Curves — AUC (Slot 2/2)",
+        "Parabola-parabola (16ab/3) & parabola-line (8a²/3m³) shortcuts • 25 PYQs.",
+        "Manzil 1.5x • 5.0h",
+        25
       ],
       "s2": [
         "Physics",
         "phy_modern",
         "Modern Physics (Slot 2/2 — Atoms & Nuclei)",
-        "Bohr spectral ratios, nuclear radius, binding energy, half-life • 35 PYQs.",
-        "Prime 2 + Zombie • 5.0h",
-        35
+        "Bohr model transitions, binding energy, α/β decay & half-life • 25 PYQs.",
+        "2-3h Rev • 4.5h",
+        25
       ]
     },
     {
       "d": 35,
-      "tag": "W3 • HL4 (Break)",
+      "tag": "W3 • EMI & AC + Diff Eq",
       "s1": [
         "Physics",
         "phy_emi_ac",
-        "EMI & Alternating Current (Slot 1/1 — Full Break Block)",
-        "Faraday/Lenz, motional EMF, self/mutual inductance, LCR resonance & power factor • 35 PYQs.",
-        "Prime 1 + Ghiso • 5.0h",
-        35
+        "EMI & Alternating Current (Slot 1/1)",
+        "Faraday/Lenz, motional EMF, LCR resonance & power factor • 25 PYQs.",
+        "Manzil 1.5x • 5.0h",
+        25
       ],
       "s2": [
-        "Chemistry",
-        "chem_pblock_salt",
-        "p-Block NCERT & Salt Analysis (Slot 1/1)",
-        "Group 13–18 trends, oxoacids, brown ring, chromyl chloride, DMG • 35 PYQs.",
-        "Prime 2 + Zombie • 5.0h",
-        35
+        "Maths",
+        "math_diffeq",
+        "Differential Equations (Slot 1/1)",
+        "Linear DE (Integrating Factor), homogeneous & separable • 25 PYQs.",
+        "2-3h Rev • 4.5h",
+        25
       ]
     },
     {
@@ -809,25 +730,24 @@
     },
     {
       "d": 37,
-      "tag": "Weekly Test 4",
+      "tag": "Weekly Test 4 + Phy Thermo 2/2",
       "isMockDay": true,
       "s1": [
         "Physics",
         "phy_modern",
         "WEEKLY CUMULATIVE TEST 4 (09:00–12:00)",
-        "Full HL3 + HL4 Focus (Optics, Modern, Organic, Calculus). Target ≥160.",
+        "Full HL3 + HL4 Focus (Optics, Modern, EMI, Organic).",
         "Test • 3.0h",
-        35,
+        25,
         true
       ],
       "s2": [
-        "Chemistry",
-        "chem_carbonyl",
-        "Deep Error Autopsy & Sunday Buffer (3.0h)",
-        "Classify errors & lock NCERT Inorganic tables.",
-        "Analysis • 3.0h",
-        30,
-        true
+        "Physics",
+        "phy_thermo",
+        "Thermodynamics & KTG Slot 2/2 (Catch-Up)",
+        "Cyclic P-V graphs, gas mixtures, Mean Free Path, Second Law • Sheet #18 (25 PYQs).",
+        "Catch-Up • 3.5h",
+        25
       ]
     },
     {
@@ -938,93 +858,133 @@
     },
     {
       "d": 43,
-      "tag": "Jan 2 • EMW + NCERT Sweep",
+      "tag": "Jan 2 • Conics 1/2 + p-Block",
       "s1": [
-        "Physics",
-        "phy_emw",
-        "Electromagnetic Waves (Slot 1/1) + Graph Drill",
-        "E/B field amplitude, displacement current, EM spectrum order • Sheet #71 (25 PYQs).",
-        "2-3h Rev • 3.0h",
+        "Maths",
+        "math_conics",
+        "Conic Sections (Slot 1/2 — Parabola & Ellipse)",
+        "Focal chord, tangents, eccentricity, director circle • 25 PYQs.",
+        "Manzil 1.5x • 5.0h",
         25
       ],
       "s2": [
         "Chemistry",
         "chem_pblock_salt",
-        "p-Block, d/f-Block & Named Reactions NCERT Sweep",
-        "Oxidation states, KMnO4/K2Cr2O7, group 15–18 anomalies, Aldol/Cannizzaro/Sandmeyer.",
-        "Rev • 4.0h",
+        "p-Block NCERT & Salt Analysis (Slot 1/1)",
+        "Group 13–18 anomalous trends, oxoacids, Salt Analysis group reagents • 25 PYQs.",
+        "2-3h NCERT • 4.5h",
         25
       ]
     },
     {
       "d": 44,
-      "tag": "Jan 3 • Full Straight Lines & Circles",
+      "tag": "Jan 3 • Conics 2/2 + EMW/Solids",
       "s1": [
         "Maths",
-        "math_stline_circ",
-        "Straight Lines & Circles (Slot 1/2 — Catch-Up)",
-        "Family of lines, angle bisectors, centroid/orthocenter, circle equations • Sheet #26 (25 PYQs).",
-        "Catch-Up • 4.0h",
+        "math_conics",
+        "Conic Sections (Slot 2/2 — Hyperbola)",
+        "Conjugate hyperbola, asymptotes, confocal ellipse-hyperbola • 25 PYQs.",
+        "Manzil 1.5x • 5.0h",
         25
       ],
       "s2": [
-        "Maths",
-        "math_stline_circ",
-        "Straight Lines & Circles (Slot 2/2 — Catch-Up)",
-        "Tangents, normals, radical axis, orthogonality & common chords • Sheet #28 (25 PYQs).",
-        "Catch-Up • 4.0h",
+        "Physics",
+        "phy_emw",
+        "Electromagnetic Waves + Solids (2-in-1 Sprint)",
+        "EMW c=E0/B0, displacement current + Young modulus Y=FL/AΔL • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 45,
-      "tag": "Jan 4 • Solutions + Phy Lock",
+      "tag": "Jan 4 • Matrices 1/2 + Solutions",
       "s1": [
-        "Chemistry",
-        "chem_solutions",
-        "Solutions & Colligative Properties (Slot 1/1)",
-        "Raoult's law (+/- deviations), Henry's law, Van 't Hoff i, ΔTb/ΔTf, osmotic pressure • Sheet #12 (25 PYQs).",
-        "2-3h Rev • 3.5h",
+        "Maths",
+        "math_matrices",
+        "Matrices & Properties (Slot 1/2)",
+        "Adjoint |adj(adj A)|, inverse, Cayley-Hamilton • 25 PYQs.",
+        "Manzil 1.5x • 4.5h",
         25
       ],
       "s2": [
-        "Physics",
-        "phy_rot",
-        "Rotational (MI & Axes) + Optics Weak-Topic Lock",
-        "Parallel/perpendicular axis theorems, rolling acceleration, Lens Maker, YDSE fringe shift.",
-        "Final Lock • 4.5h",
+        "Chemistry",
+        "chem_solutions",
+        "Solutions & Colligative Properties (Slot 1/1)",
+        "Raoult's law, Henry's law, Van 't Hoff i, ΔTb/ΔTf, osmotic pressure • Sheet #12 (25 PYQs).",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 46,
-      "tag": "Jan 5 • SELECTED SYLLABUS CLOSE",
+      "tag": "Jan 5 • Determinants 2/2 + Stat/Prob",
       "s1": [
         "Maths",
-        "math_def_int",
-        "Calculus, Conics & Vectors/3D Final Lock",
-        "King's property, 16ab/3 AUC, shortest distance skew lines, focal chord & tangent shortcuts.",
-        "Final Lock • 4.0h",
+        "math_matrices",
+        "Determinants & System of Equations (Slot 2/2)",
+        "Cramer rule consistency (unique/infinite/no solution) • 25 PYQs.",
+        "Manzil 1.5x • 4.5h",
+        25
+      ],
+      "s2": [
+        "Maths",
+        "math_prob_stat",
+        "Statistics & Probability Distributions (Combined Lock)",
+        "Mean/variance shortcuts, Bayes theorem, Binomial (np, npq) • 25 PYQs.",
+        "2-3h Rev • 4.5h",
+        25
+      ]
+    },
+    {
+      "d": 47,
+      "tag": "Jan 6 • Quadratic + Complex",
+      "s1": [
+        "Maths",
+        "math_quad_complex",
+        "Quadratic Equations (Slot 1/2)",
+        "Common roots, location of roots, Newton sum, parabola sign • Sheet #09 (25 PYQs).",
+        "2-3h Rev • 4.0h",
+        25
+      ],
+      "s2": [
+        "Maths",
+        "math_quad_complex",
+        "Complex Numbers (Slot 2/2)",
+        "Modulus/argument, De Moivre, cube roots of unity, Argand locus • Sheet #11 (25 PYQs).",
+        "2-3h Rev • 4.0h",
+        25
+      ]
+    },
+    {
+      "d": 48,
+      "tag": "Jan 7 • SELECTED SYLLABUS CLOSE",
+      "s1": [
+        "Physics",
+        "phy_rot",
+        "FINAL SELECTED CHAPTER LOCK (Weak-Topic Repair)",
+        "Clear remaining weak selected-chapter PYQs across HL1–HL4.",
+        "Final Lock • 4.5h",
         25
       ],
       "s2": [
         "Physics",
         "phy_modern",
         "SYLLABUS LOCK BENCHMARK (75Q NTA Diagnostic)",
-        "All selected chapters closed! Timed 3h benchmark + 3-Skill Error Autopsy.",
+        "All selected chapters closed today! 75Q timed benchmark + 3-Skill Autopsy.",
         "Benchmark • 3.5h",
         25,
         true
       ]
     },
     {
-      "d": 47,
-      "tag": "Jan 6 • FORMULA-ONLY BONUS",
+      "d": 49,
+      "tag": "Jan 8 • FORMULA-ONLY BONUS",
       "s1": [
         "Physics",
         "phy_grav_fluid",
         "Unselected Easy Formulas — Physics (Bonus +12M)",
-        "Surface tension & excess pressure, Stokes terminal velocity, Calorimetry/expansion, Doppler/beats, Elasticity.",
+        "Surface tension, Stokes law, Calorimetry/expansion, Doppler/beats, Elasticity.",
         "Formula-Only • 4.0h",
         25
       ],
@@ -1032,14 +992,14 @@
         "Maths",
         "math_pnc_trig",
         "Unselected Easy Formulas — Chem & Maths (Bonus +12M)",
-        "Trig equations/general solutions, Salt Analysis flame/ring/chromyl tests, POC Rf/Lassaigne/Kjeldahl.",
+        "Trig equations, Salt Analysis flame/ring tests, POC Rf/Lassaigne/Kjeldahl.",
         "Formula-Only • 4.0h",
         25
       ]
     },
     {
-      "d": 48,
-      "tag": "Full Mock 1 (Jan 7)",
+      "d": 50,
+      "tag": "Full Mock 1 (Jan 9)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -1061,8 +1021,8 @@
       ]
     },
     {
-      "d": 49,
-      "tag": "Full Mock 2 (Jan 8)",
+      "d": 51,
+      "tag": "Full Mock 2 (Jan 10)",
       "isMockDay": true,
       "s1": [
         "Chemistry",
@@ -1084,8 +1044,8 @@
       ]
     },
     {
-      "d": 50,
-      "tag": "Full Mock 3 (Jan 9)",
+      "d": 52,
+      "tag": "Full Mock 3 (Jan 11)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -1107,8 +1067,8 @@
       ]
     },
     {
-      "d": 51,
-      "tag": "Full Mock 4 (Jan 10)",
+      "d": 53,
+      "tag": "Full Mock 4 (Jan 12)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -1130,8 +1090,8 @@
       ]
     },
     {
-      "d": 52,
-      "tag": "Full Mock 5 (Jan 11)",
+      "d": 54,
+      "tag": "Full Mock 5 (Jan 13)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -1145,54 +1105,10 @@
       "s2": [
         "Chemistry",
         "chem_coord",
-        "Zombie NCERT Scan: Coordination & d/f-Block",
-        "Quick error-log patch + NCERT tables.",
+        "Mock 5 Repair + Zombie NCERT Scan",
+        "Quick error-log patch + Coordination/d-f-Block tables.",
         "Repair • 3.0h",
         25
-      ]
-    },
-    {
-      "d": 53,
-      "tag": "W4 • Final Lock",
-      "s1": [
-        "Maths",
-        "math_vec3d",
-        "TIER-1 MATHS SPEED LOCK (3.5h)",
-        "Vectors/3D, Matrices, Statistics, Sequences — 25 timed PYQs.",
-        "Prime • 3.5h",
-        25,
-        true
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_mole_redox",
-        "Physical Chem Integer Precision Drill",
-        "20 Section-B numericals (Nernst, Kinetics, Solutions, Thermo).",
-        "Ghiso + Zombie • 4.0h",
-        20,
-        true
-      ]
-    },
-    {
-      "d": 54,
-      "tag": "W4 • Final Lock",
-      "s1": [
-        "Physics",
-        "phy_thermo",
-        "PHYSICS FORMULA & GRAPH MASTER SCAN",
-        "Review all 11 Physics concept graphs & high-yield formulas.",
-        "Prime • 3.5h",
-        20,
-        true
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_carbonyl",
-        "Organic Named Reactions & Tests Recall",
-        "Aldol, Cannizzaro, Reimer-Tiemann, Tollens, Iodoform, Hinsberg.",
-        "Ghiso + Zombie • 4.0h",
-        20,
-        true
       ]
     },
     {
