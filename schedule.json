@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06.1",
+  "version": "2026-12-07.1",
   "days": [
     {
       "d": 1,
@@ -293,27 +293,27 @@
     },
     {
       "d": 15,
-      "tag": "W2A • Current 2/2 + GOC 1/3",
+      "tag": "W2A • GOC 1/2 (CurElec → D21)",
       "s1": [
         "Physics",
         "phy_current",
-        "Current Electricity & Instruments (Slot 2/2)",
-        "Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • Sheet #27 (25 PYQs).",
-        "Prime + Ghiso • 4.0h",
-        25
+        "Current Electricity Slot 2/2 (Moved → Dec 11)",
+        "Shifted to Day 21 (Fri, Dec 11) right before Magnetism • Sheet #27.",
+        "Moved → D21",
+        0
       ],
       "s2": [
         "Chemistry",
         "chem_goc_hc",
-        "GOC + IUPAC Core Rules (Slot 1/3)",
-        "IUPAC (Priority/Prefix-Suffix, -en-yne locant, Cyclic vs Acyclic, Aromatic retained names, Allylic/Vinylic/Benzylic 1°/2°/3°) + GOC I/R/M/H, aromaticity • Sheet #20 (25 PYQs).",
+        "GOC + IUPAC Core Rules (Slot 1/2)",
+        "IUPAC Core Rules + GOC I/R/M/H basics • Sheet #20 (Part 1).",
         "Manzil 1.5x • 4.0h",
         25
       ]
     },
     {
       "d": 16,
-      "tag": "Weekly Test 2 • Pre-L&CD",
+      "tag": "Weekly Test 2 (Fxn → D31)",
       "isMockDay": true,
       "s1": [
         "Physics",
@@ -327,10 +327,10 @@
       "s2": [
         "Maths",
         "math_func_lim",
-        "Functions — Domain, Range & Inverse (Pre-Continuity)",
-        "Before Day 17 Continuity & Diff: domain/range, one-one/onto, inverse • Sheet #07 (25 PYQs).",
-        "Catch-Up • 3.5h",
-        25
+        "Functions Slot 2/2 (Moved → Dec 21 Break)",
+        "Shifted to Day 31 (Winter Break) right before Definite Integration • Sheet #07.",
+        "Moved → D31",
+        0
       ],
       "s3": [
         "Maths",
@@ -399,28 +399,28 @@
     },
     {
       "d": 19,
-      "tag": "W2A • HL2 + GOC 2/3",
+      "tag": "W2A • HL2 + GOC (Only) Slot 2",
       "s1": [
         "Chemistry",
         "chem_mole_redox",
         "Mole Concept & Redox (Slot 1/2)",
-        "Stoichiometry, limiting reagent, n-factor, disproportionation • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "Stoichiometry, limiting reagent, n-factor, equivalent concept • 25 PYQs.",
+        "2-3h Rev • 2.75h",
         25
       ],
       "s2": [
         "Maths",
         "math_vec3d",
         "3D Geometry (Slot 2/2)",
-        "Shortest distance between skew lines, mirror image & foot of perp • 30 PYQs.",
-        "Ghiso + Zombie • 4.0h",
-        30
+        "Shortest distance skew lines, foot of perpendicular & image • 25 PYQs.",
+        "Manzil 1.5x • 3.0h",
+        25
       ],
       "s3": [
         "Chemistry",
         "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons (Slot 2/3 — Isomerism)",
-        "Geometrical (E/Z), optical (R/S, meso, enantiomers), conformations • Sheet #22 (25 PYQs).",
+        "GOC (Only — Slot 2: Stability, Acidity & Basicity)",
+        "Resonance, hyperconjugation, aromaticity, carbocation rearrangements, SIR/SIP • Sheet #20 (25 PYQs).",
         "Manzil 1.5x • 2.5h",
         25
       ]
@@ -433,43 +433,51 @@
         "chem_mole_redox",
         "Electrochemistry (Slot 2/2)",
         "Nernst equation, Kohlrausch Λm vs √C graph, Faraday laws • 25 PYQs.",
-        "Manzil 1.5x • 3.25h",
+        "Manzil 1.5x • 3.0h",
         25
       ],
       "s2": [
         "Maths",
         "math_prob_stat",
         "Statistics (Slot 1/2 — Mean, Variance & SD)",
-        "Incorrect observation correction, combined mean/variance, linear transformation • 25 PYQs.",
+        "Incorrect observation correction, combined mean/variance • 25 PYQs.",
         "2-3h Rev • 2.0h",
         25
       ],
       "s3": [
         "Chemistry",
         "chem_goc_hc",
-        "GOC, Isomerism & Hydrocarbons (Slot 3/3 — Hydrocarbons)",
-        "Before Day 21 Haloalkanes: Alkanes, alkenes (Markovnikov/ozonolysis), alkynes, EAS • Sheet #24 (25 PYQs).",
-        "Manzil 1.5x • 3.0h",
+        "Isomerism & Hydrocarbons Rapid Lock (Pre-Haloalkanes)",
+        "Before Day 21 Haloalkanes: E/Z, R/S, meso, Markovnikov, ozonolysis, EAS • Sheets #22 & #24.",
+        "2-3h Rev • 3.25h",
         25
       ]
     },
     {
       "d": 21,
-      "tag": "W2B • HL3 (School)",
+      "tag": "W2B • HL3 + Current Elec 2/2",
       "s1": [
         "Physics",
         "phy_grav_fluid",
-        "Gravitation & Fluid Mechanics (Slot 1/2)",
+        "Gravitation & Fluid Mechanics (Slot 1/2 — Gravitation)",
         "g(h,d) graph, orbital/escape velocity, Kepler laws • 25 PYQs.",
-        "Prime + Ghiso • 4.25h",
+        "2-3h Rev • 2.75h",
         25
       ],
       "s2": [
         "Chemistry",
         "chem_halo_alc",
         "Haloalkanes, Alcohols, Phenols & Ethers (Slot 1/2)",
-        "SN1/SN2/E1/E2 mechanisms, Lucas test, dehydration • 25 PYQs.",
-        "Ghiso + Zombie • 4.0h",
+        "SN1/SN2/E1/E2, Lucas/Victor Meyer, Reimer-Tiemann • 25 PYQs.",
+        "2-3h Rev • 3.0h",
+        25
+      ],
+      "s3": [
+        "Physics",
+        "phy_current",
+        "Current Electricity & Instruments (Slot 2/2 — Pre-Magnetism)",
+        "Before Day 24 Magnetism: Meter bridge, galvanometer to ammeter/voltmeter, ρ-T graphs • Sheet #27 (25 PYQs).",
+        "Catch-Up • 2.5h",
         25
       ]
     },
@@ -673,22 +681,30 @@
     },
     {
       "d": 31,
-      "tag": "W3 • HL4 (Break)",
+      "tag": "W3 • Break + Functions 2/2 (Pre-Calculus)",
       "s1": [
         "Physics",
         "phy_optics",
         "Ray & Wave Optics (Slot 2/2 — Wave Optics)",
-        "YDSE intensity/fringe shift, single-slit diffraction, Malus law • 30 PYQs.",
-        "Prime 1 + Ghiso • 5.0h",
-        30
+        "YDSE intensity/fringe shift, single-slit diffraction, polarization • 25 PYQs.",
+        "Manzil 1.5x • 3.5h",
+        25
       ],
       "s2": [
         "Chemistry",
         "chem_carbonyl",
         "Aldehydes, Ketones & Carboxylic Acids (Slot 2/2)",
-        "Tollens, Fehling, Clemmensen, Wolff-Kishner, carboxylic acidity • 30 PYQs.",
-        "Prime 2 + Zombie • 5.0h",
-        30
+        "Aldol, Cannizzaro, Haloform, DIBAL-H, Tollens/Fehling • 25 PYQs.",
+        "Manzil 1.5x • 3.5h",
+        25
+      ],
+      "s3": [
+        "Maths",
+        "math_func_lim",
+        "Functions — Domain, Range & Inverse (Slot 2/2 — Pre-Calculus)",
+        "Before Day 32 Definite Integration: domain/range, one-one/onto, composite & inverse • Sheet #07 (25 PYQs).",
+        "Catch-Up • 3.0h",
+        25
       ]
     },
     {
