@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-07.3",
+  "version": "2026-12-09.1",
   "days": [
     {
       "d": 1,
@@ -348,22 +348,22 @@
     },
     {
       "d": 18,
-      "tag": "W2A • HL2 + Pre-Electrochem",
+      "tag": "W2A • Rest / Shifted → Dec 12 & Jan 7",
       "s1": [
         "Physics",
         "phy_semi_units",
-        "Semiconductors, Logic Gates & Units/Errors (Slot 1/1)",
-        "Zener regulator, rectifier, NAND/NOR gates, Vernier/Screw gauge • 25 PYQs.",
-        "2-3h Rev • 3.5h",
-        25
+        "Semiconductors & Units/Errors (Moved → Jan 7)",
+        "Shifted cleanly to Day 48 (Thu, Jan 07 • S1) to keep 2 slots/day max.",
+        "Shifted • 0h",
+        0
       ],
       "s2": [
         "Chemistry",
         "chem_thermo",
-        "Chemical Thermodynamics Slot 2/2 (Pre-Electrochem)",
-        "Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).",
-        "Catch-Up • 3.5h",
-        25
+        "Chemical Thermodynamics 2/2 (Moved → Dec 12)",
+        "Shifted cleanly to Day 22 (Sat, Dec 12 • S1) — still 3 days before Electrochemistry.",
+        "Shifted • 0h",
+        0
       ]
     },
     {
@@ -428,13 +428,13 @@
     },
     {
       "d": 22,
-      "tag": "W2B • Gravitation + Haloalkanes 2/2",
+      "tag": "W2B • Pre-Electrochem Thermo + Haloalkanes 2/2",
       "s1": [
-        "Physics",
-        "phy_grav_fluid",
-        "Gravitation & Fluid Mechanics (Slot 1/2 — Gravitation)",
-        "g(h,d) graph, orbital/escape velocity, Kepler laws • 25 PYQs.",
-        "2-3h Rev • 4.0h",
+        "Chemistry",
+        "chem_thermo",
+        "Chemical Thermodynamics Slot 2/2 (Pre-Electrochem)",
+        "Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).",
+        "Catch-Up • 3.5h",
         25
       ],
       "s2": [
@@ -815,7 +815,7 @@
     },
     {
       "d": 41,
-      "tag": "W3 • Sectionals",
+      "tag": "W3 • Maths Sectional + Gravitation",
       "isMockDay": true,
       "s1": [
         "Maths",
@@ -827,13 +827,12 @@
         true
       ],
       "s2": [
-        "Chemistry",
-        "chem_pblock_salt",
-        "Inorganic & Organic Rapid NCERT Audit",
-        "Color tables, named reagents, Coordination & p/d-block exceptions.",
-        "Zombie • 4.0h",
-        35,
-        true
+        "Physics",
+        "phy_grav_fluid",
+        "Gravitation & Fluid Mechanics (Slot 1/2 — Gravitation)",
+        "g(h,d) graph, orbital/escape velocity, Kepler laws • Sheet #37 (25 PYQs).",
+        "2-3h Rev • 4.0h",
+        25
       ]
     },
     {
@@ -961,10 +960,10 @@
       "tag": "Jan 7 • SELECTED SYLLABUS CLOSE",
       "s1": [
         "Physics",
-        "phy_rot",
-        "FINAL SELECTED CHAPTER LOCK (Weak-Topic Repair)",
-        "Clear remaining weak selected-chapter PYQs across HL1–HL4.",
-        "Final Lock • 4.5h",
+        "phy_semi_units",
+        "Semiconductors, Logic Gates & Units/Errors (Slot 1/1)",
+        "Zener regulator, rectifier, NAND/NOR gates, Vernier/Screw gauge • Sheet #31 (25 PYQs).",
+        "2-3h Rev • 3.5h",
         25
       ],
       "s2": [
@@ -1236,5 +1235,7 @@
         0
       ]
     }
-  ]
+  ],
+  "updated": "2026-12-09",
+  "note": "Moved Dec 8 (Day 18) topics: Chemical Thermodynamics 2/2 → Dec 12 (Day 22 S1, pre-Electrochem), Gravitation 1/2 → Dec 31 (Day 41 S2), Semiconductors & Units/Errors → Jan 7 (Day 48 S1). Strictly 2 slots/day, 7 Full Mocks preserved."
 }
