@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09.3",
+  "version": "2026-12-11.2",
   "days": [
     {
       "d": 1,
@@ -368,103 +368,103 @@
     },
     {
       "d": 19,
-      "tag": "W2A • AITS Boost (Vectors + Dual Nature)",
+      "tag": "W2A • Reset (Missed → Re-planned)",
       "s1": [
         "Maths",
         "math_vec3d",
-        "Vector Algebra (Slot 1/2)",
-        "Dot/cross product, STP, vector triple product, projection • Sheet #32 (25 PYQs).",
-        "2-3h Rev • 4.0h",
-        25
+        "Vector Algebra (Moved → Dec 23)",
+        "Shifted cleanly to Day 33 (Wed, Dec 23 • S2) right before 3D Geometry.",
+        "Shifted • 0h",
+        0
       ],
       "s2": [
         "Physics",
         "phy_modern",
-        "Modern Physics (Slot 1/2 — Dual Nature • AITS)",
-        "Photoelectric equation, stopping potential, de Broglie λ & radiation pressure • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
+        "Modern Physics 1/2 — Dual Nature (Moved → Dec 29)",
+        "Shifted cleanly to Day 39 (Tue, Dec 29 • S2) — full tasalli slot.",
+        "Shifted • 0h",
+        0
       ]
     },
     {
       "d": 20,
-      "tag": "W2A • AITS Boost (Atoms + Coord 1/2)",
+      "tag": "W2A • Reset (Missed → Re-planned)",
       "s1": [
         "Physics",
         "phy_modern",
-        "Modern Physics (Slot 2/2 — Atoms & Nuclei • AITS)",
-        "Bohr model, H-spectrum series, binding energy, Q-value, half-life • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
+        "Modern Physics 2/2 — Atoms & Nuclei (Moved → Jan 1)",
+        "Shifted cleanly to Day 42 (Fri, Jan 01 • S1) — zero rushing.",
+        "Shifted • 0h",
+        0
       ],
       "s2": [
         "Chemistry",
         "chem_coord",
-        "Coordination Compounds (Slot 1/2 — AITS)",
-        "VBT, CFT octahedral/tetrahedral splitting, CFSE, magnetic moment • 25 PYQs.",
-        "Manzil 1.5x • 4.0h",
-        25
+        "Coordination Compounds 1/2 (Moved → Dec 11 Night)",
+        "Fresh start tonight (Fri, Dec 11 • S2) with full focus.",
+        "Shifted • 0h",
+        0
       ]
     },
     {
       "d": 21,
-      "tag": "W2B • Pre-Mag Current + AITS Coord 2/2",
+      "tag": "W2B • Fresh Restart • Current Elec 2/2",
       "s1": [
+        "Chemistry",
+        "chem_coord",
+        "Fresh Reset + Coordination Prerequisites (30m Scan)",
+        "3d-series configs (Sc–Zn), ligand charges & hybridization quick scan.",
+        "Warmup • 0.5h",
+        0
+      ],
+      "s2": [
         "Physics",
         "phy_current",
         "Current Electricity & Instruments (Slot 2/2 — Pre-Magnetism)",
-        "Wheatstone, Meter Bridge, Potentiometer, Galvanometer → Ammeter/Voltmeter • 25 PYQs.",
+        "Finish remaining 3h lecture (1.5x) + Wheatstone, Meter Bridge, Galvanometer • 25 PYQs.",
         "2-3h Rev • 4.0h",
+        25
+      ]
+    },
+    {
+      "d": 22,
+      "tag": "W2B • Coordination Compounds Full Lock (1/2 & 2/2)",
+      "s1": [
+        "Chemistry",
+        "chem_coord",
+        "Coordination Compounds (Slot 1/2 — VBT, CFT & CFSE)",
+        "VBT, CFT octahedral/tetrahedral splitting, CFSE, magnetic moment • 25 PYQs.",
+        "Manzil 1.5x • 4.0h",
         25
       ],
       "s2": [
         "Chemistry",
         "chem_coord",
-        "Coordination Compounds — Isomerism & Organometallics (Slot 2/2 • AITS)",
+        "Coordination Compounds — Isomerism & Organometallics (Slot 2/2)",
         "Geometrical/optical isomerism, EAN, metal carbonyls • 25 PYQs.",
         "Manzil 1.5x • 4.0h",
         25
       ]
     },
     {
-      "d": 22,
-      "tag": "W2B • Pre-Electrochem Thermo + AITS Biomol",
-      "s1": [
-        "Chemistry",
-        "chem_thermo",
-        "Chemical Thermodynamics Slot 2/2 (Pre-Electrochem)",
-        "Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).",
-        "Catch-Up • 3.5h",
-        25
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_biomol",
-        "Biomolecules & Purification/POC (Slot 1/1 • AITS)",
-        "Glucose/fructose reactions, amino acids, DNA/RNA + Kjeldahl/Dumas/Rf • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
       "d": 23,
-      "tag": "W2B • SUNDAY AITS + Organic Restart",
+      "tag": "W2B • Weekly Test 3 + Pre-Electrochem Thermo",
       "isMockDay": true,
       "s1": [
         "Physics",
         "phy_grav_fluid",
-        "SUNDAY AITS / WEEKLY CUMULATIVE TEST 3 (09:00–12:00)",
-        "3h Full Timed AITS (Vectors, Modern Phy, Coordination, Biomolecules locked!) + triage.",
-        "AITS • 3.0h",
+        "WEEKLY CUMULATIVE TEST 3 (09:00–12:00)",
+        "3h Timed Cumulative Test on completed chapters + accuracy audit (zero stress).",
+        "Mock • 3.0h",
         30,
         true
       ],
       "s2": [
         "Chemistry",
-        "chem_goc_hc",
-        "GOC (Only — Slot 2: Stability, Acidity & Basicity)",
-        "Carbocation/carbanion stability, resonance/hyperconjugation, acidic & basic strength • 25 PYQs.",
-        "2-3h Rev • 4.0h",
+        "chem_thermo",
+        "Chemical Thermodynamics Slot 2/2 (Pre-Electrochem)",
+        "Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).",
+        "2-3h Rev • 3.5h",
         25
       ]
     },
@@ -510,12 +510,12 @@
     },
     {
       "d": 26,
-      "tag": "W2B • Hydrocarbons + Chem Eq",
+      "tag": "W2B • Organic Restart (GOC 2) + Chem Eq",
       "s1": [
         "Chemistry",
         "chem_goc_hc",
-        "Isomerism & Hydrocarbons Lock (Pre-Haloalkanes)",
-        "Geometrical/optical isomerism, alkene/alkyne addition, ozonolysis, EAS • 25 PYQs.",
+        "GOC (Only — Slot 2: Stability, Acidity & Basicity)",
+        "Carbocation/carbanion stability, resonance/hyperconjugation, acidic & basic strength • 25 PYQs.",
         "2-3h Rev • 4.0h",
         25
       ],
@@ -530,12 +530,12 @@
     },
     {
       "d": 27,
-      "tag": "W2B • Haloalkanes 1/2 + High-ROI Rev #1",
+      "tag": "W2B • Hydrocarbons + High-ROI Rev #1",
       "s1": [
         "Chemistry",
-        "chem_halo_alc",
-        "Haloalkanes, Alcohols, Phenols & Ethers (Slot 1/2)",
-        "SN1/SN2/E1/E2 competition, Lucas test, Reimer-Tiemann, Grignard • 25 PYQs.",
+        "chem_goc_hc",
+        "Isomerism & Hydrocarbons Lock (Pre-Haloalkanes)",
+        "Geometrical/optical isomerism, alkene/alkyne addition, ozonolysis, EAS • 25 PYQs.",
         "2-3h Rev • 4.0h",
         25
       ],
@@ -543,27 +543,27 @@
         "Physics",
         "phy_current",
         "HIGH-ROI REVISION & PYQ LOCK #1 (Electro, Current, Mag & Electrochem)",
-        "Replaced Ionic Eq (low ROI) → 30 timed mixed PYQs + Error-Log drill on ~32M core block.",
+        "30 timed mixed PYQs + Error-Log drill on ~32M core Physics/Physical Chem block.",
         "ROI Rev • 4.0h",
         30
       ]
     },
     {
       "d": 28,
-      "tag": "W2B • StLines 1/2 + Fluids",
+      "tag": "W2B • St.Lines 1/2 + Haloalkanes 1/2",
       "s1": [
         "Maths",
         "math_stline_circ",
-        "Straight Lines & Circles (Slot 1/2 — Pre-Conics)",
-        "Family of lines, angle bisectors, centroid/orthocenter, circle equations • Sheet #26 (25 PYQs).",
+        "Straight Lines & Circles (Slot 1/2)",
+        "Image/foot of perpendicular, family of lines/circles, power of point • 25 PYQs.",
         "2-3h Rev • 4.0h",
         25
       ],
       "s2": [
-        "Physics",
-        "phy_grav_fluid",
-        "Gravitation & Fluid Mechanics (Slot 2/2 — Fluids)",
-        "Bernoulli efflux, terminal velocity, surface tension & capillarity • 25 PYQs.",
+        "Chemistry",
+        "chem_halo_alc",
+        "Haloalkanes, Alcohols, Phenols & Ethers (Slot 1/2)",
+        "SN1/SN2/E1/E2 competition, Lucas test, Reimer-Tiemann, Grignard • 25 PYQs.",
         "2-3h Rev • 4.0h",
         25
       ]
@@ -650,7 +650,7 @@
     },
     {
       "d": 33,
-      "tag": "W3 • Def. Int + 3D Geometry",
+      "tag": "W3 • Def. Int + Vector Algebra",
       "s1": [
         "Maths",
         "math_def_int",
@@ -662,15 +662,15 @@
       "s2": [
         "Maths",
         "math_vec3d",
-        "3D Geometry (Slot 2/2)",
-        "Shortest distance between skew lines, image/foot of perpendicular, line-plane • 25 PYQs.",
+        "Vector Algebra (Slot 1/2 — Pre-3D)",
+        "Dot/cross product, Lagrange identity, projection, STP/VTP, vector eqs • Sheet #32 (25 PYQs).",
         "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 34,
-      "tag": "W3 • AUC + Chem Bonding Rev",
+      "tag": "W3 • AUC + 3D Geometry",
       "s1": [
         "Maths",
         "math_def_int",
@@ -680,10 +680,10 @@
         25
       ],
       "s2": [
-        "Chemistry",
-        "chem_bonding",
-        "Chemical Bonding & MOT (Slot 2/2 — Revision & PYQs)",
-        "VSEPR geometry, dipole moment, MOT bond order/paramagnetism, Fajan rules • 25 PYQs.",
+        "Maths",
+        "math_vec3d",
+        "3D Geometry (Slot 2/2)",
+        "Shortest distance between skew/parallel lines, image/foot of perpendicular • Sheet #34 (25 PYQs).",
         "2-3h Rev • 4.0h",
         25
       ]
@@ -710,7 +710,7 @@
     },
     {
       "d": 36,
-      "tag": "W3 • d/f-Block + Atomic Struct Rev",
+      "tag": "W3 • d/f-Block + Biomolecules/POC",
       "s1": [
         "Chemistry",
         "chem_dfblock",
@@ -721,9 +721,9 @@
       ],
       "s2": [
         "Chemistry",
-        "chem_atomic",
-        "Atomic Structure (Slot 2/2 — Revision & PYQs)",
-        "Quantum numbers, radial/angular nodes, Heisenberg & photoelectric link • 25 PYQs.",
+        "chem_biomol",
+        "Biomolecules & Purification/POC (Slot 1/1)",
+        "Glucose/fructose reactions, amino acids, DNA/RNA + Kjeldahl/Dumas/Rf • 25 PYQs.",
         "2-3h Rev • 4.0h",
         25
       ]
@@ -772,21 +772,21 @@
     },
     {
       "d": 39,
-      "tag": "W3 • High-ROI Rev #2 + Waves",
+      "tag": "W3 • High-ROI Rev #2 + Modern Phy 1/2",
       "s1": [
         "Physics",
-        "phy_modern",
-        "HIGH-ROI REVISION & PYQ LOCK #2 (Modern, Optics & EMI/AC)",
-        "Replaced P&C/ITF (P3 trap) → 30 timed mixed PYQs + formula lock on ~24M Physics block.",
+        "phy_optics",
+        "HIGH-ROI REVISION & PYQ LOCK #2 (Optics, EMI/AC & Coordination)",
+        "30 timed mixed PYQs + formula lock on ~23M high-scoring block.",
         "ROI Rev • 4.0h",
         30
       ],
       "s2": [
         "Physics",
-        "phy_waves_shm",
-        "SHM & Mechanical Waves (Slot 2/2 — Waves)",
-        "Open/closed organ pipes, beats, standing waves, Doppler • 25 PYQs.",
-        "Prime 2 + Zombie • 5.0h",
+        "phy_modern",
+        "Modern Physics (Slot 1/2 — Dual Nature)",
+        "Photoelectric equation, stopping potential, de Broglie λ & radiation pressure • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
@@ -837,52 +837,52 @@
     },
     {
       "d": 42,
-      "tag": "W3 • AOD + High-ROI Rev #3",
+      "tag": "Jan 1 • Modern Phy 2/2 + High-ROI Rev #3",
       "s1": [
-        "Maths",
-        "math_pnc_trig",
-        "Application of Derivatives — AOD (Slot 2/2)",
-        "Monotonicity, local maxima/minima, tangents/normals, Rolle/LMVT • 30 PYQs.",
-        "Prime 1 + Ghiso • 5.0h",
-        30
+        "Physics",
+        "phy_modern",
+        "Modern Physics (Slot 2/2 — Atoms & Nuclei)",
+        "Bohr model, H-spectrum series, binding energy, Q-value, half-life • 25 PYQs.",
+        "2-3h Rev • 4.0h",
+        25
       ],
       "s2": [
         "Chemistry",
         "chem_carbonyl",
         "HIGH-ROI REVISION & PYQ LOCK #3 (Organic Named Rxns + Coord + d/f-Block)",
-        "Replaced Rotation (low ROI) → Reagent chains, CFT/Isomerism & 30 mixed PYQs (~34M block).",
+        "Reagent chains, CFT/Isomerism & 30 mixed PYQs (~34M Chemistry block).",
         "ROI Rev • 4.0h",
         30
       ]
     },
     {
       "d": 43,
-      "tag": "Jan 2 • Conics 1/2 + p-Block",
+      "tag": "Jan 2 • High-ROI Rev #4 + p-Block/Salt",
       "s1": [
         "Maths",
-        "math_conics",
-        "Conic Sections (Slot 1/2 — Parabola & Ellipse)",
-        "Focal chord, tangents, eccentricity, director circle • 25 PYQs.",
-        "Manzil 1.5x • 5.0h",
-        25
+        "math_vec3d",
+        "HIGH-ROI REVISION & PYQ LOCK #4 (Vectors/3D, Def. Int/AUC & Circles)",
+        "Replaced Conics (time-trap) → 30 timed mixed PYQs on top-scoring Maths block (~29M).",
+        "ROI Rev • 4.0h",
+        30
       ],
       "s2": [
         "Chemistry",
         "chem_pblock_salt",
         "p-Block NCERT & Salt Analysis (Slot 1/1)",
-        "Group 13–18 anomalous trends, oxoacids, Salt Analysis group reagents • 25 PYQs.",
-        "2-3h NCERT • 4.5h",
+        "Group 13–18 NCERT exceptions, oxyacids, flame/cation/anion confirmatory tests • 25 PYQs.",
+        "2-3h Rev • 4.0h",
         25
       ]
     },
     {
       "d": 44,
-      "tag": "Jan 3 • High-ROI Rev #4 + EMW/Solids",
+      "tag": "Jan 3 • High-ROI Rev #5 + EMW/Solids",
       "s1": [
-        "Maths",
-        "math_vec3d",
-        "HIGH-ROI REVISION & PYQ LOCK #4 (Vector/3D, Def. Int/AUC & Circles)",
-        "Replaced Hyperbola (low ROI) → 30 timed mixed PYQs on top-scoring Maths block (~29M).",
+        "Physics",
+        "phy_modern",
+        "HIGH-ROI REVISION & PYQ LOCK #5 (Modern, Current, Electro & Mag PYQs)",
+        "30 timed mixed PYQs on highest-weightage Physics block (~35M) for 85%+ accuracy.",
         "ROI Rev • 4.0h",
         30
       ],
@@ -983,7 +983,7 @@
         "Physics",
         "phy_grav_fluid",
         "Unselected Easy Formulas — Physics (Bonus +12M)",
-        "6 Standard MI formulas, Surface tension, Stokes law, Calorimetry/expansion, Doppler/beats.",
+        "Bernoulli/Stokes/Surface tension, Organ pipes/Beats/Doppler, 6 MI formulas, Calorimetry.",
         "Formula-Only • 4.0h",
         25
       ],
@@ -991,7 +991,7 @@
         "Maths",
         "math_pnc_trig",
         "Unselected Easy Formulas — Chem & Maths (Bonus +12M)",
-        "Ionic Ksp & Buffer, ITF principal range, Complex ω/|z|, Trig eqs, Salt flame tests & POC Rf.",
+        "Ionic Ksp & Buffer, ITF principal range, Complex ω/|z|, Parabola/Ellipse std tangent, Salt tests.",
         "Formula-Only • 4.0h",
         25
       ]
@@ -1236,6 +1236,6 @@
       ]
     }
   ],
-  "updated": "2026-12-09",
-  "note": "Zero-conflict Sunday AITS Boost: Pulled Dual Nature, Atoms & Nuclei, Coordination Compounds (1/2 & 2/2), and Biomolecules into Dec 9-12 alongside Vector Algebra, Current Elec 2 (pre-Magnetism) & Chem Thermo 2 (pre-Electrochem). Shifted Organic chain cleanly to Dec 13-19 (GOC2 -> Hydrocarbons -> Haloalkanes 1/2 & 2/2 -> Carbonyls Dec 20). Strictly 2 slots/day, 7 Full Mocks preserved."
+  "updated": "2026-12-11",
+  "note": "Synced Day 21 (Fri Dec 11 Night) = Current Electricity 2/2 + Coordination prerequisites warmup, and Day 22 (Sat Dec 12) = Coordination Compounds Full Lock (Slot 1/2 & 2/2). Strictly 2 slots/day, zero broken prerequisites, 7 Full Mocks preserved."
 }
