@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11.2",
+  "version": "2026-12-12.2",
   "days": [
     {
       "d": 1,
@@ -530,7 +530,7 @@
     },
     {
       "d": 27,
-      "tag": "W2B • Hydrocarbons + High-ROI Rev #1",
+      "tag": "W2B • Hydrocarbons + Past-Chapters PYQ #1",
       "s1": [
         "Chemistry",
         "chem_goc_hc",
@@ -541,11 +541,11 @@
       ],
       "s2": [
         "Physics",
-        "phy_current",
-        "HIGH-ROI REVISION & PYQ LOCK #1 (Electro, Current, Mag & Electrochem)",
-        "30 timed mixed PYQs + Error-Log drill on ~32M core Physics/Physical Chem block.",
-        "ROI Rev • 4.0h",
-        30
+        "phy_electro",
+        "PAST-CHAPTERS PYQ LOCK #1 (Electro, Current, Kinematics/NLM & WEP)",
+        "Rebuild confidence on Days 1–21 Physics → 35 timed mixed PYQs + Error-Log drill.",
+        "PYQ Recall • 4.0h",
+        35
       ]
     },
     {
@@ -752,34 +752,34 @@
     },
     {
       "d": 38,
-      "tag": "W3 • HL4 (Break)",
+      "tag": "W3 • Binomial + Past-Chapters PYQ #2",
       "s1": [
         "Maths",
         "math_binomial",
         "Binomial Theorem & Remainders (Slot 1/1)",
-        "General term, independent of x, multinomial & modulo divisibility • 30 PYQs.",
-        "Prime 1 + Ghiso • 5.0h",
-        30
+        "General term, independent term, remainder theorem & series sums • 25 PYQs.",
+        "2-3h Rev • 4.0h",
+        25
       ],
       "s2": [
-        "Physics",
-        "phy_waves_shm",
-        "SHM & Mechanical Waves (Slot 1/2 — SHM)",
-        "SHM energy vs x graph, pendulum T²-L slope, spring-mass • 25 PYQs.",
-        "Prime 2 + Zombie • 5.0h",
-        25
+        "Chemistry",
+        "chem_bonding",
+        "PAST-CHAPTERS PYQ LOCK #2 (Atomic, Bonding, Kinetics & Chem Thermo)",
+        "Lock Days 1–21 Chemistry → 35 timed mixed PYQs + NCERT/formula recall.",
+        "PYQ Recall • 4.0h",
+        35
       ]
     },
     {
       "d": 39,
-      "tag": "W3 • High-ROI Rev #2 + Modern Phy 1/2",
+      "tag": "W3 • Past-Chapters PYQ #3 + Modern 1/2",
       "s1": [
-        "Physics",
-        "phy_optics",
-        "HIGH-ROI REVISION & PYQ LOCK #2 (Optics, EMI/AC & Coordination)",
-        "30 timed mixed PYQs + formula lock on ~23M high-scoring block.",
-        "ROI Rev • 4.0h",
-        30
+        "Maths",
+        "math_seq_series",
+        "PAST-CHAPTERS PYQ LOCK #3 (Sequences, Limits, L&CD, Optics & Mag)",
+        "Lock Days 1–21 Maths + Mid-Dec Physics → 35 timed mixed PYQs + trap audit.",
+        "PYQ Recall • 4.0h",
+        35
       ],
       "s2": [
         "Physics",
@@ -937,7 +937,7 @@
     },
     {
       "d": 47,
-      "tag": "Jan 6 • Quadratic + High-ROI Rev #5",
+      "tag": "Jan 6 • Quadratic + Final Past-PYQ Sweep",
       "s1": [
         "Maths",
         "math_quad_complex",
@@ -949,10 +949,10 @@
       "s2": [
         "Maths",
         "math_matrices",
-        "HIGH-ROI REVISION & PYQ LOCK #5 (Error-Log Sweep + P1 Mixed PYQs)",
-        "Replaced Complex Numbers (low ROI) → Clear all red/amber mistakes + 30 P1 PYQs before Jan 7.",
-        "ROI Rev • 4.0h",
-        30
+        "HIGH-ROI REVISION & PYQ LOCK #6 (Full Error-Log + Weak Past Chapters)",
+        "Clear all red/amber mistakes across Days 1–46 + 35 timed mixed PYQs before Jan 7.",
+        "PYQ Recall • 4.0h",
+        35
       ]
     },
     {
@@ -983,7 +983,7 @@
         "Physics",
         "phy_grav_fluid",
         "Unselected Easy Formulas — Physics (Bonus +12M)",
-        "Bernoulli/Stokes/Surface tension, Organ pipes/Beats/Doppler, 6 MI formulas, Calorimetry.",
+        "SHM T=2π√(m/k) & v=ω√(A²-x²), 6 MI formulas, Bernoulli/Stokes, Organ pipes/Beats, Calorimetry.",
         "Formula-Only • 4.0h",
         25
       ],
@@ -1236,6 +1236,6 @@
       ]
     }
   ],
-  "updated": "2026-12-11",
-  "note": "Synced Day 21 (Fri Dec 11 Night) = Current Electricity 2/2 + Coordination prerequisites warmup, and Day 22 (Sat Dec 12) = Coordination Compounds Full Lock (Slot 1/2 & 2/2). Strictly 2 slots/day, zero broken prerequisites, 7 Full Mocks preserved."
+  "updated": "2026-12-12",
+  "note": "Dedicated 3 Past-Chapters PYQ Recall Locks (Days 27, 38, 39) + 3 High-ROI Revision Locks (Days 42, 43, 44) + Final Error-Log Sweep (Day 47) so every completed Days 1-21 chapter (Kinematics/NLM, WEP, Electrostatics, Current, Atomic, Bonding, Kinetics, Sequences, Limits/L&CD) gets timed PYQ reinforcement before Jan 7."
 }
