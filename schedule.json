@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13.1",
+  "version": "2026-12-13.2",
   "days": [
     {
       "d": 1,
@@ -462,9 +462,9 @@
       "s2": [
         "Chemistry",
         "chem_coord",
-        "Coordination Compounds 2/2 (Mission 100 Lect 2/2 + 35 PYQs)",
+        "Coordination Compounds 2/2 (PW Mission 100 Lect 2/2 + 35 PYQs)",
         "Geometrical/optical isomerism, EAN, metal carbonyls • 85m @ 1.5x + 35 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         35
       ]
     },
@@ -494,17 +494,17 @@
       "s1": [
         "Physics",
         "phy_mag",
-        "Moving Charges & Magnetism (Slot 1/2 • Mission 100 Lect 1–2)",
+        "Moving Charges & Magnetism (Slot 1/2 • PW Mission 100 Lect 1–2)",
         "Biot-Savart, Ampere, helical motion r=mv sinθ/qB • 2.8h @ 1.5x + 25 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         25
       ],
       "s2": [
         "Chemistry",
         "chem_mole_redox",
-        "Mole Concept & Redox (Pre-Electrochem • Mission 100 Redox 2L)",
+        "Mole Concept & Redox (Pre-Electrochem • PW Mission 100 Redox 2L)",
         "Stoichiometry, limiting reagent, n-factor & titration • 2.8h @ 1.5x + 25 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         25
       ]
     },
@@ -514,9 +514,9 @@
       "s1": [
         "Physics",
         "phy_mag",
-        "Magnetism & Matter (Slot 2/2 • Mission 100 Lect 3–4)",
+        "Magnetism & Matter (Slot 2/2 • PW Mission 100 Lect 3–4)",
         "Force/torque on loop, dia/para/ferro & Curie law • 2.8h @ 1.5x + 30 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         30
       ],
       "s2": [
@@ -534,9 +534,9 @@
       "s1": [
         "Chemistry",
         "chem_eq",
-        "Chemical Equilibrium (Mission 100 — 2 Lects + 30 PYQs)",
+        "Chemical Equilibrium (PW Mission 100 — 2 Lects + 30 PYQs)",
         "Kp = Kc(RT)^Δng, Q vs K, Le Chatelier shifts & α • 2.8h @ 1.5x + 30 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         30
       ],
       "s2": [
@@ -582,9 +582,9 @@
       "s2": [
         "Maths",
         "math_stline_circ",
-        "Straight Lines (Mission 100 — 2 Lects + 30 PYQs)",
+        "Straight Lines (PW Mission 100 — 2 Lects + 30 PYQs)",
         "Image/foot of perpendicular, angle bisector & triangle centers • 2.8h @ 1.5x + 30 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         30
       ]
     },
@@ -602,9 +602,9 @@
       "s2": [
         "Maths",
         "math_stline_circ",
-        "Circles (Mission 100 — 2 Lects + 30 PYQs)",
+        "Circles (PW Mission 100 — 2 Lects + 30 PYQs)",
         "Intercepts, family S+λL=0, orthogonality & common tangents • 2.8h @ 1.5x + 30 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         30
       ]
     },
@@ -662,9 +662,9 @@
       "s2": [
         "Maths",
         "math_vec3d",
-        "Vector Algebra (Mission 100 — 3 Lects @ 1.5x + 25 PYQs)",
+        "Vector Algebra (PW Mission 100 — 3 Lects @ 1.5x + 25 PYQs)",
         "Dot/cross, Lagrange identity, projection, STP/VTP & r×b=c×b • Sheet #32.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         25
       ]
     },
@@ -674,9 +674,9 @@
       "s1": [
         "Maths",
         "math_vec3d",
-        "3D Geometry (Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
+        "3D Geometry (PW Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
         "Shortest distance skew/parallel lines, image/foot of point • Sheet #34 (35 PYQs).",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         35
       ],
       "s2": [
@@ -702,9 +702,9 @@
       "s2": [
         "Chemistry",
         "chem_dfblock",
-        "d- & f-Block Elements (Mission 100 — 1 Lect + NCERT + 35 PYQs)",
+        "d- & f-Block Elements (PW Mission 100 — 1 Lect + NCERT + 35 PYQs)",
         "KMnO4/K2Cr2O7 redox, lanthanoid contraction, colours • 85m @ 1.5x + 35 PYQs.",
-        "M100 + PYQs • 4.0h",
+        "PW Mission 100 • 4.0h",
         35
       ]
     },
@@ -722,9 +722,9 @@
       "s2": [
         "Physics",
         "phy_thermo",
-        "Thermodynamics & KTG 2/2 (Mission 100 — 2 Lects + 30 PYQs)",
+        "Thermodynamics & KTG 2/2 (PW Mission 100 — 2 Lects + 30 PYQs)",
         "Cp/Cv mixtures, polytropic/Carnot efficiency, v_rms & graphs • 2.8h @ 1.5x + 30 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         30
       ]
     },
@@ -764,9 +764,9 @@
       "s2": [
         "Maths",
         "math_binomial",
-        "Binomial Theorem (Mission 100 Lect 1–2 @ 1.5x + 35 PYQs)",
+        "Binomial Theorem (PW Mission 100 Lect 1–2 @ 1.5x + 35 PYQs)",
         "General term, independent term, remainder theorem & series sums • 35 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         35
       ]
     },
@@ -829,9 +829,9 @@
       "s2": [
         "Physics",
         "phy_grav_fluid",
-        "Gravitation (Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
+        "Gravitation (PW Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
         "g(h,d) exact formula, orbital/escape velocity, Kepler laws • Sheet #37 (35 PYQs).",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         35
       ]
     },
@@ -841,9 +841,9 @@
       "s1": [
         "Chemistry",
         "chem_pblock_salt",
-        "p-Block NCERT & Salt Analysis (Mission 100 — 2L + 35 PYQs)",
+        "p-Block NCERT & Salt Analysis (PW Mission 100 — 2L + 35 PYQs)",
         "Group 13–18 NCERT tables, oxoacids, flame & confirmatory tests • 35 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         35
       ],
       "s2": [
@@ -861,17 +861,17 @@
       "s1": [
         "Maths",
         "math_matrices",
-        "Matrices & Properties (Mission 100 — Lect 1–2 @ 1.5x + 35 PYQs)",
+        "Matrices & Properties (PW Mission 100 — Lect 1–2 @ 1.5x + 35 PYQs)",
         "Adjoint properties, inverse, Cayley-Hamilton & matrix powers • 35 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         35
       ],
       "s2": [
         "Physics",
         "phy_emw",
-        "Electromagnetic Waves + Solids (M100 Solids 1L + EMW + 35 PYQs)",
+        "Electromagnetic Waves + Solids (PW Mission 100 Solids 1L + EMW + 35 PYQs)",
         "Young modulus Y=FL/AΔL, strain energy + EMW c=E0/B0 & spectrum • 35 PYQs.",
-        "M100 + PYQs • 4.0h",
+        "PW Mission 100 • 4.0h",
         35
       ]
     },
@@ -881,9 +881,9 @@
       "s1": [
         "Maths",
         "math_matrices",
-        "Determinants & System of Equations (Mission 100 Lect 3–4 + 35 PYQs)",
+        "Determinants & System of Equations (PW Mission 100 Lect 3–4 + 35 PYQs)",
         "Cramer rule consistency, row/col operations & homogeneous systems • 35 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         35
       ],
       "s2": [
@@ -901,17 +901,17 @@
       "s1": [
         "Maths",
         "math_prob_stat",
-        "Statistics & Probability (Mission 100 Stats 2L + Prob + 35 PYQs)",
+        "Statistics & Probability (PW Mission 100 Stats 2L + Prob + 35 PYQs)",
         "Mean/variance shift, Bayes theorem, Binomial distribution • 35 PYQs.",
-        "M100 + PYQs • 4.5h",
+        "PW Mission 100 • 4.5h",
         35
       ],
       "s2": [
         "Maths",
         "math_quad_complex",
-        "Quadratic Equations (Mission 100 Lect 2/2 + 40 Timed PYQs)",
+        "Quadratic Equations (PW Mission 100 Lect 2/2 + 40 Timed PYQs)",
         "Common roots, location of roots, Newton sum & range • Sheet #09 (40 PYQs).",
-        "M100 + PYQs • 4.0h",
+        "PW Mission 100 • 4.0h",
         40
       ]
     },
@@ -1236,6 +1236,225 @@
       ]
     }
   ],
-  "updated": "2026-12-13",
-  "note": "Final 39-Chapter Sniper Schedule (~246M coverage): 35 Full-Mastery Chapters finish on Tue Jan 5 (Day 46 S1), 4 Selective Expected-Pattern Chapters (Ray Optics, Rotational, P&C, AUC) finish on Wed Jan 6 (Day 47 S1), Error-Log Sweep + 75Q Benchmark on Jan 6-7, Formula Bonus Jan 8, and 7 Full Mocks Jan 9-15."
+  "updated": "2026-12-13T00:28:00+05:30",
+  "note": "Quality-First 39-Chapter Sniper Schedule with explicit PW Mission 100 chapter manifest & badges (v2026-12-13.2).",
+  "pwMission100Chapters": [
+    {
+      "day": 23,
+      "slot": "s2",
+      "subject": "Chemistry",
+      "chapterId": "chem_coord",
+      "title": "Coordination Compounds 2/2 (PW Mission 100 Lect 2/2 + 35 PYQs)",
+      "lectures": "100 Lect",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 25,
+      "slot": "s1",
+      "subject": "Physics",
+      "chapterId": "phy_mag",
+      "title": "Moving Charges & Magnetism (Slot 1/2 • PW Mission 100 Lect 1–2)",
+      "lectures": "100 Lect",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 25,
+      "slot": "s2",
+      "subject": "Chemistry",
+      "chapterId": "chem_mole_redox",
+      "title": "Mole Concept & Redox (Pre-Electrochem • PW Mission 100 Redox 2L)",
+      "lectures": "2L",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 26,
+      "slot": "s1",
+      "subject": "Physics",
+      "chapterId": "phy_mag",
+      "title": "Magnetism & Matter (Slot 2/2 • PW Mission 100 Lect 3–4)",
+      "lectures": "100 Lect",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 27,
+      "slot": "s1",
+      "subject": "Chemistry",
+      "chapterId": "chem_eq",
+      "title": "Chemical Equilibrium (PW Mission 100 — 2 Lects + 30 PYQs)",
+      "lectures": "2 Lects",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 29,
+      "slot": "s2",
+      "subject": "Maths",
+      "chapterId": "math_stline_circ",
+      "title": "Straight Lines (PW Mission 100 — 2 Lects + 30 PYQs)",
+      "lectures": "2 Lects",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 30,
+      "slot": "s2",
+      "subject": "Maths",
+      "chapterId": "math_stline_circ",
+      "title": "Circles (PW Mission 100 — 2 Lects + 30 PYQs)",
+      "lectures": "2 Lects",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 33,
+      "slot": "s2",
+      "subject": "Maths",
+      "chapterId": "math_vec3d",
+      "title": "Vector Algebra (PW Mission 100 — 3 Lects @ 1.5x + 25 PYQs)",
+      "lectures": "3 Lects",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 34,
+      "slot": "s1",
+      "subject": "Maths",
+      "chapterId": "math_vec3d",
+      "title": "3D Geometry (PW Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
+      "lectures": "2 Lects",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 35,
+      "slot": "s2",
+      "subject": "Chemistry",
+      "chapterId": "chem_dfblock",
+      "title": "d- & f-Block Elements (PW Mission 100 — 1 Lect + NCERT + 35 PYQs)",
+      "lectures": "1 Lect",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 36,
+      "slot": "s2",
+      "subject": "Physics",
+      "chapterId": "phy_thermo",
+      "title": "Thermodynamics & KTG 2/2 (PW Mission 100 — 2 Lects + 30 PYQs)",
+      "lectures": "2 Lects",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 38,
+      "slot": "s2",
+      "subject": "Maths",
+      "chapterId": "math_binomial",
+      "title": "Binomial Theorem (PW Mission 100 Lect 1–2 @ 1.5x + 35 PYQs)",
+      "lectures": "100 Lect",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 41,
+      "slot": "s2",
+      "subject": "Physics",
+      "chapterId": "phy_grav_fluid",
+      "title": "Gravitation (PW Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
+      "lectures": "2 Lects",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 42,
+      "slot": "s1",
+      "subject": "Chemistry",
+      "chapterId": "chem_pblock_salt",
+      "title": "p-Block NCERT & Salt Analysis (PW Mission 100 — 2L + 35 PYQs)",
+      "lectures": "2L",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 43,
+      "slot": "s1",
+      "subject": "Maths",
+      "chapterId": "math_matrices",
+      "title": "Matrices & Properties (PW Mission 100 — Lect 1–2 @ 1.5x + 35 PYQs)",
+      "lectures": "Lect 1–2",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 43,
+      "slot": "s2",
+      "subject": "Physics",
+      "chapterId": "phy_emw",
+      "title": "Electromagnetic Waves + Solids (PW Mission 100 Solids 1L + EMW + 35 PYQs)",
+      "lectures": "1L",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 44,
+      "slot": "s1",
+      "subject": "Maths",
+      "chapterId": "math_matrices",
+      "title": "Determinants & System of Equations (PW Mission 100 Lect 3–4 + 35 PYQs)",
+      "lectures": "100 Lect",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 45,
+      "slot": "s1",
+      "subject": "Maths",
+      "chapterId": "math_prob_stat",
+      "title": "Statistics & Probability (PW Mission 100 Stats 2L + Prob + 35 PYQs)",
+      "lectures": "2L",
+      "source": "PW Mission 100"
+    },
+    {
+      "day": 45,
+      "slot": "s2",
+      "subject": "Maths",
+      "chapterId": "math_quad_complex",
+      "title": "Quadratic Equations (PW Mission 100 Lect 2/2 + 40 Timed PYQs)",
+      "lectures": "100 Lect",
+      "source": "PW Mission 100"
+    }
+  ],
+  "sourceSummary": {
+    "pwMission100Slots": 19,
+    "pwMission100Physics": [
+      "Moving Charges & Magnetism (Slot 1/2 • PW Mission 100 Lect 1–2)",
+      "Magnetism & Matter (Slot 2/2 • PW Mission 100 Lect 3–4)",
+      "Thermodynamics & KTG 2/2 (PW Mission 100 — 2 Lects + 30 PYQs)",
+      "Gravitation (PW Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
+      "Electromagnetic Waves + Solids (PW Mission 100 Solids 1L + EMW + 35 PYQs)"
+    ],
+    "pwMission100Chemistry": [
+      "Coordination Compounds 2/2 (PW Mission 100 Lect 2/2 + 35 PYQs)",
+      "Mole Concept & Redox (Pre-Electrochem • PW Mission 100 Redox 2L)",
+      "Chemical Equilibrium (PW Mission 100 — 2 Lects + 30 PYQs)",
+      "d- & f-Block Elements (PW Mission 100 — 1 Lect + NCERT + 35 PYQs)",
+      "p-Block NCERT & Salt Analysis (PW Mission 100 — 2L + 35 PYQs)"
+    ],
+    "pwMission100Maths": [
+      "Straight Lines (PW Mission 100 — 2 Lects + 30 PYQs)",
+      "Circles (PW Mission 100 — 2 Lects + 30 PYQs)",
+      "Vector Algebra (PW Mission 100 — 3 Lects @ 1.5x + 25 PYQs)",
+      "3D Geometry (PW Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
+      "Binomial Theorem (PW Mission 100 Lect 1–2 @ 1.5x + 35 PYQs)",
+      "Matrices & Properties (PW Mission 100 — Lect 1–2 @ 1.5x + 35 PYQs)",
+      "Determinants & System of Equations (PW Mission 100 Lect 3–4 + 35 PYQs)",
+      "Statistics & Probability (PW Mission 100 Stats 2L + Prob + 35 PYQs)",
+      "Quadratic Equations (PW Mission 100 Lect 2/2 + 40 Timed PYQs)"
+    ],
+    "edunitiChapters": [
+      "Wave Optics",
+      "EMI & Alternating Current",
+      "Modern Physics (Dual Nature, Atoms & Nuclei)",
+      "Semiconductors, Logic Gates & Units/Errors"
+    ],
+    "crispRevChapters": [
+      "Chemical Thermodynamics 2/2",
+      "Electrochemistry",
+      "GOC 2",
+      "Isomerism & Hydrocarbons",
+      "Haloalkanes, Alcohols, Phenols & Ethers (1/2 & 2/2)",
+      "Aldehydes, Ketones & Carboxylic Acids (1/2 & 2/2)",
+      "Solutions & Colligative Properties"
+    ],
+    "ncertChapters": [
+      "Biomolecules & Purification/POC"
+    ]
+  }
 }
