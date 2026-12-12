@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-12.2",
+  "version": "2026-12-13.1",
   "days": [
     {
       "d": 1,
@@ -448,346 +448,346 @@
     },
     {
       "d": 23,
-      "tag": "W2B • Weekly Test 3 + Pre-Electrochem Thermo",
+      "tag": "W2B • Weekly Test 3 + Coordination 2/2",
       "isMockDay": true,
       "s1": [
         "Physics",
         "phy_grav_fluid",
         "WEEKLY CUMULATIVE TEST 3 (09:00–12:00)",
-        "3h Timed Cumulative Test on completed chapters + accuracy audit (zero stress).",
-        "Mock • 3.0h",
+        "3h Timed Cumulative Test on completed chapters + 1h accuracy audit.",
+        "Mock • 4.0h",
         30,
         true
       ],
       "s2": [
         "Chemistry",
-        "chem_thermo",
-        "Chemical Thermodynamics Slot 2/2 (Pre-Electrochem)",
-        "Entropy ΔS, Spontaneity & Gibbs ΔG° = -RT ln K • Sheet #17 (25 PYQs).",
-        "2-3h Rev • 3.5h",
-        25
+        "chem_coord",
+        "Coordination Compounds 2/2 (Mission 100 Lect 2/2 + 35 PYQs)",
+        "Geometrical/optical isomerism, EAN, metal carbonyls • 85m @ 1.5x + 35 PYQs.",
+        "M100 + PYQs • 4.5h",
+        35
       ]
     },
     {
       "d": 24,
-      "tag": "W2B • Magnetism 1/2 + Mole/Redox",
+      "tag": "W2B • Chem Thermo 2/2 + Past PYQ Drill #1",
       "s1": [
-        "Physics",
-        "phy_mag",
-        "Moving Charges & Magnetism (Slot 1/2)",
-        "Biot-Savart, Ampere B(r) graph, solenoid, moving charge helical path • 25 PYQs.",
-        "Manzil 1.5x • 4.0h",
-        25
+        "Chemistry",
+        "chem_thermo",
+        "Chemical Thermodynamics Slot 2/2 (Pre-Electrochem)",
+        "2h crisp rev (ΔS, ΔG = ΔH-TΔS = -RT ln K) + 35 timed PYQs (Sheet #17).",
+        "Rev + PYQs • 4.0h",
+        35
       ],
       "s2": [
-        "Chemistry",
-        "chem_mole_redox",
-        "Mole Concept & Redox (Slot 1/2 — Pre-Electrochem)",
-        "Stoichiometry, limiting reagent, n-factor, equivalent concept • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
+        "Physics",
+        "phy_electro",
+        "HEAVY PYQ DRILL #1 (Kinematics, NLM, WEP & Electrostatics)",
+        "45 timed mixed PYQs (2023–26) + Error-Log mastery on Days 1–13 Physics.",
+        "PYQ Drill • 4.5h",
+        45
       ]
     },
     {
       "d": 25,
-      "tag": "W2B • Magnetism 2/2 + Electrochem",
+      "tag": "W2B • Magnetism 1/2 + Mole/Redox",
       "s1": [
         "Physics",
         "phy_mag",
-        "Magnetism & Matter + Torque/Galvanometer (Slot 2/2)",
-        "Force on wire, magnetic dipole torque, moving coil galvanometer • 25 PYQs.",
-        "Manzil 1.5x • 4.0h",
+        "Moving Charges & Magnetism (Slot 1/2 • Mission 100 Lect 1–2)",
+        "Biot-Savart, Ampere, helical motion r=mv sinθ/qB • 2.8h @ 1.5x + 25 PYQs.",
+        "M100 + PYQs • 4.5h",
         25
       ],
       "s2": [
         "Chemistry",
         "chem_mole_redox",
-        "Electrochemistry (Slot 2/2)",
-        "Nernst equation, Kohlrausch Λm vs √C graph, Faraday laws • 25 PYQs.",
-        "Manzil 1.5x • 4.0h",
+        "Mole Concept & Redox (Pre-Electrochem • Mission 100 Redox 2L)",
+        "Stoichiometry, limiting reagent, n-factor & titration • 2.8h @ 1.5x + 25 PYQs.",
+        "M100 + PYQs • 4.5h",
         25
       ]
     },
     {
       "d": 26,
-      "tag": "W2B • Organic Restart (GOC 2) + Chem Eq",
-      "s1": [
-        "Chemistry",
-        "chem_goc_hc",
-        "GOC (Only — Slot 2: Stability, Acidity & Basicity)",
-        "Carbocation/carbanion stability, resonance/hyperconjugation, acidic & basic strength • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_eq",
-        "Chemical Equilibrium (Slot 1/2)",
-        "Kp = Kc(RT)^Δng, Le Chatelier shifts, degree of dissociation α • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 27,
-      "tag": "W2B • Hydrocarbons + Past-Chapters PYQ #1",
-      "s1": [
-        "Chemistry",
-        "chem_goc_hc",
-        "Isomerism & Hydrocarbons Lock (Pre-Haloalkanes)",
-        "Geometrical/optical isomerism, alkene/alkyne addition, ozonolysis, EAS • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ],
-      "s2": [
-        "Physics",
-        "phy_electro",
-        "PAST-CHAPTERS PYQ LOCK #1 (Electro, Current, Kinematics/NLM & WEP)",
-        "Rebuild confidence on Days 1–21 Physics → 35 timed mixed PYQs + Error-Log drill.",
-        "PYQ Recall • 4.0h",
-        35
-      ]
-    },
-    {
-      "d": 28,
-      "tag": "W2B • St.Lines 1/2 + Haloalkanes 1/2",
-      "s1": [
-        "Maths",
-        "math_stline_circ",
-        "Straight Lines & Circles (Slot 1/2)",
-        "Image/foot of perpendicular, family of lines/circles, power of point • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_halo_alc",
-        "Haloalkanes, Alcohols, Phenols & Ethers (Slot 1/2)",
-        "SN1/SN2/E1/E2 competition, Lucas test, Reimer-Tiemann, Grignard • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 29,
-      "tag": "W2B • St.Lines 2/2 + Haloalkanes 2/2",
-      "s1": [
-        "Maths",
-        "math_stline_circ",
-        "Straight Lines & Circles (Slot 2/2 — Pre-Conics)",
-        "Tangent/normal, chord of contact, orthogonal circles, radical axis • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_halo_alc",
-        "Haloalkanes, Alcohols, Phenols & Ethers (Slot 2/2 — Pre-Carbonyls)",
-        "Williamson ether synthesis, HI cleavage, Kolbe, esterification • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 30,
-      "tag": "W3 • HL4 (Break)",
+      "tag": "W2B • Magnetism 2/2 + Electrochemistry",
       "s1": [
         "Physics",
-        "phy_optics",
-        "Ray & Wave Optics (Slot 1/2 — Ray Optics)",
-        "Mirrors, Lens Maker, u-v graph, prism minimum deviation • 30 PYQs.",
-        "Prime 1 + Ghiso • 5.0h",
+        "phy_mag",
+        "Magnetism & Matter (Slot 2/2 • Mission 100 Lect 3–4)",
+        "Force/torque on loop, dia/para/ferro & Curie law • 2.8h @ 1.5x + 30 PYQs.",
+        "M100 + PYQs • 4.5h",
         30
       ],
       "s2": [
         "Chemistry",
-        "chem_carbonyl",
-        "Aldehydes, Ketones & Carboxylic Acids (Slot 1/2)",
-        "Nucleophilic addition, Aldol, Cannizzaro, Haloform • 30 PYQs.",
-        "Prime 2 + Zombie • 5.0h",
+        "chem_mole_redox",
+        "Electrochemistry (2h Crisp Rev + 40 Timed PYQs)",
+        "Nernst equation, ΔG°=-nFE°, Kohlrausch & Faraday laws • 40 PYQs.",
+        "Rev + PYQs • 4.5h",
+        40
+      ]
+    },
+    {
+      "d": 27,
+      "tag": "W2B • Chem Eq + Heavy PYQ Drill #2",
+      "s1": [
+        "Chemistry",
+        "chem_eq",
+        "Chemical Equilibrium (Mission 100 — 2 Lects + 30 PYQs)",
+        "Kp = Kc(RT)^Δng, Q vs K, Le Chatelier shifts & α • 2.8h @ 1.5x + 30 PYQs.",
+        "M100 + PYQs • 4.5h",
+        30
+      ],
+      "s2": [
+        "Physics",
+        "phy_current",
+        "HEAVY PYQ DRILL #2 (Current Elec, Magnetism & Electrochem)",
+        "45 timed mixed PYQs (2023–26) + Error-Log lock on ~25M core block.",
+        "PYQ Drill • 4.5h",
+        45
+      ]
+    },
+    {
+      "d": 28,
+      "tag": "W2B • GOC 2 + Heavy PYQ Drill #3",
+      "s1": [
+        "Chemistry",
+        "chem_goc_hc",
+        "GOC (Slot 2 — Stability, Acidity, Basicity & Aromaticity)",
+        "2h crisp rev (I, R, H effects, ortho-effect, carbocation) + 35 PYQs.",
+        "Rev + PYQs • 4.5h",
+        35
+      ],
+      "s2": [
+        "Chemistry",
+        "chem_bonding",
+        "HEAVY PYQ DRILL #3 (Atomic, Bonding, Kinetics & Chem Thermo)",
+        "45 timed mixed PYQs (2023–26) + NCERT/formula recall on Days 1–24 Chem.",
+        "PYQ Drill • 4.5h",
+        45
+      ]
+    },
+    {
+      "d": 29,
+      "tag": "W2B • Hydrocarbons + Straight Lines",
+      "s1": [
+        "Chemistry",
+        "chem_goc_hc",
+        "Isomerism & Hydrocarbons Lock (Pre-Haloalkanes)",
+        "2h crisp rev (Ozonolysis, Hydroboration, EAS, Lindlar/Birch) + 35 PYQs.",
+        "Rev + PYQs • 4.5h",
+        35
+      ],
+      "s2": [
+        "Maths",
+        "math_stline_circ",
+        "Straight Lines (Mission 100 — 2 Lects + 30 PYQs)",
+        "Image/foot of perpendicular, angle bisector & triangle centers • 2.8h @ 1.5x + 30 PYQs.",
+        "M100 + PYQs • 4.5h",
+        30
+      ]
+    },
+    {
+      "d": 30,
+      "tag": "W3 • Haloalkanes 1/2 + Circles",
+      "s1": [
+        "Chemistry",
+        "chem_halo_alc",
+        "Haloalkanes, Alcohols, Phenols & Ethers (Slot 1/2)",
+        "2h crisp rev (SN1/SN2, E1/E2, Lucas test, dehydration) + 35 PYQs.",
+        "Rev + PYQs • 4.5h",
+        35
+      ],
+      "s2": [
+        "Maths",
+        "math_stline_circ",
+        "Circles (Mission 100 — 2 Lects + 30 PYQs)",
+        "Intercepts, family S+λL=0, orthogonality & common tangents • 2.8h @ 1.5x + 30 PYQs.",
+        "M100 + PYQs • 4.5h",
         30
       ]
     },
     {
       "d": 31,
-      "tag": "W3 • Break (Optics 2 + Carbonyl 2)",
+      "tag": "W3 • Haloalkanes 2/2 + Wave Optics",
       "s1": [
-        "Physics",
-        "phy_optics",
-        "Ray & Wave Optics (Slot 2/2 — Wave Optics)",
-        "YDSE intensity/fringe shift, single-slit diffraction, polarization • 25 PYQs.",
-        "Manzil 1.5x • 5.0h",
-        25
+        "Chemistry",
+        "chem_halo_alc",
+        "Haloalkanes, Alcohols, Phenols & Ethers (Slot 2/2)",
+        "2h crisp rev (Reimer-Tiemann, Kolbe, Williamson, HI cleavage) + 35 PYQs.",
+        "Rev + PYQs • 4.5h",
+        35
       ],
       "s2": [
-        "Chemistry",
-        "chem_carbonyl",
-        "Aldehydes, Ketones & Carboxylic Acids (Slot 2/2)",
-        "Aldol, Cannizzaro, Haloform, DIBAL-H, Tollens/Fehling • 25 PYQs.",
-        "Manzil 1.5x • 5.0h",
-        25
+        "Physics",
+        "phy_optics",
+        "Wave Optics (Eduniti 40m + 40 Timed PYQs)",
+        "YDSE slab/medium shift, Single-Slit diffraction, Malus & Brewster • 40 PYQs.",
+        "Eduniti + PYQs • 4.0h",
+        40
       ]
     },
     {
       "d": 32,
-      "tag": "W3 • Fxn 2/2 + Amines",
+      "tag": "W3 • Carbonyls 1/2 + Heavy PYQ Drill #4",
       "s1": [
-        "Maths",
-        "math_func_lim",
-        "Functions — Domain, Range & Inverse (Slot 2/2 — Pre-Calculus)",
-        "Domain/range, one-one/onto, composite & inverse functions • Sheet #07 (25 PYQs).",
-        "2-3h Rev • 4.5h",
-        25
+        "Chemistry",
+        "chem_carbonyl",
+        "Aldehydes, Ketones & Carboxylic Acids (Slot 1/2)",
+        "2h crisp rev (Aldol, Cannizzaro, Haloform, Tollen/Fehling) + 35 PYQs.",
+        "Rev + PYQs • 4.5h",
+        35
       ],
       "s2": [
-        "Chemistry",
-        "chem_amines",
-        "Amines & Diazonium Salts (Slot 1/1)",
-        "Basicity order, Gabriel phthalimide, Hoffmann bromamide, Hinsberg, azo coupling • 25 PYQs.",
-        "2-3h Rev • 4.5h",
-        25
+        "Maths",
+        "math_seq_series",
+        "HEAVY PYQ DRILL #4 (Sequences, Limits, L&CD & St.Lines/Circles)",
+        "45 timed mixed PYQs (2023–26) + Error-Log lock on Maths base.",
+        "PYQ Drill • 4.5h",
+        45
       ]
     },
     {
       "d": 33,
-      "tag": "W3 • Def. Int + Vector Algebra",
+      "tag": "W3 • Carbonyls 2/2 + Vector Algebra",
       "s1": [
-        "Maths",
-        "math_def_int",
-        "Definite Integration (Slot 1/2)",
-        "King property, Queen property, Leibniz rule, periodic/modulus integrals • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
+        "Chemistry",
+        "chem_carbonyl",
+        "Aldehydes, Ketones & Carboxylic Acids (Slot 2/2)",
+        "2h crisp rev (Carboxylic acid derivatives, HVZ, decarboxylation) + 35 PYQs.",
+        "Rev + PYQs • 4.5h",
+        35
       ],
       "s2": [
         "Maths",
         "math_vec3d",
-        "Vector Algebra (Slot 1/2 — Pre-3D)",
-        "Dot/cross product, Lagrange identity, projection, STP/VTP, vector eqs • Sheet #32 (25 PYQs).",
-        "2-3h Rev • 4.0h",
+        "Vector Algebra (Mission 100 — 3 Lects @ 1.5x + 25 PYQs)",
+        "Dot/cross, Lagrange identity, projection, STP/VTP & r×b=c×b • Sheet #32.",
+        "M100 + PYQs • 4.5h",
         25
       ]
     },
     {
       "d": 34,
-      "tag": "W3 • AUC + 3D Geometry",
+      "tag": "W3 • 3D Geometry + Heavy PYQ Drill #5",
       "s1": [
         "Maths",
-        "math_def_int",
-        "Area Under Curves — AUC (Slot 2/2)",
-        "Standard parabola/circle/line bounded areas, symmetry & horizontal strips • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
+        "math_vec3d",
+        "3D Geometry (Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
+        "Shortest distance skew/parallel lines, image/foot of point • Sheet #34 (35 PYQs).",
+        "M100 + PYQs • 4.5h",
+        35
       ],
       "s2": [
-        "Maths",
-        "math_vec3d",
-        "3D Geometry (Slot 2/2)",
-        "Shortest distance between skew/parallel lines, image/foot of perpendicular • Sheet #34 (25 PYQs).",
-        "2-3h Rev • 4.0h",
-        25
+        "Chemistry",
+        "chem_carbonyl",
+        "HEAVY PYQ DRILL #5 (Organic Reagent Chains + Vectors/3D Mix)",
+        "45 timed mixed PYQs locking full Organic chain + 12M Vector/3D block.",
+        "PYQ Drill • 4.5h",
+        45
       ]
     },
     {
       "d": 35,
-      "tag": "W3 • EMI & AC + Diff Eq",
+      "tag": "W3 • EMI/AC + d/f-Block",
       "s1": [
         "Physics",
         "phy_emi_ac",
-        "EMI & Alternating Current (Slot 1/1)",
-        "Faraday/Lenz, motional EMF, LCR resonance & power factor • 25 PYQs.",
-        "Manzil 1.5x • 5.0h",
-        25
+        "EMI & Alternating Current (Eduniti 1.5h + 40 Timed PYQs)",
+        "Motional EMF, Faraday/Lenz, LCR resonance, power factor & transformer • 40 PYQs.",
+        "Eduniti + PYQs • 4.5h",
+        40
       ],
       "s2": [
-        "Maths",
-        "math_diffeq",
-        "Differential Equations (Slot 1/1)",
-        "Linear DE (Integrating Factor), homogeneous & separable • 25 PYQs.",
-        "2-3h Rev • 4.5h",
-        25
+        "Chemistry",
+        "chem_dfblock",
+        "d- & f-Block Elements (Mission 100 — 1 Lect + NCERT + 35 PYQs)",
+        "KMnO4/K2Cr2O7 redox, lanthanoid contraction, colours • 85m @ 1.5x + 35 PYQs.",
+        "M100 + PYQs • 4.0h",
+        35
       ]
     },
     {
       "d": 36,
-      "tag": "W3 • d/f-Block + Biomolecules/POC",
+      "tag": "W3 • Biomolecules + Thermo/KTG 2/2",
       "s1": [
-        "Chemistry",
-        "chem_dfblock",
-        "d- & f-Block Elements (Slot 1/1)",
-        "KMnO4 & K2Cr2O7 redox equations, lanthanoid contraction, oxidation states • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ],
-      "s2": [
         "Chemistry",
         "chem_biomol",
-        "Biomolecules & Purification/POC (Slot 1/1)",
-        "Glucose/fructose reactions, amino acids, DNA/RNA + Kjeldahl/Dumas/Rf • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 37,
-      "tag": "Weekly Test 4 + Phy Thermo 2/2",
-      "isMockDay": true,
-      "s1": [
-        "Physics",
-        "phy_modern",
-        "WEEKLY CUMULATIVE TEST 4 (09:00–12:00)",
-        "Full HL3 + HL4 Focus (Optics, Modern, EMI, Organic).",
-        "Test • 3.0h",
-        25,
-        true
+        "Biomolecules & Purification/POC (NCERT + 35 Timed PYQs)",
+        "Glucose/fructose, amino acids, DNA/RNA + Kjeldahl/Dumas/Rf • 35 PYQs.",
+        "NCERT + PYQs • 4.0h",
+        35
       ],
       "s2": [
         "Physics",
         "phy_thermo",
-        "Thermodynamics & KTG Slot 2/2 (Catch-Up)",
-        "Cyclic P-V graphs, gas mixtures, Mean Free Path, Second Law • Sheet #18 (25 PYQs).",
-        "Catch-Up • 3.5h",
-        25
+        "Thermodynamics & KTG 2/2 (Mission 100 — 2 Lects + 30 PYQs)",
+        "Cp/Cv mixtures, polytropic/Carnot efficiency, v_rms & graphs • 2.8h @ 1.5x + 30 PYQs.",
+        "M100 + PYQs • 4.5h",
+        30
+      ]
+    },
+    {
+      "d": 37,
+      "tag": "W3 • Weekly Test 4 + Targeted Repair",
+      "isMockDay": true,
+      "s1": [
+        "Physics",
+        "phy_thermo",
+        "WEEKLY CUMULATIVE TEST 4 (09:00–12:00)",
+        "3h Timed Cumulative Test on all sniper chapters + 1h accuracy audit.",
+        "Mock • 4.0h",
+        30,
+        true
+      ],
+      "s2": [
+        "Physics",
+        "phy_optics",
+        "TEST 4 AUTOPSY + WEAK-CHAPTER PYQ REPAIR (35 PYQs)",
+        "Re-solve every missed/wrong question + 35 targeted PYQs on weakest 2 chapters.",
+        "Repair • 4.0h",
+        35
       ]
     },
     {
       "d": 38,
-      "tag": "W3 • Binomial + Past-Chapters PYQ #2",
+      "tag": "W3 • Modern Phy 1/2 + Binomial",
       "s1": [
-        "Maths",
-        "math_binomial",
-        "Binomial Theorem & Remainders (Slot 1/1)",
-        "General term, independent term, remainder theorem & series sums • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
+        "Physics",
+        "phy_modern",
+        "Modern Physics 1/2 — Dual Nature (Eduniti 45m + 40 PYQs)",
+        "Photoelectric equation, stopping potential, de Broglie λ & radiation force • 40 PYQs.",
+        "Eduniti + PYQs • 4.0h",
+        40
       ],
       "s2": [
-        "Chemistry",
-        "chem_bonding",
-        "PAST-CHAPTERS PYQ LOCK #2 (Atomic, Bonding, Kinetics & Chem Thermo)",
-        "Lock Days 1–21 Chemistry → 35 timed mixed PYQs + NCERT/formula recall.",
-        "PYQ Recall • 4.0h",
+        "Maths",
+        "math_binomial",
+        "Binomial Theorem (Mission 100 Lect 1–2 @ 1.5x + 35 PYQs)",
+        "General term, independent term, remainder theorem & series sums • 35 PYQs.",
+        "M100 + PYQs • 4.5h",
         35
       ]
     },
     {
       "d": 39,
-      "tag": "W3 • Past-Chapters PYQ #3 + Modern 1/2",
+      "tag": "W3 • Modern Phy 2/2 + Physics Mega-Drill #6",
       "s1": [
-        "Maths",
-        "math_seq_series",
-        "PAST-CHAPTERS PYQ LOCK #3 (Sequences, Limits, L&CD, Optics & Mag)",
-        "Lock Days 1–21 Maths + Mid-Dec Physics → 35 timed mixed PYQs + trap audit.",
-        "PYQ Recall • 4.0h",
-        35
+        "Physics",
+        "phy_modern",
+        "Modern Physics 2/2 — Atoms & Nuclei (Eduniti 1h + 40 PYQs)",
+        "Bohr model, H-spectrum, binding energy, mass defect, Q-value • 40 PYQs.",
+        "Eduniti + PYQs • 4.0h",
+        40
       ],
       "s2": [
         "Physics",
         "phy_modern",
-        "Modern Physics (Slot 1/2 — Dual Nature)",
-        "Photoelectric equation, stopping potential, de Broglie λ & radiation pressure • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
+        "HEAVY PYQ DRILL #6 (Physics P1 Mega-Drill: 50 Timed PYQs)",
+        "Modern, Current, Electrostatics, Magnetism, Wave Optics & EMI/AC • 50 PYQs.",
+        "Mega Drill • 4.5h",
+        50
       ]
     },
     {
@@ -820,8 +820,8 @@
       "s1": [
         "Maths",
         "math_vec3d",
-        "MATHS SECTIONAL TEST (09:00–10:30)",
-        "25 Questions (Timed 75m) + 2.5h triage analysis. Target: 45+.",
+        "MATHS SECTIONAL TEST (09:00–10:30 + Autopsy)",
+        "25 Questions (Timed 75m) + 2.5h triage analysis. Target: 48+.",
         "Sectional • 4.0h",
         25,
         true
@@ -829,161 +829,161 @@
       "s2": [
         "Physics",
         "phy_grav_fluid",
-        "Gravitation & Fluid Mechanics (Slot 1/2 — Gravitation)",
-        "g(h,d) graph, orbital/escape velocity, Kepler laws • Sheet #37 (25 PYQs).",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 42,
-      "tag": "Jan 1 • Modern Phy 2/2 + High-ROI Rev #3",
-      "s1": [
-        "Physics",
-        "phy_modern",
-        "Modern Physics (Slot 2/2 — Atoms & Nuclei)",
-        "Bohr model, H-spectrum series, binding energy, Q-value, half-life • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_carbonyl",
-        "HIGH-ROI REVISION & PYQ LOCK #3 (Organic Named Rxns + Coord + d/f-Block)",
-        "Reagent chains, CFT/Isomerism & 30 mixed PYQs (~34M Chemistry block).",
-        "ROI Rev • 4.0h",
-        30
-      ]
-    },
-    {
-      "d": 43,
-      "tag": "Jan 2 • High-ROI Rev #4 + p-Block/Salt",
-      "s1": [
-        "Maths",
-        "math_vec3d",
-        "HIGH-ROI REVISION & PYQ LOCK #4 (Vectors/3D, Def. Int/AUC & Circles)",
-        "Replaced Conics (time-trap) → 30 timed mixed PYQs on top-scoring Maths block (~29M).",
-        "ROI Rev • 4.0h",
-        30
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_pblock_salt",
-        "p-Block NCERT & Salt Analysis (Slot 1/1)",
-        "Group 13–18 NCERT exceptions, oxyacids, flame/cation/anion confirmatory tests • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 44,
-      "tag": "Jan 3 • High-ROI Rev #5 + EMW/Solids",
-      "s1": [
-        "Physics",
-        "phy_modern",
-        "HIGH-ROI REVISION & PYQ LOCK #5 (Modern, Current, Electro & Mag PYQs)",
-        "30 timed mixed PYQs on highest-weightage Physics block (~35M) for 85%+ accuracy.",
-        "ROI Rev • 4.0h",
-        30
-      ],
-      "s2": [
-        "Physics",
-        "phy_emw",
-        "Electromagnetic Waves + Solids (2-in-1 Sprint)",
-        "EMW c=E0/B0, displacement current + Young modulus Y=FL/AΔL • 25 PYQs.",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 45,
-      "tag": "Jan 4 • Matrices 1/2 + Solutions",
-      "s1": [
-        "Maths",
-        "math_matrices",
-        "Matrices & Properties (Slot 1/2)",
-        "Adjoint |adj(adj A)|, inverse, Cayley-Hamilton • 25 PYQs.",
-        "Manzil 1.5x • 4.5h",
-        25
-      ],
-      "s2": [
-        "Chemistry",
-        "chem_solutions",
-        "Solutions & Colligative Properties (Slot 1/1)",
-        "Raoult's law, Henry's law, Van 't Hoff i, ΔTb/ΔTf, osmotic pressure • Sheet #12 (25 PYQs).",
-        "2-3h Rev • 4.0h",
-        25
-      ]
-    },
-    {
-      "d": 46,
-      "tag": "Jan 5 • Determinants 2/2 + Stat/Prob",
-      "s1": [
-        "Maths",
-        "math_matrices",
-        "Determinants & System of Equations (Slot 2/2)",
-        "Cramer rule consistency (unique/infinite/no solution) • 25 PYQs.",
-        "Manzil 1.5x • 4.5h",
-        25
-      ],
-      "s2": [
-        "Maths",
-        "math_prob_stat",
-        "Statistics & Probability Distributions (Combined Lock)",
-        "Mean/variance shortcuts, Bayes theorem, Binomial (np, npq) • 25 PYQs.",
-        "2-3h Rev • 4.5h",
-        25
-      ]
-    },
-    {
-      "d": 47,
-      "tag": "Jan 6 • Quadratic + Final Past-PYQ Sweep",
-      "s1": [
-        "Maths",
-        "math_quad_complex",
-        "Quadratic Equations (Slot 1/2)",
-        "Common roots, location of roots, Newton sum, parabola sign • Sheet #09 (25 PYQs).",
-        "2-3h Rev • 4.0h",
-        25
-      ],
-      "s2": [
-        "Maths",
-        "math_matrices",
-        "HIGH-ROI REVISION & PYQ LOCK #6 (Full Error-Log + Weak Past Chapters)",
-        "Clear all red/amber mistakes across Days 1–46 + 35 timed mixed PYQs before Jan 7.",
-        "PYQ Recall • 4.0h",
+        "Gravitation (Mission 100 — 2 Lects @ 1.5x + 35 PYQs)",
+        "g(h,d) exact formula, orbital/escape velocity, Kepler laws • Sheet #37 (35 PYQs).",
+        "M100 + PYQs • 4.5h",
         35
       ]
     },
     {
-      "d": 48,
-      "tag": "Jan 7 • SELECTED SYLLABUS CLOSE",
+      "d": 42,
+      "tag": "Jan 1 • p-Block/Salt + Solutions",
+      "s1": [
+        "Chemistry",
+        "chem_pblock_salt",
+        "p-Block NCERT & Salt Analysis (Mission 100 — 2L + 35 PYQs)",
+        "Group 13–18 NCERT tables, oxoacids, flame & confirmatory tests • 35 PYQs.",
+        "M100 + PYQs • 4.5h",
+        35
+      ],
+      "s2": [
+        "Chemistry",
+        "chem_solutions",
+        "Solutions & Colligative Properties (2h Crisp Rev + 40 PYQs)",
+        "Raoult law, azeotropes, Van t Hoff i, ΔTb/ΔTf & osmotic pressure • 40 PYQs.",
+        "Rev + PYQs • 4.5h",
+        40
+      ]
+    },
+    {
+      "d": 43,
+      "tag": "Jan 2 • Matrices + EMW/Solids",
+      "s1": [
+        "Maths",
+        "math_matrices",
+        "Matrices & Properties (Mission 100 — Lect 1–2 @ 1.5x + 35 PYQs)",
+        "Adjoint properties, inverse, Cayley-Hamilton & matrix powers • 35 PYQs.",
+        "M100 + PYQs • 4.5h",
+        35
+      ],
+      "s2": [
+        "Physics",
+        "phy_emw",
+        "Electromagnetic Waves + Solids (M100 Solids 1L + EMW + 35 PYQs)",
+        "Young modulus Y=FL/AΔL, strain energy + EMW c=E0/B0 & spectrum • 35 PYQs.",
+        "M100 + PYQs • 4.0h",
+        35
+      ]
+    },
+    {
+      "d": 44,
+      "tag": "Jan 3 • Determinants + Chem Mega-Drill #7",
+      "s1": [
+        "Maths",
+        "math_matrices",
+        "Determinants & System of Equations (Mission 100 Lect 3–4 + 35 PYQs)",
+        "Cramer rule consistency, row/col operations & homogeneous systems • 35 PYQs.",
+        "M100 + PYQs • 4.5h",
+        35
+      ],
+      "s2": [
+        "Chemistry",
+        "chem_coord",
+        "HEAVY PYQ DRILL #7 (Chemistry Mega-Drill: 50 Timed PYQs)",
+        "Coordination, d/f-Block, p-Block, Organic Named Rxns & Physical Chem • 50 PYQs.",
+        "Mega Drill • 4.5h",
+        50
+      ]
+    },
+    {
+      "d": 45,
+      "tag": "Jan 4 • Stats/Prob + Quadratic",
+      "s1": [
+        "Maths",
+        "math_prob_stat",
+        "Statistics & Probability (Mission 100 Stats 2L + Prob + 35 PYQs)",
+        "Mean/variance shift, Bayes theorem, Binomial distribution • 35 PYQs.",
+        "M100 + PYQs • 4.5h",
+        35
+      ],
+      "s2": [
+        "Maths",
+        "math_quad_complex",
+        "Quadratic Equations (Mission 100 Lect 2/2 + 40 Timed PYQs)",
+        "Common roots, location of roots, Newton sum & range • Sheet #09 (40 PYQs).",
+        "M100 + PYQs • 4.0h",
+        40
+      ]
+    },
+    {
+      "d": 46,
+      "tag": "Jan 5 • Full Syllabus End + Selective Patterns #1",
       "s1": [
         "Physics",
         "phy_semi_units",
-        "Semiconductors, Logic Gates & Units/Errors (Slot 1/1)",
-        "Zener regulator, rectifier, NAND/NOR gates, Vernier/Screw gauge • Sheet #31 (25 PYQs).",
-        "2-3h Rev • 3.5h",
+        "Semiconductors, Logic Gates & Units/Errors (Eduniti 1h + 40 PYQs)",
+        "LAST FULL CHAPTER! Zener regulator, rectifier, NAND/NOR, Vernier/Screw gauge • Sheet #31.",
+        "Eduniti + PYQs • 4.0h",
+        40
+      ],
+      "s2": [
+        "Physics",
+        "phy_rot",
+        "SELECTIVE PATTERNS #1: Ray Optics + Rotational Motion (30 PYQs)",
+        "ONLY top patterns: Lens/Mirror/Prism/TIR + Standard MI, Parallel/Perp Axes & τ=Iα • 30 PYQs.",
+        "Selective • 4.5h",
+        30
+      ]
+    },
+    {
+      "d": 47,
+      "tag": "Jan 6 • Selective Patterns #2 + Full Error-Log Sweep",
+      "s1": [
+        "Maths",
+        "math_pnc_trig",
+        "SELECTIVE PATTERNS #2: P&C + Area Under Curves (30 PYQs)",
+        "ONLY top patterns: Digits/Rank/Beggar method + Standard Parabola/Line/Circle areas • 30 PYQs.",
+        "Selective • 4.5h",
+        30
+      ],
+      "s2": [
+        "Maths",
+        "math_matrices",
+        "FULL ERROR-LOG RED/AMBER RE-SOLVE SWEEP (All Subjects — 50 PYQs)",
+        "Re-solve every red/amber mistake across Physics, Chem & Maths before Jan 7 Benchmark.",
+        "Error Sweep • 4.5h",
+        50
+      ]
+    },
+    {
+      "d": 48,
+      "tag": "Jan 7 • SNIPER SYLLABUS CLOSE",
+      "s1": [
+        "Chemistry",
+        "chem_coord",
+        "FINAL FORMULA & NCERT TABLES LOCK (All 60-Q Sniper Chapters)",
+        "Rapid flip of all half-page trap cards, NCERT tables & key Physics/Maths formulas.",
+        "Final Lock • 4.0h",
         25
       ],
       "s2": [
         "Physics",
         "phy_modern",
         "SYLLABUS LOCK BENCHMARK (75Q NTA Diagnostic)",
-        "All selected chapters closed today! 75Q timed benchmark + 3-Skill Autopsy.",
-        "Benchmark • 3.5h",
+        "All sniper chapters locked with 85%+ accuracy! 75Q timed benchmark + 3-Skill Autopsy.",
+        "Benchmark • 4.0h",
         25,
         true
       ]
     },
     {
       "d": 49,
-      "tag": "Jan 8 • FORMULA-ONLY BONUS",
+      "tag": "Jan 8 • FORMULA-ONLY BONUS (+12M)",
       "s1": [
         "Physics",
         "phy_grav_fluid",
         "Unselected Easy Formulas — Physics (Bonus +12M)",
-        "SHM T=2π√(m/k) & v=ω√(A²-x²), 6 MI formulas, Bernoulli/Stokes, Organ pipes/Beats, Calorimetry.",
+        "SHM T=2π√(m/k), Bernoulli/Stokes/Surface tension, Organ pipes/Beats, Calorimetry.",
         "Formula-Only • 4.0h",
         25
       ],
@@ -991,7 +991,7 @@
         "Maths",
         "math_pnc_trig",
         "Unselected Easy Formulas — Chem & Maths (Bonus +12M)",
-        "Ionic Ksp & Buffer, ITF principal range, Complex ω/|z|, Parabola/Ellipse std tangent, Salt tests.",
+        "Diff Eq Linear IF, Def. Int King property, Amines basicity, Ionic Ksp/Buffer, Complex ω/|z|.",
         "Formula-Only • 4.0h",
         25
       ]
@@ -1236,6 +1236,6 @@
       ]
     }
   ],
-  "updated": "2026-12-12",
-  "note": "Dedicated 3 Past-Chapters PYQ Recall Locks (Days 27, 38, 39) + 3 High-ROI Revision Locks (Days 42, 43, 44) + Final Error-Log Sweep (Day 47) so every completed Days 1-21 chapter (Kinematics/NLM, WEP, Electrostatics, Current, Atomic, Bonding, Kinetics, Sequences, Limits/L&CD) gets timed PYQ reinforcement before Jan 7."
+  "updated": "2026-12-13",
+  "note": "Final 39-Chapter Sniper Schedule (~246M coverage): 35 Full-Mastery Chapters finish on Tue Jan 5 (Day 46 S1), 4 Selective Expected-Pattern Chapters (Ray Optics, Rotational, P&C, AUC) finish on Wed Jan 6 (Day 47 S1), Error-Log Sweep + 75Q Benchmark on Jan 6-7, Formula Bonus Jan 8, and 7 Full Mocks Jan 9-15."
 }
